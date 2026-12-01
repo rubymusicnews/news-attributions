@@ -1,0 +1,80 @@
+# Sources for 2026-12-01 News Episode 
+- [Paul McGuinness: The reluctant manager who helped turn U2 into global superstars](https://www.thejournal.ie/paul-mcguinness-death-u2-history-7243392-Nov2026/) - TheJournal.ie
+- [Paul McGuinness, U2’s Longtime Manager, Dead at 75](https://www.rollingstone.com/music/music-news/paul-mcguinness-u2-manager-dead-obituary-1235666216/) - Rolling Stone
+- [Longtime U2 Manager Paul McGuinness Dies At 75](https://www.spinmagazine.com/2026/11/u2-paul-mcguinness-obituary/) - Spinmagazine.com
+- [Paul McGuinness Dies: U2’s Longtime Manager Was 75](https://deadline.com/2026/11/paul-mcguinness-dead-u2-manager-1237235562/) - Deadline
+- [Paul McGuinness, Longtime U2 Manager, Dies at 75](https://www.thewrap.com/creative-content/music/paul-mcguinness-u2-manager-dead/) - TheWrap
+- [Paul McGuinness was determined U2 would not be ‘whingeing, whining victim artists’](https://www.irishtimes.com/culture/music/2026/11/30/paul-mcguinness-was-determined-u2-would-not-be-whingeing-whining-victim-artists/) - The Irish Times
+- [Former U2 manager Paul McGuinness passes away aged 75 as the band describe his death as an 'incalculable loss'](https://www.dailymail.com/tvshowbiz/article-16334261/U2-manager-Paul-McGuinness-passes-away-band-incalculable-los.html) - Dailymail.com
+- [Former U2 manager Paul McGuinness dies aged 75](https://www.irishtimes.com/culture/music/2026/11/30/former-u2-manager-paul-mcguinness-dies-aged-75/) - The Irish Times
+- [Tyla Runs Away With 2026 U.S. Afrobeats Year-End Charts Wins](https://www.billboard.com/music/chart-beat/tyla-chanel-asake-year-end-afrobeats-songs-chart-1236388620/) - Billboard
+- [Apple Music Replay 2026 arrives with a look at your entire listening history](https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time) - The Verge
+- [Apple Replay is here. What's the No. 1 song on Apple Music’s 2026 songs chart?](https://abcnews.com/Entertainment/wireStory/apple-replay-1-song-apple-musics-2026-songs-138534528) - Abcnews.com
+- [Apple Music Replay 2026 Now Fully Available](https://www.macrumors.com/2026/11/30/apple-music-replay-2026-now-fully-available/) - MacRumors
+- [Apple Music Replay ’26 adds all-time listening view](https://www.iphoneincanada.ca/2026/11/30/apple-music-replay-26-adds-all-time-listening-view/) - iPhone in Canada
+- [Apple Music Replay 2026: 1 Dashboard for Every Stream](https://shattered.io/apple-music-replay-all-time-dashboard-every-stream-nov-30) - Shattered
+- [Apple Music Replay 2026 Drops Early—How To Get Yours And What’s New This Year](https://www.forbes.com/sites/monicamercuri/2026/11/30/apple-music-replay-2026-drops-early-how-to-get-yours-and-whats-new-this-year) - Forbes
+- [Apple Music Replay 2026 opens full listening history and adds podcasts](https://www.ma-no.org/en/software/video-editing/apple-music-replay-2026-opens-full-listening-history-and-adds-podcasts) - Ma-no
+- [Apple Music's Replay 2026 launches alongside new 'Replay All Time' dashboard \| TechCrunch](https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard) - Techcrunch
+- [BBC Sound of 2027: Meet your new favourite artists](https://www.bbc.co.uk/news/articles/ck1wr39prelgo) - BBC News
+- [Irish acts make BBC Sound of 2027 longlist](https://www.rte.ie/entertainment/2026/1130/1601138-irish-acts-make-bbc-sound-of-2027-longlist/) - RTE
+- [BBC Radio 1 unveils Sound Of 2027 longlist \| Talent \| Music Week](https://www.musicweek.com/talent/read/bbc-radio-1-unveils-sound-of-2027-longlist/095615) - Musicweek
+- [BBC Sound Of 2027 longlist revealed](https://www.nme.com/news/music/bbc-sound-of-2027-longlist-revealed-3977276) - Nme
+- [ADÉLA, Slayyyter & More Lead BBC's Sound of 2027 Longlist](https://www.billboard.com/music/awards/bbc-sound-of-2027-longlist-revealed-adela-slayyyter-1236390736) - Billboard
+- [BBC Sound of 2027: Meet your new favourite artists](https://www.yahoo.com/entertainment/music/new-albums/articles/bbc-sound-2027-meet-favourite-093027551.html) - Yahoo
+- [BBC Radio 1 reveals Sound Of 2027 longlist \| Tivyside Advertiser](https://www.tivysideadvertiser.co.uk/leisure/national/26773867.bbc-radio-1-reveals-sound-2027-longlist) - Tivysideadvertiser
+- [BBC Radio 1 reveals Sound Of 2027 longlist \| South Wales Guardian](https://www.southwalesguardian.co.uk/leisure/national/26773867.bbc-radio-1-reveals-sound-2027-longlist) - Southwalesguardian
+- [AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.sfgate.com/entertainment/article/ap-s-top-albums-of-2026-olivia-rodrigo-bts-22556088.php) - SFGate
+- [AP’s Top Albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and More](https://www.usnews.com/news/entertainment/articles/2026-11-30/aps-top-albums-of-2026-olivia-rodrigo-bts-tinashe-jill-scott-vince-staples-and-more) - Usnews
+- [AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.wftv.com/entertainment/aps-top-albums-2026/I45RQTVX4I7H3HRJWBRQF454PA) - Wftv
+- [AP's top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.oskaloosa.com/news/national_news/ap-s-top-albums-of-2026-olivia-rodrigo-bts-tinashe-jill-scott-vince-staples-and/article_6b474e5f-a761-5896-965c-dcbc3b4d8733.html) - Oskaloosa
+- [AP’s top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.audacy.com/kcbsradio/entertainment/best-music-albums-2026-d9f5f366260d384929f022e4764dbf4b) - Audacy
+- [AP's top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.tdtnews.com/entertainment/article_0dfbd909-bae3-5c8d-af52-de26517b45eb.html) - Tdtnews
+- [AP's top albums of 2026: Olivia Rodrigo, BTS, Tinashe, Jill Scott, Vince Staples and more](https://www.chron.com/entertainment/article/ap-s-top-albums-of-2026-olivia-rodrigo-bts-22556088.php) - Chron
+- [Cardi B Says She’s Dropping New Music & Touring In 2027](https://hiphopwired.com/3069728/cardi-b-says-shes-dropping-new-music-touring-in-2027/) - Hip-Hop Wired
+- [Cardi B Confirms New Music & Tour in 2027](https://www.billboard.com/music/rb-hip-hop/cardi-b-tour-new-music-2027-1236390810) - Billboard
+- [Cardi B Announces Plans to Release New Music and Tour in 2027: 'You Guys Been Asking for It'](https://www.complex.com/music/a/markelibert/cardi-b-2027-tour-new-music) - Complex
+- [Cardi B Plans New Music And A 2027 Tour: "You Guys Been Asking For It"](https://www.hotnewhiphop.com/1017352-cardi-b-tour-2027-hip-hop-news) - Hotnewhiphop
+- [Cardi B Says She's Dropping New Music & Touring In 2027](https://hiphopwired.com/3069728/cardi-b-says-shes-dropping-new-music-touring-in-2027) - Hiphopwired
+- [Grocery Stores, Elevators, and the Mall: Why Musicians Are Performing in Unexpected Places](https://www.rollingstone.com/music/music-features/mercadito-sessions-hot-topic-live-performance-series-1235657165/) - Rolling Stone
+- [Instagram](https://www.instagram.com/p/DgYdCNelH0W) - Instagram
+- [Elevator Music](https://tavily.com/knowledge/company/sefVZRRyRb0D) - Tavily
+- [Why Musicians Are Performing in Unexpected Places](https://www.rollingstone.com/music/music-features/mercadito-sessions-hot-topic-live-performance-series-1235657165) - Rollingstone
+- [Apple Music's Most Popular Song in 2026 Revealed](https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026/) - MacRumors
+- [Apple Music's Most Popular Song in 2026 Revealed - MacRumors](https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026) - Macrumors
+- [2026 Apple Music Replay: Ella Langley & Drake Lead](https://www.billboard.com/music/music-news/apple-music-replay-2026-drake-ella-langley-1236391360) - Billboard
+- [Apple Music Year-End Charts 2026 Ranked: Top 5 Songs](https://www.vibesynced.com/blog/apple-music-year-end-charts-2026-ella-langley-olivia-dean) - Vibesynced
+- [Apple Music Replay launches redesigned highlight reel and all-time view - Apple](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view) - Apple
+- [Apple Music Launches Replay '26, Releases Year-End Charts - MusicRow.com](https://musicrow.com/2026/11/apple-music-launches-replay-26-releases-year-end-charts) - Musicrow
+- [Ann Wilson Cancels Sydney Concerts After Breaking Her Leg](https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/) - Rolling Stone
+- [Ann Wilson Cancels Sydney Concerts After Breaking Her Leg](https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909) - Rollingstone
+- [Heart's Ann Wilson Breaks Her Leg in Australia, Cancels Shows](https://consequence.net/2026/11/heart-ann-wilson-breaks-leg-cancels-shows) - Consequence
+- [Rocker Ann Wilson forced to cancel Sydney show hours before she was due on stage \| Nine.com.au](https://www.nine.com.au/entertainment/celebrity/ann-wilson-cancels-sydney-show-australian-tour-horror-injury-statement-20261201-p61ilv.html) - Nine
+- [Music legend Ann Wilson axes Aussie shows after serious tour injury \| news.com.au — Australia’s leading news site for latest headlines](https://www.news.com.au/entertainment/music/tours/music-legend-ann-wilson-axes-aussie-shows-after-serious-tour-injury/news-story/31c1e03065ef1b4d57d9185a16a314a9) - News
+- [Heart's Ann Wilson, 76, breaks femur in Sydney, forced to ca...](https://www.unionleader.com/news/the-back-page/hearts-ann-wilson-76-breaks-femur-in-sydney-forced-to-cancel-her-final-shows-2641b876) - Unionleader
+- [(VIDEO) 10 Things You Must Know About Aespa's Karina As Her Santa Look Goes Viral At Group's Event](https://www.ibtimes.com.au/aespa-karina-viral-santa-look-facts-1879573) - Ibtimes.com.au
+- [Karina Shines in Santa Outfit at aespa's Sixth Anniversary Fan Meeting](https://x.com/i/trending/2126613815089299521) - X
+- [aespa Karina — Stunning Santa Outfit Steals the Show at 6th Anniversary Fan Meeting](https://en.koreadaily.com/aespa-karina-santa-outfit-fan-meeting) - Koreadaily
+- [ALL I WANT FOR CHRISTMAS IS SANTA KARINA 🎅🔥 aespa's Karina recently sparked ...](https://www.instagram.com/p/DgXjk7Qlsia) - Instagram
+- [Aespa's Karina goes viral with Santa look — and there's a reason so many fan cams surfaced - The Korea Times](https://www.koreatimes.co.kr/entertainment/k-pop/20261130/aespas-karina-goes-viral-with-santa-look-and-theres-a-reason-so-many-fan-cams-surfaced) - Koreatimes
+- [aespa Karina — Santa Outfit Sparks Viral Debate as Style Changes Overnight](https://en.koreadaily.com/aespa-karina-santa-outfit-viral-debate) - Koreadaily
+- [New Music Mondays: Kanye West, 6LACK, Tamia And More](https://blackamericaweb.com/2026/11/30/new-music-mondays-kanye-west-6lack-tamia-and-more/) - Blackamericaweb.com
+- [Kanye West Releases ‘Out of My Mind’ Single: Listen Now](https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515) - Billboard
+- [Kanye West Debuts New Song "Out of My Mind"](https://www.complex.com/music/a/backwoodsaltar/kanye-west-ye-out-of-my-mind) - Complex
+- [Billboard on Facebook: "Kanye West releases new song “Out of My Mind,” marking his second solo single since his March 2026 a…"](https://www.facebook.com/Billboard/posts/kanye-west-releases-new-song-out-of-my-mind-marking-his-second-solo-single-since/1519800820020491) - Facebook
+- [New Music Mondays: Ye, 6LACK, Tamia And More](https://blackamericaweb.com/2026/11/30/new-music-mondays-kanye-west-6lack-tamia-and-more) - Blackamericaweb
+- [When Condé Nast Bought Pitchfork: ‘I Felt My Soul Leave My Body’](https://www.vulture.com/article/pitchfork-book-conde-nast-memoir-excerpt.html) - Vulture
+- [Pitchfork](https://tavily.com/knowledge/company/O7tG0LhZP0wA) - Tavily
+- [By 2015, Pitchfork was almost 20. The online music magazine I had founded …](https://mediagazer.com/261201/p1) - Mediagazer
+- [“The business realities of independent digital journalism have changed profoundly over the years,” Salon said. Read more](https://www.facebook.com/HuffPostEntertainment/posts/the-business-realities-of-independent-digital-journalism-have-changed-profoundly/1495364475789445) - Facebook
+- [Kate Moss says George Michael's music 'changed her life forever' as she pays tribute to the late singer and accepts the Posthumous Special Recognition accolade on his behalf at the Fashion Awards](https://www.dailymail.com/tvshowbiz/article-16334393/Kate-Moss-says-George-Michaels-music-changed-life-forever-pays-tribute-late-singer-accepts-Posthumous-Special-Recognition-accolade-behalf-Fashion-Awards.html) - Dailymail.com
+- [Kate Moss Pays Tribute to George Michael at the 2026 Fashion Awards in Her Iconic McQueen Skull Dress](https://www.harpersbazaar.com/celebrity/latest/a74568948/kate-moss-pays-tribute-george-michael-2026-fashion-awards-mcqueen-skull-dress-video) - Harpersbazaar
+- [Kate Moss honours 'best guy' George Michael at 2026 Fashion Awards](https://uk.news.yahoo.com/kate-moss-honours-best-guy-082544926.html) - Yahoo
+- [Kate Moss honours 'best guy' George Michael at 2026 Fashion Awards](https://www.yahoo.com/entertainment/celebrity/fashion/articles/kate-moss-honours-best-guy-082544151.html) - Yahoo
+- [George Michael receives a posthumous Special Recognition Award at TheFashionAwards 2026 announced and accepted on stage by lifelong friend, Kate Moss TFA is a vital fundraiser for the](https://www.instagram.com/p/DgYkjKUiMNx) - Instagram
+- [George Michael receives a posthumous Special Recognition Award at #TheFashionAwards ...](https://www.facebook.com/britishfashioncouncil/posts/george-michael-receives-a-posthumous-special-recognition-award-at-thefashionawar/1587821630040791) - Facebook
+- [The Chemical Brothers at All Points East Festival 2027: date, presale, ticket prices and guide](https://www.timeout.com/london/news/chemical-brothers-all-points-east-festival-tickets-prices-guide-113026) - Time Out
+- [The Chemical Brothers Set to Headline 2027 All Points East Festival](https://www.billboard.com/music/music-news/chemical-brothers-headline-2027-all-points-east-lineup-tickets-1236390740) - Billboard
+- [The Chemical Brothers at All Points East 2027 presale tickets, lineup and prices](https://www.liverpoolecho.co.uk/whats-on/music-nightlife-news/chemical-brothers-points-east-2027-34984576.amp) - Liverpoolecho
+- [The Chemical Brothers to headline All Points East 2027: Line-up, dates, tickets and more \| Official Charts](https://www.officialcharts.com/chart-news/all-points-east-2027-chemical-brothers-lineup-tickets-date-victoria-park) - Officialcharts
+- [The Chemical Brothers announced as the next All Points East 2027 headliner \| The Line of Best Fit](https://www.thelineofbestfit.com/news/the-chemical-brothers-announced-as-the-next-all-points-east-2027-headliner) - Thelineofbestfit
