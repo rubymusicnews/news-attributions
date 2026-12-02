@@ -1,0 +1,74 @@
+# Sources for 2026-12-02 News Episode 
+- [Drake Earns Big Year-End Achievements for Iceman, Songwriting](https://www.xxlmag.com/drake-2026-year-end-achievements/) - XXLMAG.COM
+- [Drake Named Billboard's No. 1 Hot 100 Songwriter Of 2026 ::antiMusic.com](https://www.antimusic.com/p/26/p1201drake_named_billboards_no_1_hot_100_songwriter_of_2026.shtml) - Antimusic
+- [Drake Is Top Hot 100 Songwriter of 2026](https://www.billboard.com/music/chart-beat/drake-top-hot-100-songwriter-2026-1236385706) - Billboard
+- [Drake is the Top Hot 100 Songwriter of 2026 \| Billboard Canada](https://ca.billboard.com/music/chart-beat/drake-is-the-top-hot-100-songwriter-of-2026) - Billboard
+- [Drake, Michael Jackson Ruled R&B and Hip-Hop in 2026](https://www.billboard.com/lists/drake-michael-jackson-rb-hip-hop-year-end-2026) - Billboard
+- [TJPL News - December 2026](https://post.rlsbb.cc/tjpl-news-december-2026/) - Rlsbb.cc
+- [Kim Gordon: Tiny Desk Concert](https://www.npr.org/2026/12/01/g-s1-152487/kim-gordon-tiny-desk-concert) - NPR
+- [Kim Gordon Used NPR’s ‘Tiny Desk’ as a Guitar Slide](https://www.rollingstone.com/music/music-news/kim-gordon-npr-tiny-desk-play-me-1235667006/) - Rolling Stone
+- [Kim Gordon records Tiny Desk Concert](https://www.punknews.org/article/89623/kim-gordon-records-tiny-desk-concert) - Punknews.org
+- [Kim Gordon Uses Furniture as Slide in NPR Tiny Desk Debut](https://consequence.net/2026/12/kim-gordon-npr-tiny-desk-concert-debut-watch) - Consequence
+- [Kim Gordon’s Tiny Desk Ends With a Five-Minute Noise Jam \| Pitchfork](https://pitchfork.com/story/watch-kim-gordons-debut-tiny-desk-concert) - Pitchfork
+- [Kim Gordon's Tiny Desk Concert: Turning Intimacy Into Beautiful Noise](https://www.audiofuzz.com/2026/12/01/kim-gordon-tiny-desk-concert-review-2026) - Audiofuzz
+- [Kim Gordon Hits NPR's 'Tiny Desk' With 'Play Me' Songs: Watch](https://www.rollingstone.com/music/music-news/kim-gordon-npr-tiny-desk-play-me-1235667006) - Rollingstone
+- [Spiritbox are proof that heavy music isn't a boys club anymore](https://www.abc.net.au/news/2026-12-02/spiritbox-interview-good-things-women-heavy-music/107448210) - ABC News (AU)
+- [Icon Music 666 on Facebook: "Courtney LaPlante and Spiritbox Set to Rock Good Things Festival 2026, Securing a Prime Stage 1 Slot…"](https://www.facebook.com/iconmusicdaninformas/posts/courtney-laplante-and-spiritbox-set-to-rock-good-things-festival-2026-securing-a/1172730185276195) - Facebook
+- [Courtney Laplante and Spiritbox at Good Things Festival 2026](https://www.facebook.com/iconmusicdaninformas/posts/courtney-laplante-and-spiritbox-joins-the-lineup-for-good-things-festival-2026-s/1166239235925290) - Facebook
+- [The Strokes are confirmed as next BST 2027 headliner as indie rock band return to London's Hyde Park for the first time in 12 years](https://www.dailymail.com/tvshowbiz/article-16333747/The-Strokes-confirmed-BST-2027-headliner-return-Hyde-Park.html) - Dailymail.com
+- [The Strokes return as BST Hyde Park headliners after 12 years \| The Standard](https://www.standard.co.uk/culture/music/the-strokes-bst-hyde-park-kylie-minogue-taylor-swift-blur-b1307126.html) - Standard
+- [The Strokes at BST Hyde Park 2027: Date, Presale, Ticket Prices and Guide](https://www.timeout.com/london/news/the-strokes-bst-hyde-park-2027-tickets-prices-guide-120126) - Timeout
+- [The Strokes BST Hyde Park 2027: Date, Support Acts & Tickets](https://www.ukfestivalguides.com/news/01122026/the-strokes-return-to-bst-hyde-park-2027-after-12-years) - Ukfestivalguides
+- [THE STROKES TO HEADLINE BST HYDE PARK 2027 WITH BEABADOOBEE AND INTERPOL](https://www.babystepmagazine.com/single-post/the-strokes-to-headline-bst-hyde-park-2027-with-beabadoobee-and-interpol) - Babystepmagazine
+- [Eternal Sunshine Tour: Peacock Previews 2-Part Ariana Grande Event](https://bleedingcool.com/tv/eternal-sunshine-tour-peacock-previews-2-part-ariana-grande-event/) - Bleeding Cool News
+- [The Eternal Sunshine Tour \| Ariana Grande Wiki \| Fandom](https://arianagrande.fandom.com/wiki/The_Eternal_Sunshine_Tour_(film)) - Fandom
+- [Ariana Grande's 'Eternal Sunshine Tour' Documentary Will Debut on Peacock](https://www.yahoo.com/entertainment/music/new-albums/articles/ariana-grandes-eternal-sunshine-tour-182246690.html) - Yahoo
+- [Ariana Grande tears up over tour in 'The Eternal Sunshine Diaries' trailer](https://thenationaldesk.com/news/entertainment/ariana-grande-tears-up-over-tour-in-the-eternal-sunshine-diaries-trailer) - Thenationaldesk
+- [Ariana Grande preps, performs in trailer for 'Eternal Sunshine' special](https://www.upi.com/Entertainment_News/2026/12/01/ariana-grande-eternal-sunshine-special/3361796143282) - Upi
+- [Ariana Grande announces two-part Peacock special - The Music Universe](https://themusicuniverse.com/ariana-grande-announces-two-part-peacock-special) - Themusicuniverse
+- [Ariana Grande Jokes About Stepping Away, Admits 'I Do Need A Break' On 'Las Culturistas' \| Kiss 108](https://kiss108.iheart.com/content/2026-11-25-ariana-grande-jokes-about-stepping-away-admits-i-do-need-a-break-on-las-culturistas) - Iheart
+- [Snail Mail Announces 2027 North American Tour](https://www.rollingstone.com/music/music-news/snail-mail-2027-tour-dates-1235666671/) - Rolling Stone
+- [Snail Mail Sets 2027 North American Tour](https://consequence.net/2026/12/snail-mail-2027-tour-dates/) - Consequence.net
+- [Snail Mail Books North American Solo Tour](https://exclaim.ca/music/article/snail-mail-books-north-american-solo-tour) - Exclaim!
+- [Snail Mail Confirms 2027 Solo Tour Dates](https://www.jambase.com/article/snail-mail-tour-dates-winter-2027) - Jambase
+- [Snail Mail announces 2027 solo tour dates - Northern Transmissions](https://northerntransmissions.com/snail-mail-announces-2027-solo-tour-dates) - Northerntransmissions
+- [Snail Mail Announces 2027 North American Tour](https://www.rollingstone.com/music/music-news/snail-mail-2027-tour-dates-1235666671) - Rollingstone
+- [Snail Mail Plots North American Solo Tour \| Pitchfork](https://pitchfork.com/story/snail-mail-plots-north-american-solo-tour) - Pitchfork
+- [Watch Busta Rhymes Showcase ‘This Woman,’ What We Got in Common’ on ‘Fallon’](https://www.rollingstone.com/music/music-news/busta-rhymes-this-woman-what-we-got-in-common-fallon-1235666684/) - Rolling Stone
+- [Busta Rhymes performs DILLAGENCE II on The Tonight Show](https://karlobag.eu/en/music/busta-rhymes-common-and-jon-batiste-bring-dillagence-ii-tracks-to-the-tonight-sh-y44gh) - Karlobag
+- [Busta Rhymes Performs 'This Woman,' What We Got in Common' on 'Fallon'](https://www.rollingstone.com/music/music-news/busta-rhymes-this-woman-what-we-got-in-common-fallon-1235666684) - Rollingstone
+- [Busta Rhymes: This Woman/What We Got in Common Medley ft. Common and Jon Batiste \| The Tonight Show](https://www.youtube.com/watch?v=NwKDMjZrFlc) - Youtube
+- [Power Trip Announce Spring 2027 North American Tour](https://consequence.net/2026/12/power-trip-spring-2027-american-tour/) - Consequence.net
+- [PRESIDENT Announce Spring 2027 North American Tour](https://consequence.net/2026/12/president-spring-2027-north-american-tour/) - Consequence.net
+- [Power Trip Book 2027 North American Tour](https://exclaim.ca/music/article/power-trip-book-2027-north-american-tour) - Exclaim!
+- [Power Trip Announce Spring 2027 North American Tour](https://consequence.net/2026/12/power-trip-spring-2027-american-tour) - Consequence
+- [Power trip announce 25-city north american tour 2027](https://www.facebook.com/RockFeedOfficial/posts/power-trip-are-hitting-the-road-across-north-america-in-spring-2027-on-the-disru/1464368655903645) - Facebook
+- [Power Trip Announce Spring 2027 North American Tour](https://www.spreaker.com/episode/power-trip-announce-spring-2027-north-american-tour--76740065) - Spreaker
+- [Power Trip Lead Disrupting the Order 2027 North American Headlining To – Knotfest](https://knotfest.com/blogs/news/power-trip-lead-disrupting-the-order-2027-north-american-headlining-tour) - Knotfest
+- [Power Trip Announce 2027 North American Tour Dates](https://loudwire.com/power-trip-2027-tour-dates-north-america) - Loudwire
+- [Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More](https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concert-josh-homme-dave-gahan/) - Consequence.net
+- [Marl Lanegan - A Celebration to take place in Seattle - Northern Transmissions](https://northerntransmissions.com/marl-lanegan-a-celebration-to-take-place-in-seattle) - Northerntransmissions
+- [Mark Lanegan to Be Honored at Star-Studded Seattle Tribute Featuring Josh Homme, Dave Gahan, Greg Dulli, J Mascis & More - Glide Magazine](https://glidemagazine.com/333581/mark-lanegan-to-be-honored-at-star-studded-seattle-tribute-featuring-josh-homme-dave-gahan-and-more) - Glidemagazine
+- [Mark Lanegan - A Celebration In Seattle - Seattle Theatre Group](https://www.stgpresents.org/events/mark-lanegan-a-celebration-in-seattle) - Stgpresents
+- [It's Giving Tuesday and we're giving you the gift of future nights to remember 🖤🎶 (you can also give today to support our @stg_ece programs 🫶🏼) JUST ANNOUNCED: 🔸 Mark Lanegan](https://www.instagram.com/p/Dgam_OOGh_0) - Instagram
+- [Darius Rucker Claims the Rock Hall Is Prejudiced Against Blowfish](https://www.vulture.com/article/darius-rucker-claims-the-rock-hall-hates-his-blowfish.html) - Vulture
+- [Darius Rucker claims Rock & Roll Hall of Fame snubbed him and Hootie & the Blowfish](https://www.facebook.com/Vulture/posts/darius-rucker-is-claiming-that-the-rock-roll-hall-of-fame-has-actively-tried-to-/1518181783498523) - Facebook
+- [Prada Designs Onstage Outfits for Enhypen ‘Blood Saga’ Tour](https://wwd.com/fashion-news/fashion-scoops/prada-designs-enhypen-blood-saga-tour-looks-1239470062/) - WWD
+- [Prada has created custom looks for Prada Ambassadors ENHYPEN on the occasion of the “BLOOD SAGA” concert at Tokyo Dome in Tokyo.](https://www.threads.com/@prada/post/DgaTk6ZCBk-/prada-has-created-custom-looks-for-prada-ambassadors-enhypen-on-the-occasion-of) - Threads
+- [Today, during ENHYPEN's “BLOOD SAGA” world tour at Tokyo Dome, the ...](https://www.threads.com/@_jake_lips/post/DgaYU4dEv4S/today-during-enhype-ns-blood-saga-world-tour-at-tokyo-dome-the-members-wore) - Threads
+- [Prada Designs Enhypen’s ‘Blood Saga’ Tour Looks](https://wwd.com/fashion-news/fashion-scoops/prada-designs-enhypen-blood-saga-tour-looks-1239470062) - Wwd
+- [Moon on X: "PRADA designs stage outfits for ENHYPEN's 'BLOOD SAGA' tour ...](https://x.com/moonandenhypen/status/2127649882152591796) - X
+- [Loathe Tap Truck Violence, Lip Critic for Spring North American Tour](https://exclaim.ca/music/article/loathe-tap-truck-violence-lip-critic-for-spring-north-american-tour) - Exclaim!
+- [Loathe Announce Spring 2027 North American Tour](https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour/) - Consequence.net
+- [PRESIDENT Schedule 2027 North American Tour](https://exclaim.ca/music/article/president-schedule-2027-north-american-tour) - Exclaim!
+- [Loathe Announce 2027 North American Tour With Lip Critic, Truck Violence, and bucki sugar - Metal Injection](https://metalinjection.net/tour-dates/loathe-2027-tour-dates) - Metalinjection
+- [Loathe Announce Spring 2027 North American Tour](https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour) - Consequence
+- [Loathe announce new tour](https://theneedledrop.com/news/loathe-announce-new-tour) - Theneedledrop
+- [Loathe Announce North American 'No Stranger to You' Tour for Spring 2027](https://press.evvntly.com/posts/loathe-no-stranger-to-you-tour-2027) - Evvntly
+- [Loathe Announce 2027 North American Tour: 18 Dates, Three Festivals - Loaded Radio](https://loadedradio.com/loathe-tour-2027-north-america) - Loadedradio
+- [Loathe Announce 2027 North American Tour With Lip Critic](https://themosh.net/loathe-no-stranger-to-you-tour-2027) - Themosh
+- [The Vapors' lead frontman, Dave Fenton, announces that he’s quitting the band 14 years after Parkinson’s diagnosis: ‘The time has come, after 10 fantastic years'](https://timesofindia.indiatimes.com/entertainment/english/music/news/the-vapors-lead-frontman-dave-fenton-announces-that-hes-quitting-the-band-14-years-after-parkinsons-diagnosis-the-time-has-come-after-10-fantastic-years/articleshow/136320926.cms) - The Times of India
+- [Message from Dave Fenton: The time has come, after 10 fantastic years, for me to put my feet up! Parkinson's only goes in one direction and although I'm managing well on a day to day basis, I feel I'](https://www.facebook.com/groups/Theactualvapors/posts/10165538584050692) - Facebook
+- [Singer of massive ’80s hit announces retirement amid Parkinson’s battle \| KTLA](https://ktla.com/news/local-news/singer-of-massive-80s-hit-announces-retirement-amid-parkinsons-battle) - Ktla
+- [The Vapors frontman steps back due to Parkinson's](https://www.bbc.co.uk/news/articles/ck1wr9qxnjzwo) - Bbc
+- [Frontman for '80s iconic hit 'Turning Japanese' quits group after Parkinson's disease diagnosis](https://pagesix.com/2026/11/30/entertainment/frontman-for-80s-iconic-hit-turning-japanese-quits-group-after-parkinsons-disease-diagnosis) - Pagesix
