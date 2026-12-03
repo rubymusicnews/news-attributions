@@ -1,0 +1,68 @@
+# Sources for 2026-12-03 News Episode 
+- [Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time](https://abcnews.com/Entertainment/wireStory/spotify-wrapped-2026-bad-bunny-makes-history-streamed-138596483) - Abcnews.com
+- [Spotify Wrapped 2026: How to See Your Top Songs, Artists, Plus New Features Like Audio Twin](https://www.teenvogue.com/story/spotify-wrapped-2026-how-to-see-your-top-songs-new-features-audio-twin) - Teen Vogue
+- [Celebs Face the Music on Their Listening Habits in Spotify’s First Global Wrapped Ad](https://www.adweek.com/creativity/celebs-face-the-music-on-their-listening-habits-in-spotifys-first-global-wrapped-ad/) - Adweek
+- [Spotify-Nutzer: Linkin Park wurde dieses Jahr in Deutschland am meisten gestreamt](https://www.faz.net/aktuell/feuilleton/musik-und-buehne/spotify-jahresrueckblick-linkin-park-ist-meistgestreamte-band-in-deutschland-201739000.html) - Faz.net
+- [The Spotify Wrapped 2026 Stats for Over 40 Rock + Metal Bands](https://loudwire.com/spotify-wrapped-2026-stats-rock-metal-bands-wendys/) - Loudwire
+- [Musikalischer Jahresrückblick: Linkin Park führt Spotify-Jahrescharts in Deutschland an](https://www.tagesspiegel.de/gesellschaft/dpa-musikalischer-jahresruckblick-linkin-park-fuhrt-spotify-jahrescharts-in-deutschland-an-16357397.html) - Der Tagesspiegel
+- [Bon Jovi Add New Stadium Shows to 2027 “Forever Tour”](https://consequence.net/2026/12/bon-jovi-2027-forever-tour-new-stadium-europe-dates/) - Consequence.net
+- [Bon Jovi Add New Stadium Shows to 2027 "Forever Tour"](https://consequence.net/2026/12/bon-jovi-2027-forever-tour-new-stadium-europe-dates) - Consequence
+- [Bon Jovi adds 2027 "Forever Tour" stops in Nashville, Atlanta and D.C.: Dates, presales and tickets \| SeatGeek](https://seatgeek.com/blog/bon-jovi-adds-forever-tour-stops-in-nashville-atlanta-and-dc-dates-presales-and-tickets) - Seatgeek
+- [Bon Jovi 2027 Tour Dates & Tickets: All 19 Shows](https://www.themetalverse.net/bon-jovi-tour-2027) - Themetalverse
+- [Bon Jovi Expands 2027 Forever Tour With 7 New U.S. & European Shows](https://www.jambase.com/article/bon-jovi-tour-dates-europe-us-2027) - Jambase
+- [Taylor Swift Had A 7-Word Response When Asked How She’ll Follow Up The Eras Tour](https://www.cinemablend.com/streaming-news/taylor-swift-7-word-response-how-follow-up-eras-tour) - CinemaBlend
+- [Taylor Swift talks wedding, tour plans in The Hollywood Reporter cover](https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007) - Usatoday
+- [Taylor Swift Interviewed by Julia Roberts](https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228) - Hollywoodreporter
+- [Hit songwriter Kamille to represent UK at Eurovision 2027](https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o) - BBC News
+- [Eurovision 2027's UK entry is REVEALED as Little Mix songwriter Kamille after this year's act was branded a 'national embarrassment' following last-place finish](https://www.dailymail.com/tvshowbiz/article-16339765/UKs-new-Eurovision-act-revealed.html) - Dailymail.com
+- [Eurovision 2027: Hit songwriter Kamille to represent UK](https://www.bbc.com/news/articles/crgqxzjyvlq7o) - Bbc
+- [Birmingham & UK News on Facebook: "Grammy award-winning singer and songwriter Kamille will represent the United Kingdom at the Eurovisi…"](https://www.facebook.com/crimebirmingham/posts/grammy-award-winning-singer-and-songwriter-kamille-will-represent-the-united-kin/1781388913988451) - Facebook
+- [United Kingdom: Kamille to Eurovision 2027](https://eurovisionworld.com/esc/united-kingdom-kamille-to-eurovision-2027) - Eurovisionworld
+- [Slayyyter Announces the Wor$t Man in the World Tour](https://pitchfork.com/story/slayyyter-announces-the-wordollart-man-in-the-world-tour/) - Pitchfork
+- [Slayyyter Announces 2027 “wor$t man in the world tour”](https://consequence.net/2026/12/slayyyter-2027-worst-man-in-the-world-arena-tour/) - Consequence.net
+- [Slayyyter announces 41-date arena tour with The Dare, Pretty Sick and Sextile](https://www.thefader.com/2026/12/02/slayyyter-2027-arena-tour-the-dare-pretty-sick-sextile) - The FADER
+- [Slayyyter 2027 arena tour with the dare and pretty sick](https://www.facebook.com/EricAlperPR/posts/slayyyter-is-taking-wort-man-in-the-world-to-arenas-across-north-america-and-eur/1744699843992351) - Facebook
+- [Is Justin Timberlake's "What Goes Around...Comes Around" About Ex ...](https://www.yahoo.com/entertainment/videos/justin-timberlakes-goes-around-comes-001016933.html) - Yahoo
+- [Slayyyter announces wor$t man in the world arena tour](https://www.pastemagazine.com/music/slayyyter/slayyyter-announces-worst-man-in-the-world-arena-tour) - Pastemagazine
+- [Slayyyter Maps Out 2027 Arena Tour](https://consequence.net/2026/12/slayyyter-2027-worst-man-in-the-world-arena-tour) - Consequence
+- [Brit Awards spotlights next big stars with Critics' Choice nominees](https://www.bbc.co.uk/news/articles/cvde164y7ypjo) - BBC News
+- [Brit Awards spotlights next stars with Critics' Choice nominees](https://www.bbc.com/news/articles/cvde164y7ypjo) - Bbc
+- [2027 BRITs Critics' Choice shortlist revealed 03 Dec 2026](https://www.recordoftheday.com/news-and-press/2027-brits-critics-choice-shortlist-revealed) - Recordoftheday
+- [2027 BRITs Critics Choice Shortlist Revealed: See the Names](https://www.billboard.com/music/awards/2027-brits-critics-choice-shortlist-1236393058) - Billboard
+- [Funksaxofonist Maceo Parker speelde met James Brown en Prince: ‘Maceo, blow your horn!’](https://www.nrc.nl/nieuws/2026/12/02/funksaxofonist-maceo-parker-speelde-met-james-brown-en-prince-maceo-blow-your-horn-a4942879) - Www.nrc.nl
+- [Maceo Parker Dead: Saxophonist for James Brown and Prince Was 83](https://variety.com/2026/music/obituaries-people-news/maceo-parker-dead-saxophone-player-james-brown-prince-1236963376) - Variety
+- [Maceo Parker, NC native and innovative saxophonist for James Brown and Prince, has died :: WRAL.com](https://www.wral.com/news/local/music-maceo-parker-dead) - Wral
+- [We are deeply saddened by the passing of the great Maceo Parker. The legendary saxophonist helped define the sound of souls and funk with James Brown and Parliament](https://www.facebook.com/officialpaisleypark/posts/we-are-deeply-saddened-by-the-passing-of-the-great-maceo-parkerthe-legendary-sax/1463909669228745) - Facebook
+- [Maceo Parker, Legendary Saxman for James Brown and Prince, Dead at 83](https://www.rollingstone.com/music/music-news/maceo-parker-james-brown-parliament-prince-dead-obituary-1234728758) - Rollingstone
+- [Super Bowl Lands Music Superstar For Its Pregame Show](https://www.huffpost.com/entry/super-bowl-pregame-show_n_6b0fe253e4b0df7d95830d6f) - HuffPost
+- [Alicia Keys will headline Super Bowl LXI pregame show at SoFi Stadium](https://www.kptv.com/2026/12/01/alicia-keys-headline-super-bowl-pregame-show) - Kptv
+- [Alicia Keys will headline Super Bowl LXI pregame show at SoFi Stadium](https://www.wandtv.com/2026/12/01/alicia-keys-headline-super-bowl-pregame-show) - Wandtv
+- [Alicia Keys to headline Super Bowl LXI pregame show - ABC News](https://abcnews.com/GMA/Culture/alicia-keys-headline-super-bowl-lxi-pregame-show/story?id=138572301) - Abcnews
+- [Alicia Keys 2027 Super Bowl Opening Ceremony Performance Announced](https://www.billboard.com/music/rb-hip-hop/alicia-keys-2027-super-bowl-opening-ceremony-performance-1236392337) - Billboard
+- [Alicia Keys announced as pregame performer for Super Bowl LXI - ESPN](https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys) - Espn
+- [In 2018, Demi Lovato came 'so close to Literally Death'; years later, she reflects on the same, saying how it changed her life: 'I'm so humbled and appreciative of everything that comes my way now'](https://timesofindia.indiatimes.com/entertainment/english/music/news/in-2018-demi-lovato-came-so-close-to-literally-death-years-later-she-reflects-on-the-same-saying-how-it-changed-her-life-im-so-humbled-and-appreciative-of-everything-that-comes-my-way-now/articleshow/136365047.cms) - The Times of India
+- [Demi Lovato Says 2018 Overdose Changed Her Perspective on Career](https://www.billboard.com/music/pop/demi-lovato-drug-overdose-perspective-career-1236392102) - Billboard
+- [Ugandan music icon Jose Chameleone dies days before farewell concert](https://abcnews.com/International/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591103) - Abcnews.com
+- [Ugandan music icon Jose Chameleone dies days before farewell concert](https://abcnews.com/Entertainment/wireStory/ugandan-music-icon-jose-chameleone-dies-days-farewell-138591105) - Abcnews.com
+- [Ugandan musician Jose Chameleone dies days before farewell concert \| AP News](https://apnews.com/article/uganda-jose-chameleone-death-d5fe26c3eefc0cf1327fd47d3d1428cb) - Apnews
+- [WGN TV on Facebook: "Ugandan musician Joseph Mayanja, who performed as Jose Chameleone, has died, his family said Wednesd…"](https://www.facebook.com/WGNTV/posts/ugandan-musician-joseph-mayanja-who-performed-as-jose-chameleone-has-died-his-fa/1725776369145063) - Facebook
+- [DW Africa on Facebook: "Tributes are pouring in as Uganda and the wider region mourn the loss of music star Jose Chameleone,…"](https://www.facebook.com/dw.africa/posts/tributes-are-pouring-in-as-uganda-and-the-wider-region-mourn-the-loss-of-music-s/1576290074534879) - Facebook
+- [Chameleone Unites East Africa in Death As He Did in Life](https://nilepost.co.ug/news/392357/chameleone-unites-east-africa-in-death-as-he-did-in-life) - Nilepost
+- [Britney Spears Marks 45th Birthday With Archival Zine](https://www.spinmagazine.com/2026/12/britney-spears-45th-birthday-zine/) - Spinmagazine.com
+- [Britney Spears Gets Nostalgic in Rare Interview on Her 45th Birthday](https://www.usmagazine.com/celebrity-news/news/britney-spears-reflects-on-career-in-rare-birthday-interview/) - Us Weekly
+- [Humberto Leon Pays Tribute to Britney Spears with a New Zine and Collection](https://fuckingyoung.es/britney-spears-celebrates-her-visual-legacy-with-the-forever-zine/) - Fuckingyoung.es
+- [Britney Spears Inspires New Zine Project With A-List Contributions](https://www.hollywoodreporter.com/music/music-news/britney-spears-photos-zine-merch-collection-humberto-leon-1236766592) - Hollywoodreporter
+- [Britney Spears announces ‘Britney: The Forever Zine’ on 45th birthday \| KTLA](https://ktla.com/entertainment/britney-spears-announces-britney-the-forever-zine-on-45th-birthday) - Ktla
+- [Britney Spears Marks 45th Birthday With Archival Zine](https://www.spinmagazine.com/2026/12/britney-spears-45th-birthday-zine) - Spinmagazine
+- [WePresent \| Download a zine celebrating the legacy of pop icon Britney Spears](https://wepresent.wetransfer.com/stories/britney-spears-the-forever-zine) - Wetransfer
+- [Britney Spears Celebrates 45th Birthday With B Tiny Jewelry Launch, New Zine & Merch Collection - NewsBreak](https://www.newsbreak.com/just-jared-291401107/5043597199497-britney-spears-celebrates-45th-birthday-with-b-tiny-jewelry-launch-new-zine-merch-collection) - Newsbreak
+- [【ZEROTOKYO 12月EVENT情報】Steve Angello、Denis Sulta、MAU P、Marlon Hoffstadtら世界を牽引するトップアーティストがラインナップ！](https://prtimes.jp/main/html/rd/p/000000459.000050845.html) - Prtimes.jp
+- [テクノとトランスを掛け合わせた一度で二度美味しいハイエナジーパーティー【INTERFACE】1周年記念のスペシャル回!!](https://prtimes.jp/main/html/rd/p/000000460.000050845.html) - Prtimes.jp
+- [ESSENCE at ZEROTOKYO · 29 Dec 2026: times & tickets \| TechnoBeats](https://technobeatscloud.com/en/events/event/essence-techno-house-zerotokyo-2026-12-29) - Technobeatscloud
+- [Mau P - HOUSE / TECH HOUSE - at ZEROTOKYO, Tokyo · Tickets](https://ra.co/events/2541049) - Ra
+- [ESSENCE - Anfisa Letyago - TECHNO - · Dec 19, 2026](https://underowl.net/en/calendar/event/17444) - Underowl
+- [Why Mid-Size Rooms Are the Best Place to See a Band Right Now](https://www.spinmagazine.com/2026/12/why-mid-size-rooms-are-the-best-place-to-see-a-band-right-now/) - Spinmagazine.com
+- [Why Mid-Size Rooms Are the Best Place to See a Band Right Now](https://www.yahoo.com/entertainment/music/concerts/articles/why-mid-size-rooms-best-154736197.html) - Yahoo
+- [Why Mid-Size Rooms Are the Best Place to See a Band Right Now](https://www.spinmagazine.com/2026/12/why-mid-size-rooms-are-the-best-place-to-see-a-band-right-now) - Spinmagazine
+- [DJ Snake: Lean On began my special relationship with Indian fans](https://timesofindia.indiatimes.com/entertainment/english/music/news/dj-snake-lean-on-began-my-special-relationship-with-indian-fans/articleshow/136368434.cms) - The Times of India
+- [DJ Snake is making his way back to India! 🎧❤️ After cancelling his tour ...](https://www.facebook.com/DelhiTimesOnline/posts/dj-snake-is-making-his-way-back-to-india-%EF%B8%8Fafter-cancelling-his-tour-earlier-this/1603886631772469) - Facebook
