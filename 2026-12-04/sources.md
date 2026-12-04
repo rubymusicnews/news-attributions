@@ -1,0 +1,73 @@
+# Sources for 2026-12-04 News Episode 
+- [Pink Floyd Unearth Previously Unheard Version of “Dogs” Ahead of Animals 50th Anniversary: Stream](https://consequence.net/2026/12/pink-floyd-dogs-unheard-version/) - Consequence.net
+- [Pink Floyd Release Early Version of ‘Dogs’ to Mark 50th Anniversary of Animals Cover Shoot](https://www.rollingstone.com/music/music-news/pink-floyd-dogs-50th-animals-1235668354/) - Rolling Stone
+- [Pink Floyd Share Previously Unheard Version of "Dogs"](https://consequence.net/2026/12/pink-floyd-dogs-unheard-version) - Consequence
+- [Pink Floyd unearth unheard rare recording and six unseen photos from their Animals album \| GuitarPlayer](https://www.guitarplayer.com/music/pink-floyd-unearth-unheard-rare-recording-and-six-unseen-photos-from-their-legendary-animals-album-shoot) - Guitarplayer
+- [Pink Floyd: early Dogs version and Animals 50 edition](https://karlobag.eu/en/music/pink-floyd-unveils-early-version-of-dogs-ahead-of-the-50th-anniversary-edition-o-diz5r) - Karlobag
+- [Pink Floyd Celebrates 'Animals' Anniversary With Unreleased 'Dogs'](https://www.rollingstone.com/music/music-news/pink-floyd-dogs-50th-animals-1235668354) - Rollingstone
+- [2026 Wrapped for Artists: Celebrate Your Biggest Fans with New Stories, Super Listener Insights, and Music Videos](https://musically.com/2026/12/03/2026-wrapped-for-artists-celebrate-your-biggest-fans-with-new-stories-super-listener-insights-and-music-videos/) - Music Ally
+- [2026 Wrapped for Artists Is Here – Spotify for Artists](https://artists.spotify.com/blog/2026-wrapped-for-artists) - Spotify
+- [2026 Wrapped Celebrates the People Behind the Music, Stories, and Moments of the Year — Spotify](https://newsroom.spotify.com/2026-12-02/2026-wrapped-for-artists-creators-authors-advertisers) - Spotify
+- [Spotify Wrapped 2026 for Artists reveals more about your biggest fans - RouteNote Blog](https://routenote.com/blog/spotify-wrapped-2026-for-artists) - Routenote
+- [2026 Spotify Wrapped for Artists - Music Ally](https://musically.com/2026/12/03/2026-spotify-wrapped-for-artists) - Musically
+- [Taylor Swift vows to do 'whatever I need' to protect her music from AI; singer says: Whether it's a fake picture of my wedding or a strange song prompted by my music, it's all...](https://timesofindia.indiatimes.com/technology/tech-news/taylor-swift-vows-to-do-whatever-i-need-to-protect-her-music-from-ai-singer-says-whether-its-a-fake-picture-of-my-wedding-or-a-strange-song-prompted-by-my-music-its-all-/articleshow/136408769.cms) - The Times of India
+- [Taylor Swift on married life, wedding privacy, AI and the freedom to make music her way](https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/taylor-swift-gets-candid-about-married-life-wedding-privacy-ai-pics-and-the-freedom-to-make-music-her-way/photostory/136397380.cms) - The Times of India
+- [Taylor Swift on Protecting Music from AI: "We Need Guardrails"](https://consequence.net/2026/12/taylor-swift-ai-music-comments) - Consequence
+- [Taylor Swift talks wedding, tour plans in The Hollywood Reporter cover](https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007) - Usatoday
+- [Taylor Swift speaks out against AI](https://www.pastemagazine.com/article/taylor-swift-speaks-out-against-ai) - Pastemagazine
+- [Taylor Swift speaks out against AI](https://www.pastemagazine.com/music/taylor-swift/taylor-swift-speaks-out-against-ai) - Pastemagazine
+- [Taylor Swift is determined to protect her music from AI \| Contactmusic.com](https://www.contactmusic.com/story/467/3655924/taylor-swift-is-determined-to-protect-her-music-from-ai) - Contactmusic
+- [Coldplay’s Chris Martin Announces Surprise Show in Brazil to Support Amazonian Communities](https://consequence.net/2026/12/coldplay-chris-martin-brazil-benefit-show/) - Consequence.net
+- [Coldplay's Chris Martin Announces Surprise Benefit Concert in Brazil](https://consequence.net/2026/12/coldplay-chris-martin-brazil-benefit-show) - Consequence
+- [Chris Martin is playing a surprise benefit show in Belém tonight, and wants song requests by letter · Dork](https://readdork.com/news/chris-martin-playing-surprise-benefit-show-belem) - Readdork
+- [Consequence on Facebook: "Chris Martin is trading stadiums for a considerably more intimate setting, all in name of a good cau…"](https://www.facebook.com/consequence/posts/chris-martin-is-trading-stadiums-for-a-considerably-more-intimate-setting-all-in/1644994221001676) - Facebook
+- [Coldplay Xtra on Facebook: "Chris Martin expected to perform a benefit show at Theatro da Paz in Belém, Brazil tomorrow 🇧🇷🎹✨ All…"](https://www.facebook.com/coldplayxtra/posts/chris-martin-expected-to-perform-a-benefit-show-at-theatro-da-paz-in-bel%C3%A9m-brazi/1756515275834177) - Facebook
+- [Kacey Musgraves’ Christmas Album Could Have Been a Holiday Lark. It Became a Classic](https://www.rollingstone.com/music/music-features/kacey-musgraves-christmas-album-became-a-classic-1235668349/) - Rolling Stone
+- [Kacey Musgraves Christmas Album Is a Holiday Classic](https://www.rollingstone.com/music/music-features/kacey-musgraves-christmas-album-became-a-classic-1235668349) - Rollingstone
+- [Prime Video in Production on Brand New Documentary with British Rapper Aitch](http://www.thefutoncritic.com/news/2026/12/03/prime-video-in-production-on-brand-new-documentary-with-british-rapper-aitch-111212/20261203amazon02/) - Thefutoncritic.com
+- [Prime Video In Production On Brand New Documentary with Brit](https://press.amazonmgmstudios.com/us/en/press-release/prime-video-in-production-on-brand-new-documentary) - Amazonmgmstudios
+- [Prime Video Announces It Has Greenlit An Aitch Docuseries - Future of the Force](https://thefutureoftheforce.com/2026/12/03/prime-video-announces-it-has-greenlit-an-aitch-docuseries/amp) - Thefutureoftheforce
+- [Prime Video Announces It Has Greenlit An Aitch Docuseries](https://thefutureoftheforce.com/2026/12/03/prime-video-announces-it-has-greenlit-an-aitch-docuseries) - Thefutureoftheforce
+- [Prime Video In Production On Brand New Documentary with Brit](http://press.amazonmgmstudios.com/us/en/press-release/prime-video-in-production-on-brand-new-documentary) - Amazonmgmstudios
+- [Manchester rapper Aitch is getting a six-part Prime Video documentary, looking behind the scenes at his music, The Voice UK coaching & acting career, and the man behind the Brit Awards and Top 10 hits](https://secretmanchester.com/aitch-prime-video-documentary-series-manchester-rapper) - Secretmanchester
+- [Prime Video teases docuseries with rapper Aitch, seeks 'subversive' scripted \| News \| C21Media](https://www.c21media.net/news/prime-video-teases-docuseries-with-rapper-aitch-seeks-subversive-scripted) - C21media
+- [Tems emerges Apple Music’s most-streamed artiste in Africa for 2026](https://punchng.com/tems-emerges-apple-musics-most-streamed-artiste-in-africa-for-2026/) - The Punch
+- [Nigerian Singer Tems Named Apple Music's Most-Streamed Artist in Africa for 2026 ...](https://www.instagram.com/p/DgfsTeyRAIf) - Instagram
+- [Tems emerges Apple Music's most-streamed artiste in Africa for 2026](https://punchng.com/tems-emerges-apple-musics-most-streamed-artiste-in-africa-for-2026) - Punchng
+- [Tems is Africa's most streamed artist for 2026 - Ripples Nigeria](https://www.ripplesnigeria.com/tems-is-africas-most-streamed-artist-for-2026) - Ripplesnigeria
+- [Nigerian star Tems is Africa's most-streamed artist on Apple Music for 2026, according to ...](https://x.com/cobbo3/status/2128622841897812174) - X
+- [Tems is Apple Music's most-streamed artist in Africa 2026](https://www.facebook.com/olorisupergalmedia/posts/niigerian-singer-tems-has-emerged-as-the-most-streamed-artist-on-apple-music-in-/122324553296197731) - Facebook
+- [Justin Timberlake sparks new rift with *NSYNC bandmates after scrapping reunion plans: report](https://pagesix.com/2026/12/02/entertainment/justin-timberlake-sparks-new-rift-with-nsync-bandmates-after-scrapping-reunion-plans-report/) - Page Six
+- [Justin Timberlake's Documentary Plagued by *NSYNC Reunion Drama](https://www.tmz.com/2026/12/02/nsync-reunion-caused-justin-timberlake-documentary-delays) - Tmz
+- [Justin Timberlake's disappointing reunion update sparks rift with 'NSYNC' members](https://www.thenews.com.pk/latest/1426163-justin-timberlakes-disappointing-reunion-update-sparks-rift-with-nsync-members) - Thenews
+- [Justin Timberlake no longer on speaking terms with NSYNC bandmates after 'bait and switch' on reunion plans, report claims \| Daily Mail Online](https://www.dailymail.com/tvshowbiz/article-16342945/justin-timberlake-nsync-reunion-documentary.html) - Dailymail
+- [Justin Timberlake sparks new rift with *NSYNC bandmates after scrapping reunion plans: report](https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-sparks-rift-nsync-021722064.html) - Yahoo
+- [Justin Timberlake reportedly said bye bye bye to a long-awaited *NSYNC reunion. 👀 The singer and his former bandmates — JC Chasez, Lance Bass, Joey Fatone and Chris Kirkpatrick](https://www.instagram.com/p/DgfMv5WmEFV) - Instagram
+- [Predicting Every Feature On Don Toliver’s New Album ‘NITROUS’](https://hiphopwired.com/3069911/don-toliver-nitrous-features/) - Hip-Hop Wired
+- [Don Toliver's New Album 'Nitrous': Tracklist, Features, Producers, and Everything You Need to Know](https://www.complex.com/music/a/dimassanfiorenzo/don-toliver-nitrous-album-tracklist-features) - Complex
+- [Don Toliver Continues Banner Year With 'NITROUS' Album: Stream It Now](https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508) - Billboard
+- [Rap Direct on Instagram: "Don Toliver and Tame Impala are joining forces for a collaboration dropping next Friday on Don’s upc…"](https://www.instagram.com/p/DgQqqAgE2Sk) - Instagram
+- [Predicting Every Feature On Don Toliver’s New Album ‘NITROUS’](https://hiphopwired.com/3069911/don-toliver-nitrous-features) - Hiphopwired
+- [Watch Interpol’s Arresting ‘Tiny Desk’ Concert Debut](https://www.rollingstone.com/music/music-news/interpol-tiny-desk-concert-1235669353/) - Rolling Stone
+- [Interpol Perform Intimate, Brooding Tiny Desk Concert: Watch](https://consequence.net/2026/12/interpol-tiny-desk-concert-watch/) - Consequence.net
+- [Interpol Make Brooding Tiny Desk Concert Debut: Watch](https://consequence.net/2026/12/interpol-tiny-desk-concert-watch) - Consequence
+- [Watch Interpol’s Arresting ‘Tiny Desk’ Concert Debut](https://www.yahoo.com/entertainment/music/concerts/articles/watch-interpol-arresting-tiny-desk-192446865.html) - Yahoo
+- [Watch Interpol's Arresting 'Tiny Desk' Concert](https://www.rollingstone.com/music/music-news/interpol-tiny-desk-concert-1235669353) - Rollingstone
+- [Qulture Pop on Instagram: "New York post-punk revival stalwarts Interpol have finally made their long-awaited debut on the icon…"](https://www.instagram.com/reel/DggQOrSz_Ck) - Instagram
+- ['Insufferable' Taylor Swift Accused of 'Making Everything About Herself' After She's Asked About Fellow Music Star's Concert Policy](https://radaronline.com/p/taylor-swift-accused-making-everything-about-herself-concert-policy/) - Radaronline.com
+- ['Insufferable' Taylor Swift Accused of 'Making Everything About Herself' After She's Asked About Fellow Music Star's Concert Policy](https://radaronline.com/p/taylor-swift-accused-making-everything-about-herself-concert-policy) - Radaronline
+- ['Insufferable' Taylor Swift Accused of 'Making Everything About Herself' After She's Asked About Fellow Music Star's Concert Policy](https://www.aol.com/articles/insufferable-taylor-swift-accused-making-222245000.html) - Aol
+- [Morphine’s ‘Cocoon’ is Mark Sandman’s Final Transmission](https://www.spinmagazine.com/2026/12/morphine-interview/) - Spinmagazine.com
+- [Morphine's Cocoon album released 30 years after recording](https://www.facebook.com/theartsdesk/posts/-morphine-cocoon-a-shelved-album-by-the-us-cult-band-finally-sees-the-light-almo/1725636439572920) - Facebook
+- [New Morphine record of late-'90s songs sounds ‘as if it could have been recorded yesterday’](https://www.bostonglobe.com/2026/12/02/arts/morphine-album-cocoon) - Bostonglobe
+- [Morphine’s ‘Cocoon’ is Mark Sandman’s Final Transmission - SPIN](https://www.spinmagazine.com/2026/12/morphine-interview) - Spinmagazine
+- [The Distillers Announce First Album in 24 Years, Unleash Single “Black Daffodils”: Stream](https://consequence.net/2026/12/the-distillers-new-album-single-black-daffodils/) - Consequence.net
+- [The Distillers announce first album for nearly 24 years,… \| Kerrang!](https://www.kerrang.com/the-distillers-announce-first-album-for-24-years-prey-along-with-new-single-black-daffodils) - Kerrang
+- [THE DISTILLERS on Instagram: "ANNOUNCING THE LONG AWAITED RELEASE OF THE DISTILLERS ALBUM 'PREY' OUT ON FEBRUARY 12TH, 2027. NEW S…"](https://www.instagram.com/p/DgftUdKG2QS) - Instagram
+- [The Distillers Announce New Album 'Prey': Hear "Black Daffodils"](https://stereogum.com/2525542/the-distillers-announce-first-new-album-in-24-years/music) - Stereogum
+- [The Distillers Announce First Album in 24 Years, Unleash Single "Black Daffodils"](https://consequence.net/2026/12/the-distillers-new-album-single-black-daffodils) - Consequence
+- [News: The Distillers Announce First Studio Album in Nearly 24 Years – New Noise Magazine](https://newnoisemagazine.com/news-the-distillers-announce-first-studio-album-in-nearly-24-years) - Newnoisemagazine
+- [The Distillers Announce New Album 'PREY', Their First In 24 Years](https://rocksound.tv/news/the-distillers-announce-new-album-prey-their-first-in-24-years) - Rocksound
+- [Van luistertrends tot hitlijsten: wat zegt Spotify Wrapped over de staat van de muziek](https://newsmonkey.be/van-luistertrends-tot-hitlijsten-wat-zegt-spotify-wrapped-over-de-staat-van-de-muziek/) - Newsmonkey.be
+- [Gold and platinum. @juldetp is the most listened to artist of the year on Spotify in Belgium.](https://www.instagram.com/p/DgcvSBjo1ks) - Instagram
+- [Spotify Wrapped 2026 is out, and for Belgium the story is clear. Gedoe, the second album by ...](https://www.instagram.com/p/DgfgrXUoCXF) - Instagram
