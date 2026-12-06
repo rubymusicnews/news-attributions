@@ -1,0 +1,71 @@
+# Sources for 2026-12-06 News Episode 
+- [U2 Are Heading on Their First Major Tour Since 2019 — Here’s Where You Can Find Tickets](https://www.rollingstone.com/product-recommendations/tickets/where-to-buy-u2-greatest-show-on-earth-tour-tickets-1235670294/) - Rolling Stone
+- [U2's 2027 World Tour: How to Get Tickets](https://consequence.net/2026/12/u2-2027-the-greatest-show-on-earth-tour-how-to-get-tickets) - Consequence
+- [Ticketmaster on Facebook: "The Greatest Show On Earth World Tour is coming to North America! Get ready to see U2 in 2027. Sign …"](https://www.facebook.com/Ticketmaster/posts/the-greatest-show-on-earth-world-tour-is-coming-to-north-america-get-ready-to-se/1647089880792896) - Facebook
+- [The Greatest Show on Earth set for North America – U2.com](https://www.u2.com/blogs/news/the-greatest-show-on-earth-set-for-north-america) - U2
+- [Where to Buy U2 Tickets: Best Prices, Promo Codes](https://www.rollingstone.com/product-recommendations/tickets/where-to-buy-u2-greatest-show-on-earth-tour-tickets-1235670294) - Rollingstone
+- [MetLife Stadium on Facebook: "U2’s The Greatest Show On Earth World Tour 2027 is coming to MetLife Stadium on August 26 & 28 with …"](https://www.facebook.com/MetLifeStadium/posts/u2s-the-greatest-show-on-earth-world-tour-2027-is-coming-to-metlife-stadium-on-a/1708225120890684) - Facebook
+- [How TikTok Became Music’s Ultimate Discovery and Fandom Engine](https://variety.com/2026/biz/news/how-tiktok-became-music-ultimate-discovery-fandom-engine-1236964816/) - Variety
+- [How TikTok Became Music's Ultimate Discovery, Fandom Engine](https://variety.com/2026/biz/news/how-tiktok-became-music-ultimate-discovery-fandom-engine-1236964816) - Variety
+- [94% of global hits went viral on TikTok first, reveals new 2026 Music Impact Report - Newsroom \| TikTok](https://newsroom.tiktok.com/94-of-global-hits-went-viral-on-tiktok-first-reveals-new-2026-music-impact-report?lang=en) - Tiktok
+- [TikTok's Impact on Music Discovery](https://www.youtube.com/watch?v=y3ThUJ7Fd3c) - Youtube
+- [TikTok says 94% of songs that entered the Billboard Global 200 in 2025 went viral on its platform first](https://www.musicbusinessworldwide.com/tiktok-says-94-of-songs-that-entered-the-billboard-global-200-in-2025-went-viral-on-its-platform-first) - Musicbusinessworldwide
+- [5 Seconds of Summer Celebrate 15th Anniversary Doing What They’ve Always Done Best](https://www.rollingstone.com/music/music-features/5-seconds-of-summer-unplugged-ep-15th-anniversary-1235669066/) - Rolling Stone
+- [5 Seconds of Summer Celebrate 15th Anniversary With New 'Unplugged' EP](https://www.rollingstone.com/music/music-features/5-seconds-of-summer-unplugged-ep-15th-anniversary-1235669066) - Rollingstone
+- [Universal Music Canada](https://www.universalmusic.ca/2026/12/04/5-seconds-of-summer-release-unplugged-vol-2) - Universalmusic
+- [5 SECONDS OF SUMMER RELEASE UNPLUGGED VOL.2](https://backstageaxxess.com/2026/12/5-seconds-of-summer-release-unplugged-vol-2) - Backstageaxxess
+- [5 Seconds of Summer release 'Unplugged Vol 2' - The Music Universe](https://themusicuniverse.com/5-seconds-of-summer-release-unplugged-vol-2) - Themusicuniverse
+- [Taylor Swift on Sabrina Carpenter & Collaborating With Other Artists](https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/) - Billboard
+- [Taylor Swift on Sabrina Carpenter & Collaborating With Other Artists](https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260) - Billboard
+- [Viral Pop on Instagram: "An iconic friendship 🥹✨ Taylor Swift gushed about collaborating with Sabrina Carpenter in new interv…"](https://www.instagram.com/p/DglHVaIJXOp) - Instagram
+- [Taylor Swift on What She Looks for in Collaborators Like Sabrina Carpenter](https://www.hollywoodreporter.com/music/music-features/taylor-swift-julia-roberts-interview-thr-sabrina-carpenter-1236769994) - Hollywoodreporter
+- [Taylor Swift Shares the ‘Vibe Check’ Behind Her Biggest Collaborations - Yahoo News UK](https://uk.news.yahoo.com/taylor-swift-shares-vibe-check-013000586.html) - Yahoo
+- [billboard on Instagram: "Taylor Swift is opening up about her collaboration process and what she looks for when working with …"](https://www.instagram.com/p/Dglpo40DbeW) - Instagram
+- [Bad Bunny's custom "5x" ring: Inside the 315-gemstone, 8-carat gold piece to celebrate his fifth most-streamed artist title](https://timesofindia.indiatimes.com/entertainment/english/music/news/bad-bunnys-custom-5x-ring-inside-the-315-gemstone-8-carat-gold-piece-to-celebrate-his-fifth-most-streamed-artist-title/articleshow/136481294.cms) - The Times of India
+- [Bad Bunny’s 315-Stone Spotify Ring Is Packed With Personal Details](https://wwd.com/pop-culture/celebrity-news/bad-bunny-spotify-championship-ring-jason-beverly-hills-1239481751) - Wwd
+- [Bad Bunny Receives Custom Ring with 315 Gemstones to ...](https://nz.news.yahoo.com/bad-bunny-receives-custom-ring-215239650.html) - Yahoo
+- [Bad Bunny Fifth Spotify Ring 2026 Explained](https://www.tiktok.com/discover/bad-bunny-fifth-spotify-ring-2026-explained) - Tiktok
+- [Bad Bunny with his five Spotify championship rings for being the ...](https://www.reddit.com/r/popculturechat/comments/1yb42ik/bad_bunny_with_his_five_spotify_championship) - Reddit
+- [Rammstein's Till Lindemann Premieres New Single & Music Video "Ohne Sex"](https://www.metalunderground.com/news/details.cfm?newsid=162623) - Metalunderground.com
+- [Rammstein's Till Lindemann Premieres New Single - in Metal News ( Metal Underground.com )](http://www.metalunderground.com/news/details.cfm?newsid=162623) - Metalunderground
+- [Till Lindemann Releases NSFW “Ohne Sex” Music Video, Announces 2027 Tour Dates](https://themosh.net/till-lindemann-ohne-sex-music-video-2027-tour) - Themosh
+- [Till Lindemann Ohne Sex single and vinyl formats](https://www.facebook.com/100063719040330/posts/till-lindemann-ohne-sexsingle-music-video-out-now-physical-pre-order-now-liveohn/1855986409868643) - Facebook
+- [𝗠𝗮𝗿𝗶𝗯𝗲𝗹 𝗥𝗶𝗼𝘀 𝗣𝗮𝘀𝗰𝘂𝗮𝗹 on Instagram: "𝗢𝗵𝗻𝗲 𝗦𝗲𝘅 [Single] Available: 19.02.2027 Pre-order: www.outoflineshop.de ▪︎ OHNE SEX (LIMITED MINIMAX…"](https://www.instagram.com/p/Dgi-qW1mqQ_) - Instagram
+- [Winners Of 2026 Asia Artist Awards – DAY 1](https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1) - soompi
+- [Here Are All The Winners Of the "2026 Asia Artists Awards (AAA)" Day 1 - Koreaboo](https://www.koreaboo.com/news/winners-2026-asia-artists-awards-aaa-day-1) - Koreaboo
+- [ATEEZ Win Album of the Year Daesang at AAA 2026 in Kaohsiung](https://www.facebook.com/100064505696542/posts/-ateez-win-big-at-aaa-2026-ateez-just-took-home-the-album-of-the-year-daesang-at/1574525704707604) - Facebook
+- [ATEEZ, RIIZE & ITZY Win Daesangs on Day 1 of 2026 Asia Artist Awards – Oppa Store](https://oppastore.com/blogs/k-pop-news-unfiltered/ateez-aaa-k-k-aaa-asia-artist) - Oppastore
+- [RIIZE, ITZY, ATEEZ Take Top Honors... Kim Seon-ho and Go Youn-jung Share Lead Actor/Actress Awards [AAA 2026] [Comprehensive Report] \| STARNEWS](https://www.starnewskorea.com/en/star/2026/12/05/2026120522455015857) - Starnewskorea
+- [2026 Asia Artist Awards: Kim Seon-ho, ATEEZ & Yeonjun Rule Day 1 \| AAA Winners \| t2ONLINE](https://t2online.in/screen/streaming/kim-seon-ho-and-go-youn-jung-win-big-on-asia-artist-awards-day-1--k-pop-stars-sweep-music-honours/2009653) - T2online
+- [Ariana Grande, Cortis top TikTok's 2026 music charts](https://www.philstar.com/entertainment/music/2026/12/05/2574809/ariana-grande-cortis-top-tiktoks-2026-music-charts) - Philippine Star
+- [The Year on TikTok 2026: The Moments We Already Miss - Newsroom \| TikTok](https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en) - Tiktok
+- [TikTok just revealed the songs, artists, and videos that defined its platform in 2026 - Tubefilter](https://www.tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026) - Tubefilter
+- [Dave & Tems claim UK's No.1 song on TikTok for 2026 \| Digital \| Music Week](https://www.musicweek.com/digital/read/dave-tems-claim-uk-s-no-1-song-on-tiktok-for-2026/095665) - Musicweek
+- [Ariana Grande, Cortis top TikTok's 2026 music charts \| Philstar.com](https://www.philstar.com/music/2026/12/05/2574809/ariana-grande-cortis-top-tiktoks-2026-music-charts) - Philstar
+- [Top Global Artists — Cortis Claims #1 on TikTok Year-End Chart](https://en.koreadaily.com/top-global-artists-cortis-tiktok) - Koreadaily
+- [Billboard - December 5, 2026](https://post.rlsbb.cc/billboard-december-5-2026/) - Rlsbb.cc
+- [Macklemore announces Australian tour after being axed from Ed Sheeran's shows over pro-Palestine comments](https://www.dailymail.com/tvshowbiz/article-16346545/Macklemore-announces-2027-australian-tour.html) - Dailymail.com
+- [ANNOUNCING ❤️✨ The return of the Mack! Macklemore will bring his legendary live show to arenas across Aus + NZ in June. Frontier Member presale](https://www.facebook.com/frontiertouring/posts/announcing-%EF%B8%8F-the-return-of-the-mack-macklemore-will-bring-his-legendary-live-sho/1617520320409553) - Facebook
+- [Macklemore Plots 2027 Arena Tour of Australia and New Zealand](https://www.billboard.com/music/rb-hip-hop/macklemore-2027-arena-tour-australia-new-zealand-1236393734) - Billboard
+- [MACKLEMORE Announces Australia & New Zealand Dates For 2027 - Spotlight Report](https://spotlightreport.net/music/concerts-festivals/macklemore-announces-australia-new-zealand-dates-for-2027) - Spotlightreport
+- [This Palestinian Rapper Just Performed on Macklemore’s Tour. Now He’s Telling His Full Story](https://www.rollingstone.com/music/music-features/palestinian-rapper-tamer-nafar-mackelmore-memoir-3gs-1235663035/) - Rolling Stone
+- [Palestinian Rapper Tamer Nafar's Story Is Being Told in '3Gs' Memoir](https://www.rollingstone.com/music/music-features/palestinian-rapper-tamer-nafar-mackelmore-memoir-3gs-1235663035) - Rollingstone
+- [Complex MENA on Instagram: "Tamer Nafar, widely recognised as the godfather of Arabic hip-hop and a founding member of DAM, is b…"](https://www.instagram.com/p/DggGSxxDTaw) - Instagram
+- [Tamer Nafar's Full Story Is Finally Being Told in '3Gs' Memoir](https://www.vibe.com/features/editorial/tamer-nafar-3gs-memoir-mackelmore-music-1235204591) - Vibe
+- [We Asked Everyone Their Favorite Song at Apple Music x Highsnobiety’s Replay Gallery](https://www.highsnobiety.com/p/apple-music-replay-gallery-2026/) - Highsnobiety
+- [Your guide to the must-see Black artists, events, and parties at Miami’s Art Basel 2026](https://thegrio.com/2026/12/02/your-guide-to-the-must-see-black-artists-events-and-parties-at-miamis-art-basel-2026) - Thegrio
+- [Apple Music Replay launches redesigned highlight reel and all-time view - Apple](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view) - Apple
+- [The Ultimate Guide to Miami Art Week 2026](https://www.modernluxury.com/ultimate-events-guide-miami-art-week-2026) - Modernluxury
+- [Eurovision Canada: Here's who voters chose to represent the country](https://www.cbc.ca/news/entertainment/eurovision-song-contest-canada-talk-9.7448488) - CBC News
+- [Let's TALK about it! @iamtalk has been voted in as Canada's first ever representative at the Eurovision Song contest! In a statement, Talk said](https://www.instagram.com/p/DgjU3L2Deot) - Instagram
+- [Talk will represent Canada in Eurovision 2027](https://eurovisionworld.com/esc/canada-talk-to-eurovision-2027) - Eurovisionworld
+- [Let's TALK about it! @iamtalk has been voted in as Canada's first ever representative at the #Eurovision Song contest! In a statement, Talk said](https://x.com/iHeartRadioCA/status/2129056925958455591) - X
+- [Canada has chosen its first-ever Eurovision contestant \| CBC News](https://www.reddit.com/r/canada/comments/1yd7qkh/canada_has_chosen_its_firstever_eurovision) - Reddit
+- [Eurovision Canada: Here's who voters chose to represent the country](https://ca.news.yahoo.com/eurovision-canada-heres-voters-chose-033000263.html) - Yahoo
+- ['Star Trek' Legend William Shatner Announces Debut Heavy Metal Tour](https://www.metalunderground.com/news/details.cfm?newsid=162622) - Metalunderground.com
+- [William Shatner's Metal Band Announces 2027 U.S. Tour Dates](https://loudwire.com/william-shatner-tour-dates-2027/) - Loudwire
+- [95-Year-Old William Shatner Announces Tour with Heavy ...](https://www.reddit.com/r/Music/comments/1yctuc6/95yearold_william_shatner_announces_tour_with) - Reddit
+- [William Shatner US metal tour with the *uckers](https://www.facebook.com/lambgoatmusic/posts/william-shatner-is-taking-his-metal-project-on-the-road-next-year-the-star-trek/1828574879270836) - Facebook
+- [WILLIAM SHATNER Announces Early 2027 Tour With His Heavy Metal Band - BLABBERMOUTH.NET](https://blabbermouth.net/news/william-shatner-announces-early-2027-tour-with-his-heavy-metal-band) - Blabbermouth
+- [William Shatner & The *uckers Announce 2027 Tour](https://consequence.net/2026/12/william-shatner-the-uckers-2027-tour) - Consequence
+- [William Shatner's Metal Band Announces 2027 U.S. Tour Dates](https://loudwire.com/william-shatner-tour-dates-2027) - Loudwire
