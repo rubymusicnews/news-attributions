@@ -1,0 +1,67 @@
+# Sources for 2026-12-07 News Episode 
+- [Drake’s ‘Fortnite’ Concert Breaks Global Digital Attendance Record](https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/) - Billboard
+- [Drake’s ‘Fortnite’ Concert Breaks Global Digital Attendance Record](https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368) - Billboard
+- [Drake's Fortnite Concert Becomes Game's Largest-Ever Live Event](https://www.hotnewhiphop.com/1017796-drake-fortnite-concert-largest-live-event) - Hotnewhiphop
+- [Drake 'Fortnite' Concert Attracts 19 Million Players](https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764) - Variety
+- [Variety’s Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: ‘Dance Your Ass Off and Have Fun’](https://variety.com/2026/music/news/justin-bieber-raye-variety-hitmakers-cardi-b-rodrigo-duff-1236966758/) - Variety
+- [Olivia Rodrigo Named Variety Songwriter of the Year Again as Liz Phair Presents Honor at Hitmakers Brunch](https://www.ibtimes.com.au/olivia-rodrigo-variety-songwriter-year-2026-1879903) - Ibtimes.com.au
+- [Hailey Bieber, Olivia Rodrigo and Cardi B lead the glamour parade at star-studded Variety's Hitmakers brunch](https://www.dailymail.com/tvshowbiz/article-16348091/hailey-bieber-olivia-rodrigo-cardi-b-variety-hitmakers.html) - Dailymail.com
+- [Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Justin Bieber](https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo) - Variety
+- [Cardi B, Amy Allen, and Andrew Watt Named 2026 Variety Hitmakers Honorees - WiLD 94.1](https://wild941.com/2026/12/04/cardi-b-amy-allen-and-andrew-watt-named-2026-variety-hitmakers-honorees) - Wild941
+- [RAYE Named Variety Hitmaker of the Year 2026: Full Honorees List and ...](https://stupiddope.com/2026/12/raye-named-variety-hitmaker-of-the-year-2026-full-honorees-list-and-justin-biebers-surprise-speech-explained) - Stupiddope
+- [Cardi B, Amy Allen, Andrew Watt to Be Honored at Variety Hitmakers](https://variety.com/2026/music/news/cardi-b-amy-allen-andrew-watt-variety-hitmakers-1236963239) - Variety
+- [Variety's Hitmakers Honorees Speak From the Heart About Making It](https://variety.com/2026/music/news/justin-bieber-raye-variety-hitmakers-cardi-b-rodrigo-duff-1236966758) - Variety
+- [La Monte Young Dies at 91](https://pitchfork.com/story/la-monte-young-dies-at-91/) - Pitchfork
+- [La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91](https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155) - Rollingstone
+- [Minimalist composer La Monte Young dies at 91](https://www.pastemagazine.com/music/la-monte-young/minimalist-composer-la-monte-young-dies-at-91) - Pastemagazine
+- [La Monte Young death: Pioneering experimental composer who inspired Brian Eno and Sonic Youth, dies aged 91](https://au.news.yahoo.com/la-monte-young-death-pioneering-095754756.html) - Yahoo
+- [La Monte Young, Minimalist Drone Pioneer Behind 'The Well-Tuned Piano' and 'Trio for Strings,' Dies at 91 - That Eric Alper](https://www.thatericalper.com/2026/12/06/la-monte-young-minimalist-drone-pioneer-behind-the-well-tuned-piano-and-trio-for-strings-dies-at-91) - Thatericalper
+- [La Monte Young, one of the fathers of minimalist music, has died - la Repubblica](https://www.repubblica.it/en/entertainment/music/2026/12/06/news/la_monte_young_one_of_the_fathers_of_minimalist_music_has_died-425776672) - Repubblica
+- [Katseye Accepts Variety’s Hitmakers Group of the Year Award: ‘We Hope People See Themselves in Us’](https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/) - Variety
+- [Katseye Accepts Variety's Hitmakers Group of the Year Award](https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003) - Variety
+- [KATSEYE claims Variety Group of the Year honor after breakout global run - The Korea Times](https://www.koreatimes.co.kr/entertainment/k-pop/20261207/katseye-claims-variety-group-of-the-year-honor-after-breakout-global-run) - Koreatimes
+- [KATSEYE wins Variety’s Group of the Year award at Hitmakers - CHOSUNBIZ](https://biz.chosun.com/en/en-entertainment/2026/12/06/EZGSNWWELZADBAUCRZQFJIP4XA?outputType=amp) - Chosun
+- [Hollywood Insider on Facebook: "KATSEYE took home Group of the Year at Variety's 10th annual Hitmakers event in Los Angeles on Dec. …"](https://www.facebook.com/hollywoodinsidertv/posts/katseye-took-home-group-of-the-year-at-varietys-10th-annual-hitmakers-event-in-l/2037336814282871) - Facebook
+- [Kevin Godley Dead: 10cc Drummer Was 81](https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/) - Variety
+- [10CC rock star Kevin Godley dies aged 81: Tributes pour in for 'talented' Brit musician](https://www.dailymail.com/tvshowbiz/article-16349551/10CC-rockstar-Kevin-Godley-dies-aged-81-Tributes-pour-talented-Brit-musician.html) - Dailymail.com
+- [BBC Radio 2 on Facebook: "10cc star and music video pioneer Kevin Godley has sadly died at the age of 81. We’re sending love t…"](https://www.facebook.com/BBCR2/posts/10cc-star-and-music-video-pioneer-kevin-godley-has-sadly-died-at-the-age-of-81-w/1607888111371857) - Facebook
+- [Kevin Godley Dead: 10cc Drummer Was 81](https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247) - Variety
+- [Kevin Godley, 10cc Rocker & Visionary Music-Video Director, Dies at 87](https://extratv.com/2026/12/06/kevin-godley-of-10cc-and-a-visionary-music-video-director-dies-at-87) - Extratv
+- [Kevin Godley: 10cc star and music video pioneer dies aged 81](https://www.bbc.com/news/articles/cqrmg8m28gd2o) - Bbc
+- [Ex-10cc/Godley & Creme man Kevin Godley dead at 81 \| Louder](https://www.loudersound.com/bands-artists/ex-10cc-godley-and-creme-man-kevin-godley-dead-at-81) - Loudersound
+- [Winners Of 2026 Asia Artist Awards – DAY 2](https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2) - soompi
+- [Winners of Asia Artist Awards 2026 Day 2 - See full list - Entertainment News \| The Financial Express](https://www.financialexpress.com/life/entertainment-winners-of-asia-artist-awards-2026-day-2-live-song-of-the-year-4402637) - Financialexpress
+- [Winners of the 2026 Asian Artist Awards: Park Ji Hoon, Kim You Jung ...](https://zapzee.net/2026/12/07/2026-asia-artist-awards-full-list-of-winners) - Zapzee
+- [CORTIS Sweeps Two Grand Prizes; "10-Million Actor" Park Ji-hoon Named Actor of the Year: The Glorious Winners of 'AAA 2026' [Comprehensive Report]](https://www.starnewskorea.com/en/star/2026/12/06/2026120623034439130) - Starnewskorea
+- [Ice Nine Kills' Spencer Charnas Reflects on Opening for Metallica](https://loudwire.com/ice-nine-kills-spencer-charnas-metallica-m72-world-tour/) - Loudwire
+- [Ice Nine Kills' Spencer Charnas Reflects on Opening for Metallica](https://loudwire.com/ice-nine-kills-spencer-charnas-metallica-m72-world-tour) - Loudwire
+- [ICE NINE KILLS' SPENCER CHARNAS REFLECTS ON ...](https://www.facebook.com/LoudWire/posts/ice-nine-kills-spencer-charnas-reflects-on-opening-for-metallica-during-m72-worl/1510414877626501) - Facebook
+- [ICE NINE KILLS Frontman SPENCER CHARNAS Recalls Opening Over 50 Stadium Shows For METALLICA And Earning Praise From JAMES HETFIELD](https://blabbermouth.net/news/ice-nine-kills-frontman-spencer-charnas-recalls-opening-over-50-stadium-shows-for-metallica-and-earning-praise-from-james-hetfield) - Blabbermouth
+- [Digital Noise Mag on Facebook: "Spencer Charnas has reflected on the surreal experience of supporting Metallica across dozens of mas…"](https://www.facebook.com/digitalnoisemag/photos/spencer-charnas-has-reflected-on-the-surreal-experience-of-supporting-metallica/1848538953945435) - Facebook
+- [Latest News - Screamer Magaizne News](https://screamermagazine.com/news/article/ice-nine-kills-spencer-charnas-reflects-on-opening-for-metallica) - Screamermagazine
+- [Loudwire on X: "ICE NINE KILLS' SPENCER CHARNAS REFLECTS ON OPENING FOR ...](https://x.com/Loudwire/status/2129628313526088040) - X
+- [Zakk Wylde Addresses Possibility of New Pantera Music](https://loudwire.com/zakk-wylde-new-pantera-music/) - Loudwire
+- [Zakk Wylde Addresses Possibility of New Pantera Music](https://loudwire.com/zakk-wylde-new-pantera-music) - Loudwire
+- [ZAKK WYLDE Rules Out New Music From PANTERA: 'It's A Tribute Band' - BLABBERMOUTH.NET](https://blabbermouth.net/news/zakk-wylde-rules-out-new-music-from-pantera-its-a-tribute-band) - Blabbermouth
+- [Zakk Wylde Addresses Likelihood Of New Pantera Music](https://www.antimusic.com/news/26/r1206zakk_wylde_addresses_likelihood_of_new_pantera_music.shtml) - Antimusic
+- [ZAKK WYLDE Rules Out New Music From PANTERA: 'It's A Tribute Band'](https://www.reddit.com/r/Pantera/comments/1ydp422/zakk_wylde_rules_out_new_music_from_pantera_its_a) - Reddit
+- [The Disney star who turned Eurovision setback into pop success](https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o) - BBC News
+- [Freya Skye: The Disney star who turned Eurovision setback into pop success](https://www.bbc.com/news/articles/cj4gn0xwxqx9o) - Bbc
+- [Freya Skye – crushed - EUPHORIA.](https://www.euphoriazine.com/blog/2026/12/music/tracks-freya-skye-crushed) - Euphoriazine
+- [Freya Skye Opens Her Debut-Album Era With 'Crushed'](https://mix1031.fm/vip-inside-story?id=154193&category=chr) - Mix1031
+- [Freya Skye Opens A New Chapter With “crushed” Ahead Of Her 2027 Debut Album - That Eric Alper](https://www.thatericalper.com/2026/12/02/freya-skye-opens-a-new-chapter-with-crushed-ahead-of-her-2027-debut-album) - Thatericalper
+- [Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound](https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/) - Pitchfork
+- [Maximum Sound, An Immersive Heavy Metal Music Festival In Brooklyn, Unveils Inaugural Lineup - Pollstar News](https://news.pollstar.com/2026/12/04/maximum-sound-an-immersive-heavy-metal-music-festival-in-brooklyn-unveils-inaugural-lineup) - Pollstar
+- [Immersive MAXIMUM SOUND festival to feature Godspeed You! Black Emperor, Merzbow, and more](https://theneedledrop.com/news/immersive-maximum-sound-festival-to-feature-godspeed-you-black-emperor-merzbow-and-more) - Theneedledrop
+- [A New Music Fest for Spatial Sound Devotees Comes to Gowanus](https://hellgatenyc.com/maximum-sound-festival) - Hellgatenyc
+- [Spatialized-Sound Festival Comes to Brooklyn’s Powerhouse Arts](https://www.artnews.com/art-news/news/maximum-sound-powerhouse-arts-1234809168) - Artnews
+- [Maximum Sound \| Feb 11-14th \| Powerhouse Arts](https://powerhousearts.org/maximum-sound) - Powerhousearts
+- [BEST SONGS OF 2026](https://www.saidthegramophone.com/archives/best_songs_of_2026.php) - Saidthegramophone.com
+- [Paul Simon announces final tour of Australia](https://www.abc.net.au/news/2026-12-07/paul-simon-quiet-celebration-2027-final-australian-tour-dates/107469090) - ABC News (AU)
+- [Paul Simon Announces Final Australian Tour For 2027 — Noise11 Music News \| Live \|](https://www.noise11.com/news/paul-simon-announces-final-australian-tour-for-2027-20261207) - Noise11
+- [Paul Simon Announces A Quiet Celebration Tour 2027 His Final Tour Of Australia \| Ticketmaster AU](https://discover.ticketmaster.com.au/music/paul-simon-announces-a-quiet-celebration-tour-2027-his-final-tour-of-australia-22245) - Ticketmaster
+- [Charli XCX stuns in black lace lingerie and shares a look at her wild nights out as she shares update after receiving two Grammy nominations](https://www.dailymail.com/tvshowbiz/article-16349585/Charli-XCX-stuns-black-lace-lingerie-shares-look-wild-nights-shares-update-receiving-two-Grammy-nominations.html) - Dailymail.com
+- [Congratulations to @charli_xcx on receiving 2 @grammys nominations for her work on the WUTHERING HEIGHTS soundtrack, recognized for Best Compilation Album and Best Song!](https://www.instagram.com/p/Df5EmbUm4P0?hl=en) - Instagram
+- [Joyce DiDonato’s vocal mastery: ‘The technique took me into my late 20s to feel good about’](https://www.irishtimes.com/culture/music/2026/12/06/joyce-didonatos-vocal-mastery-the-technique-took-me-into-my-late-20s-to-feel-good-about/) - The Irish Times
+- [Joyce DiDonato’s vocal mastery: ‘The technique took me into my late 20s to feel good about’ – The Irish Times](https://www.irishtimes.com/culture/music/2026/12/06/joyce-didonatos-vocal-mastery-the-technique-took-me-into-my-late-20s-to-feel-good-about) - Irishtimes
+- [Joyce DiDonato Vocal Masterclass](https://journalofmusic.com/listing/06-12-26/joyce-didonato-vocal-masterclass) - Journalofmusic
