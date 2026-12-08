@@ -1,0 +1,65 @@
+# Sources for 2026-12-08 News Episode 
+- [Mariah Carey ‘Christmas’: No. 1 on Hot 100 for 23rd Week](https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks/) - Billboard
+- [Mariah Carey ‘Christmas’: No. 1 on Hot 100 for 23rd Week](https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks) - Billboard
+- [Hot 100: Mariah Carey Storms Back to #1 with ‘All I Want for Christmas’ & Extends Historic Billboard Records - That Grape Juice](https://thatgrapejuice.net/2026/12/hot-100-mariah-carey-storms-back-to-1-with-all-i-want-for-christmas-extends-historic-billboard-records) - Thatgrapejuice
+- [The Thirteen Best Albums of 2026](https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026) - The New Yorker
+- [Beyonce Latest News: Queen Bey Makes Grammy History With 100th Nomination as Fans Await Word on Next Big Move](https://www.ibtimes.com.au/beyonce-first-artist-100-grammy-nominations-1879946) - Ibtimes.com.au
+- [Who Has The Most Nominations At The 2027 Grammys?](https://www.grammy.com/news/who-has-the-most-grammy-nominations-at-the-2027-grammys) - Grammy
+- [Beyoncé receives historic 100th Grammy nomination, other Houstonians rack up 12 nods – Houston Public Media](https://www.houstonpublicmedia.org/articles/news/arts-culture-news/2026/11/16/567262/beyonce-receives-historic-100th-grammy-nomination-other-houstonians-rack-up-12-nods) - Houstonpublicmedia
+- [Beyoncé becomes the first artist to earn 100 Grammy nominations](https://www.revolt.tv/article/beyonce-100-grammy-nominations-history-morning-dew-donk) - Revolt
+- [Meet the Artists with 2027 Best R&B Solo Performance Grammy Nominations](https://www.grammy.com/news/2027-grammys-nominations-best-rb-solo-performance-nominees) - Grammy
+- [Beyoncé Makes Grammy History With 100th Career Nomination - Parade](https://parade.com/news/beyonce-makes-grammy-history-with-100th-career-nomination) - Parade
+- [The 2027 Grammy nominations are in, and @Beyonce has made history again as the first ...](https://www.instagram.com/p/Dfzoudpk-q7) - Instagram
+- [Babymetal and LiSA Nominated in the Grammy Awards' New Asian Pop Category](https://www.animenewsnetwork.com/press-release/2026-12-07/babymetal-and-lisa-nominated-in-the-grammy-awards-new-asian-pop-category/.244551) - Anime News Network
+- [Japan's Babymetal and LiSA nominated for new Asian pop Grammy - Nikkei Asia](https://asia.nikkei.com/business/media-entertainment/japan-s-babymetal-and-lisa-nominated-for-new-asian-pop-grammy) - Nikkei
+- [Babymetal have received their first ever Grammy nomination, as Sunset Kiss featuring Polyphia has been nominated for Best Asian Pop Music Performance.](https://www.facebook.com/sotspodcast/posts/babymetal-have-received-their-first-ever-grammy-nomination-as-sunset-kiss-featur/1619976816600200) - Facebook
+- [Meet the Artists with 2027 Best Asian Pop Music Performance Nominations](https://www.grammy.com/news/2027-grammys-nominations-best-asian-pop-music-performance-nominees) - Grammy
+- [Two Japanese acts nominated for new Asian pop Grammy award \| NHK WORLD-JAPAN News](https://www3.nhk.or.jp/nhkworld/news/20261117de76923) - Nhk
+- [Limp Bizkit Honors Fan Who Died at 2001 Show, Brings Father Onstage](https://www.rollingstone.com/music/music-news/limp-bizkit-honors-fan-2001-show-1235670912/) - Rolling Stone
+- [Limp Bizkit Jessica Michalik Tribute at Good Things Sydney](https://au.rollingstone.com/music/music-news/limp-bizkit-jessica-michalik-tribute-good-things-sydney-104075) - Rollingstone
+- [Limp Bizkit's Show In Sydney Last Night Featured An Onstage Tribute To The Young Fan Who Was Fatally Injured At The Band's 2001 Show - Theprp.com](https://www.theprp.com/2026/12/06/news/limp-bizkits-show-in-sydney-last-night-featured-an-onstage-tribute-to-the-young-fan-who-was-fatally-injured-at-the-bands-2001-show) - Theprp
+- [Limp Bizkit Pays Tribute to Jessica Michalik, Teen Who Died After 2001 Mosh Pit Tragedy, at Sydney Festival - Metal Injection](https://metalinjection.net/news/limp-bizkit-jessica-michalik-tribute-sydney) - Metalinjection
+- [Limp Bizkit Pay Tribute to Teen Fan Who Died in 2001 Crowd Crush](https://loudwire.com/limp-bizkit-tribute-fan-died-2001-australia) - Loudwire
+- [On bouyon, the infectious, Dominica-bred genre taking over the world](https://www.thefader.com/2026/12/07/bouyon-infectious-dominica-genre-wck-band-asa-bantan) - The FADER
+- [What is bouyon? Dominica's carnival music explained \| #DANCE](https://www.hashtagdance.com/what-is-bouyon-music) - Hashtagdance
+- [Bouyon: Dominica's Jump-Up Dance Music and WCK \| Muuts](https://muuts.net/genre/bouyon) - Muuts
+- [Sienna Spiro Is TIME’s 2026 Breakthrough of the Year](https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro/) - Time
+- [Grammy Award for Best New Artist – Meet the 2027 Nominees \| Grammy](https://www.grammy.com/news/grammy-award-for-best-new-artist-meet-the-2027-nominees) - Grammy
+- [Sienna Spiro Talks Grammys and ‘Avengers: Doomsday’ Hidden Messages](https://time.com/article/2026/12/07/breakthrough-of-the-year-2026-sienna-spiro) - Time
+- [Grammys 2027: Ella Langley and More Nominated for Best New Artist](https://www.eonline.com/news/1438017/grammys-2027-ella-langley-and-more-nominated-for-best-new-artist) - Eonline
+- [Universal Music Canada](https://www.universalmusic.ca/2026/12/04/sienna-spiro-releases-her-gorgeously-ominous-avengers-doomsday-cover-of-the-end-of-the-world) - Universalmusic
+- [Sienna Spiro Interview: Grammys, Tour, Debut Album 'Visitor'](https://www.billboard.com/music/features/sienna-spiro-billboard-uk-cover-story-interview-1236391608) - Billboard
+- [EJAE on Her ‘Magical’ Year, From Grammy and Oscar Wins to Her New Single ‘Christmas in New York’](https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150/) - Variety
+- [EJAE on Her New Holiday Song 'Christmas in New York' and Reflecting on 2026](https://variety.com/2026/music/news/ejae-christmas-in-new-york-single-1236968150) - Variety
+- [EJAE sings two holiday songs at Rockefeller Center tree lighting](https://www.allkpop.com/article/2026/12/ejae-sings-two-holiday-songs-at-rockefeller-center-tree-lighting) - Allkpop
+- [EJAE Releases New Holiday Single “Christmas in New York”](https://musicexistence.com/2026/11/13/ejae-releases-new-holiday-single-christmas-in-new-york) - Musicexistence
+- [Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special](https://www.billboard.com/music/music-news/kelly-clarkson-ejae-nbc-all-star-rockefeller-center-special-1236393662) - Billboard
+- [Ejae releases 'Christmas in New York'](https://themusicuniverse.com/ejae-releases-christmas-in-new-york) - Themusicuniverse
+- [See The Billy Joel Band Play Their First Concert Without Billy Joel](https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/) - Rolling Stone
+- [The Music of Billy Joel featuring The Billy Joel Band comes to Hard Rock AC on Saturday](https://www.newjerseystage.com/articles3/2026/12/01/the-music-of-billy-joel-featuring-the-billy-joel-band-comes-to-hard-rock-ac-on-saturday) - Newjerseystage
+- [See The Billy Joel Band Play Their First Concert Without Billy Joel](https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207) - Rollingstone
+- [Mike Love Cause Of Death Revealed](https://deadline.com/2026/12/mike-love-cause-of-death-beach-boys-1237243644/) - Deadline
+- [Beach Boys' Mike Love died of cardiac arrest, heart disease and cancer \| Fox News](https://www.foxnews.com/entertainment/beach-boys-co-founder-mike-loves-cause-death-revealed-report) - Foxnews
+- [Official cause of death revealed for Beach Boys singer Mike Love](https://malaysia.news.yahoo.com/official-cause-death-revealed-beach-000354391.html) - Yahoo
+- [Beach Boys Icon Mike Love Cause of Death Revealed](https://www.tmz.com/2026/12/07/mike-love-cause-of-death) - Tmz
+- [Mike Love death certificate – Beach Boys star battled cancer](https://www.usatoday.com/story/entertainment/music/2026/12/07/mike-love-death-certificate-bladder-cancer/93011210007) - Usatoday
+- ['Beach Boys' Mike Love Cause Of Death Revealed](https://deadline.com/2026/12/mike-love-cause-of-death-beach-boys-1237243644) - Deadline
+- [If Paris Paloma Has One ‘Fatal Flaw,’ It’s Caring Deeply](https://www.spinmagazine.com/2026/12/if-paris-paloma-has-one-fatal-flaw-its-caring-deeply/) - Spinmagazine.com
+- [Jeanne Pruett, Pioneering Country Singer Behind ‘Satin Sheets,’ Dead at 91](https://www.rollingstone.com/music/music-country/jeanne-pruett-country-singer-dead-obit-1235670992/) - Rolling Stone
+- [Jeanne Pruett Death: 'Satin Sheets' Singer, Opry Member Dies at 91](https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/) - Billboard
+- [Jeanne Pruett Dead at 91: Country Legend and Dolly Parton Pal Passes Away](https://www.thehollywoodgossip.com/jeanne-pruett-dead-at-91-country-legend-and-dolly-parton-pal-passes-away/) - The Hollywood Gossip
+- [Jeanne Pruett dead – Grand Ole Opry country star dies at 91](https://www.usatoday.com/story/entertainment/music/2026/12/06/jeanne-pruett-satin-sheets-grand-ole-opry-singer-dead/93120530007) - Usatoday
+- [Country Music Hall of Fame and Museum on Facebook: "A beloved member of the Grand Ole Opry for more than five decades, Jeanne Pruett, who died Sunday at…"](https://www.facebook.com/countrymusichof/posts/a-beloved-member-of-the-grand-ole-opry-for-more-than-five-decades-jeanne-pruett-/1611623347673394) - Facebook
+- [Jeanne Pruett Death: 'Satin Sheets' Singer, Opry Member Dies at 91](https://www.billboard.com/music/country/jeanne-pruett-death-1236396595) - Billboard
+- [Country star Jeanne Pruett dies at 91](https://www.wkrn.com/news/local-news/nashville/jeanne-pruett) - Wkrn
+- [Jeanne Pruett, Grand Ole Opry Legend, Dead at 91](https://tasteofcountry.com/jeanne-pruett-dead-dies-2) - Tasteofcountry
+- [First 2027 Ozzfest Lineup Revealed - Limp Bizkit to Headline](https://loudwire.com/2027-ozzfest-uk-lineup-limp-bizkit-headline/) - Loudwire
+- [OZZFEST 2027: Limp Bizkit to headline festival's UK return as line-up revealed \| Official Charts](https://www.officialcharts.com/chart-news/ozzfest-2027-line-up-limp-bizkit-tickets) - Officialcharts
+- [Instagram](https://www.instagram.com/p/Dgp4fUUGLRk) - Instagram
+- [Ozzfest on Facebook: "UK OZZFEST 2027 LINE-UP ANNOUNCED! 🔥 Returning to its spiritual home Ozzfest is back in Milton Keyne…"](https://www.facebook.com/ozzfestofficial/posts/uk-ozzfest-2027-line-up-announced-returning-to-its-spiritual-home-ozzfest-is-bac/1728683712247018) - Facebook
+- [News - Ozzfest](https://www.ozzfest.com/news.html%3Fn_id=806.html) - Ozzfest
+- [Underscores Reboots Canceled Shows for 2027](https://pitchfork.com/story/underscores-reboots-canceled-shows-for-2027/) - Pitchfork
+- [underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates](https://consequence.net/2026/12/underscores-2027-north-american-tour-charli-xcx-rescheduled-dates) - Consequence
+- [underscores announces 2027 U.S. tour dates](https://northerntransmissions.com/underscores-announces-2027-u-s-tour-dates) - Northerntransmissions
+- [Underscores Announces 2027 North American Headline Tour](https://musicexistence.com/2026/12/07/underscores-announces-2027-north-american-headline-tour) - Musicexistence
+- [After canceling a chunk of her 2026 North American tour to open for ...](https://www.instagram.com/p/DgqVtdXD1Xr) - Instagram
