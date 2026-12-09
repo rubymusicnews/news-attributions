@@ -1,0 +1,77 @@
+# Sources for 2026-12-09 News Episode 
+- [The Race for the Album of the Year Grammy Is Packed With Superstars. Who Will Come Out on Top?](https://www.rollingstone.com/music/music-features/grammys-2027-album-of-the-year-predictions-olivia-rodrigo-1235669529/) - Rolling Stone
+- [Ella Langley Sure Looks Like a Lock for the Best Contemporary Country Album Grammy](https://www.rollingstone.com/music/music-features/2027-grammys-predictions-best-contemporary-country-album-1235670798/) - Rolling Stone
+- [Grammy Award for Album of the Year – Meet the 2027 Nominees \| Grammy](https://www.grammy.com/news/grammy-award-for-album-of-the-year-meet-the-2027-nominees) - Grammy
+- [Grammys 2027 Nominations Revealed: Rosalía, Olivia Rodrigo, Phoebe Bridgers & Raye Among Top Contenders](https://consequence.net/2026/11/grammys-2027-nominations-list) - Consequence
+- [Grammy Nominations 2027: Full List](https://www.eonline.com/news/1438022/grammy-nominations-2027-full-list) - Eonline
+- [2027 Grammys Predictions: Who Will Win Album of the Year](https://www.rollingstone.com/music/music-features/grammys-2027-album-of-the-year-predictions-olivia-rodrigo-1235669529) - Rollingstone
+- [NewJeans to return as duo after bruising battle with record label](https://www.bbc.co.uk/news/articles/cmq5vpdw4ne9o) - BBC News
+- [NewJeans: K-pop group to return as duo after bruising legal battle with record label Ador](https://www.bbc.com/news/articles/cmq5vpdw4ne9o) - Bbc
+- [The New York Times on Instagram: "The girl group NewJeans will make a long-awaited comeback next year but the original quintet has shr…"](https://www.instagram.com/p/Dgsbkbxj74y) - Instagram
+- [NewJeans to Return in 2027 as Duo With New Album](https://www.billboard.com/music/pop/newjeans-return-2027-duo-new-album-haerin-hyein-1236398563) - Billboard
+- [NewJeans to return as duo with Haerin, Hyein as Minji, Hanni go solo - The Korea Times](https://www.koreatimes.co.kr/entertainment/k-pop/20261208/newjeans-to-return-as-duo-with-haerin-hyein-as-minji-hanni-go-solo) - Koreatimes
+- [NewJeans Returns as Haerin-Hyein Duo; Minji to Act, Hanni Goes Solo](https://variety.com/2026/music/news/newjeans-returns-haerin-hyein-duo-minji-act-hanni-solo-1236968521) - Variety
+- [Kpop group NewJeans to release first new album in more than two years with just two members](https://www.nbcnews.com/world/asia/kpop-group-newjeans-release-first-new-album-two-years-just-two-members-rcna613627) - Nbcnews
+- [Billie Eilish & James Cameron Delivered A 3D Concert Spectacle](https://www.uploadvr.com/billie-eilish-james-cameron-delivered-a-3d-concert-spectacle/) - UploadVR
+- [Meta Quest Adds 3D Movie Purchases And Rentals To Its TV App](https://www.engadget.com/2322428/meta-quest-adds-3d-movie-purchases-and-rentals-to-its-tv-app) - Engadget
+- [THE TOUR (LIVE IN 3D), the concert film co-directed by Billie Eilish and James Cameron, is now exclusively available to buy and rent in 3D on Meta Q](https://www.instagram.com/p/Df7_x1El_7t) - Instagram
+- [Rent and Buy 3D Movies on Meta Quest, Including Billie Eilish’s Concert Film \| Meta Quest Blog \| Meta](https://www.meta.com/blog/movies-rent-buy-on-demand-tv-app-meta-quest) - Meta
+- [Billie Eilish & James Cameron Delivered A 3D Concert Spectacle](https://www.uploadvr.com/billie-eilish-james-cameron-delivered-a-3d-concert-spectacle) - Uploadvr
+- [Meta Quest Launches 3D Movie Library With New Movie Rental Options](https://www.itechpost.com/articles/237862/20261120/meta-quest-launches-3d-movie-library-new-movie-rental-options.htm) - Itechpost
+- [Taylor Swift: The Eras Collection comes to Boston's MFA in 2027, the museum's first-ever exhibition devoted to a musician](https://timesofindia.indiatimes.com/life-style/spotlight/taylor-swift-the-eras-collection-comes-to-bostons-mfa-in-2027-the-museums-first-ever-exhibition-devoted-to-a-musician/articleshow/136570514.cms) - The Times of India
+- [Taylor Swift MFA Boston 2027: Tickets, Dates & Eras Exhibition — GoBoston.com](https://www.goboston.com/boston-stories/2026/11/18/taylor-swift-the-eras-collection-is-coming-to-bostons-museum-of-fine-arts-in-2027) - Goboston
+- [“Taylor Swift: The Eras Collection” exhibition to go on view at Museum of Fine Arts in Boston in spring 2027. \| Artsy](https://www.artsy.net/article/artsy-editorial-taylor-swift-eras-collection-exhibition-open-museum-fine-arts-boston-202) - Artsy
+- [Artsy on Instagram: "It’s been a long time coming: “Taylor Swift: The Eras Collection” will debut at the Museum of Fine A…"](https://www.instagram.com/p/Df5PGoxl4Xe) - Instagram
+- [Museum of Fine Arts, Boston, to Exclusively Present Taylor Swift: The Eras Collection](https://www.prnewswire.com/news-releases/museum-of-fine-arts-boston-to-exclusively-present-taylor-swift-the-eras-collection-302942452.html) - Prnewswire
+- [Music Video Company Vevo Shutting Down in 2027](https://consequence.net/2026/12/vevo-shutting-down-2027/) - Consequence.net
+- [Vevo is shutting down in 2027 \| TechCrunch](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027) - Techcrunch
+- [Vevo Music Video Service To Shut Down In Early 2027 After 17 Years](https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369) - Deadline
+- [Music Video Platform Vevo Shutting Down in Early 2027](https://consequence.net/2026/12/vevo-shutting-down-2027) - Consequence
+- [Vevo Shuttering After 17 years, Video Operations Moving to Sony Music and UMG - Media Play News](https://www.mediaplaynews.com/vevo-shuttering-after-17-years-video-operations-moving-to-sony-music-and-umg) - Mediaplaynews
+- [Vevo shock: Video service to shut down in early 2027](https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027) - Musicbusinessworldwide
+- [Michael Jackson's iconic 'Thriller' red leather jacket sells for record USD 13.3 mn in Abu Dhabi](https://timesofindia.indiatimes.com/entertainment/english/music/news/michael-jacksons-iconic-thriller-red-leather-jacket-sells-for-record-usd-13-3-mn-in-abu-dhabi/articleshow/136546570.cms) - The Times of India
+- [Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record](https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli) - Cnn
+- [Michael Jackson's 'Thriller' Jacket Sells at Auction for Record Price](https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204) - Rollingstone
+- [Michael Jackson's famed original 'Thriller' jacket sells for $13 million at auction, breaking records](https://thegrio.com/2026/12/07/michael-jackson-thriller-jacket-auction) - Thegrio
+- [Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record - ABC7 Los Angeles](https://abc7.com/story/michael-jacksons-iconic-thriller-jacket-sells-133-million-smashing-auction-record/20132147) - Abc7
+- [Michael Jackson’s ‘Thriller’ jacket sells for $13.3M, smashing auction record](https://www.scrippsnews.com/entertainment/celebrity/michael-jacksons-iconic-thriller-jacket-sells-for-13-3-million-smashing-auction-record) - Scrippsnews
+- [Michael Jackson's signed red and black leather jacket from the 1982 “Thriller” music video is ...](https://www.instagram.com/p/Dgp1SVHiETO) - Instagram
+- [Beck Lines Up 2027 Tour](https://pitchfork.com/story/beck-lines-up-2027-tour/) - Pitchfork
+- [Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027](https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/) - Rolling Stone
+- [Beck Books 2027 'Ride Lonesome' Tour Dates](https://exclaim.ca/music/article/beck-books-2027-ride-lonesome-tour-dates) - Exclaim!
+- [Beck Announces 2027 North American Tour](https://consequence.net/2026/12/beck-2027-north-american-tour-dates/) - Consequence.net
+- [Beck Announces 16 New 2027 North American Tour Dates With New York, Dallas, Las Vegas and Los Angeles Shows](https://www.rockumweb.com/reportes/2922/beck-announces-16-new-2027-north-american-tour-dates-with-new-york-dallas-las-vegas-and-los-angeles-shows) - Rockumweb
+- [Beck announces 2027 North American tour](https://www.pastemagazine.com/music/beck/beck-announces-2027-north-american-tour) - Pastemagazine
+- [Beck Announces 2027 North American "Ride Lonesome Tour" Dates](https://consequence.net/2026/12/beck-2027-north-american-tour-dates) - Consequence
+- [Beck Announces 2027 Tour Dates, Tickets on Sale Friday](https://www.ticketnews.com/2026/12/beck-2027-ride-lonesome-tour) - Ticketnews
+- [Beck Extends Ride Lonesome Tour Into 2027](https://www.thehypemagazine.com/2026/12/08/beck-extends-ride-lonesome-tour-into-2027) - Thehypemagazine
+- [Sombr, Adéla, Myke Towers to Play Rolling Stone’s Future of Music Showcase](https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910/) - Rolling Stone
+- [Sombr, Adéla, Myke Towers to headline SXSW shows](https://cbsaustin.com/news/local/sombr-adela-myke-towers-to-headline-sxsw-shows) - Cbsaustin
+- [Sombr, Adéla, Myke Towers to Play Rolling Stone Future of Music Shows](https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910) - Rollingstone
+- [Rolling Stone on Instagram: "@Sombr, @adelajergova, and @MykeTowers headline Rolling Stone’s Future of Music showcase at @sxsw, M…"](https://www.instagram.com/p/DgsRxZ0FeQu) - Instagram
+- [Seventeen’s Joshua on what pushed him to figure out his next big career move](https://www.businessinsider.com/seventeen-joshua-bandmate-enlist-find-own-path-career-acting-music-2026-12) - Business Insider
+- [Seventeen’s Joshua on what pushed him to figure out his next big career move](https://www.yahoo.com/entertainment/music/articles/seventeen-joshua-pushed-him-figure-073027107.html) - Yahoo
+- [Business Insider on Facebook: "As his Seventeen bandmates enlisted, K-pop singer Joshua Hong wondered what he could do on his own. …"](https://www.facebook.com/businessinsider/posts/as-his-seventeen-bandmates-enlisted-k-pop-singer-joshua-hong-wondered-what-he-co/1537930094871936) - Facebook
+- [Joshua (Seventeen) - NamuWiki](https://en.namu.wiki/w/%EC%A1%B0%EC%8A%88%EC%95%84(%EC%84%B8%EB%B8%90%ED%8B%B4)) - Namu
+- [Apple Music: New features I’ve been enjoying lately](https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately/) - 9to5Mac
+- [Apple Music: New features I've been enjoying lately - 9to5Mac](https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately?extended-comments=1) - 9to5mac
+- [Apple Music Replay launches redesigned highlight reel and all-time view - Apple](https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view) - Apple
+- [Apple Music: New features I've been enjoying lately - 9to5Mac](https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately) - 9to5mac
+- [The Who, The Breeders, Garbage, Peaches and more among line-up for Teenage Cancer Trust concert series](https://www.thelineofbestfit.com/news/the-who-the-breeders-garbage-peaches-and-more-among-line-up-for-teenage-cancer-trust-concert-series) - Thelineofbestfit.com
+- [Teenage Cancer Trust Announces 2027 Royal Albert Hall Line-Up Curated by Shirley Manson \| Teenage Cancer Trust](https://www.teenagecancertrust.org/about-us/news/teenage-cancer-trust-announces-2027-royal-albert-hall-line-curated-shirley-manson) - Teenagecancertrust
+- [Teenage Cancer Trust announce their 2027 shows - The Who](https://www.thewho.com/teenage-cancer-trust-announce-their-2027-shows) - Thewho
+- [Shirley Manson unveils lineup for 2027 Teenage Cancer Trust at the Royal Albert Hall \| Live \| Music Week](https://www.musicweek.com/live/read/shirley-manson-unveils-lineup-for-2027-teenage-cancer-trust-at-the-royal-albert-hall/095684) - Musicweek
+- [Headliners Announced For Teenage Cancer Trust At The Royal Albert Hall By Shirley Manson — Still Listening](https://www.stilllisteningmagazine.com/news/headliners-announced-for-teenage-cancer-trust-at-the-royal-albert-hall-by-shirley-manson) - Stilllisteningmagazine
+- [Lynyrd Skynyrd and Foreigner Announce 2027 US Tour](https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour/) - Consequence.net
+- [Lynyrd Skynyrd & Foreigner Join Forces For ‘Double Trouble Double Vision’ Tour In 2027 - Pollstar News](https://news.pollstar.com/2026/12/08/lynyrd-skynyrd-foreigner-join-forces-for-double-trouble-double-vision-tour-in-2027) - Pollstar
+- [See Where Foreigner and Lynyrd Skynyrd Will Play on 16-City Encore Summer Tour](https://ultimateclassicrock.com/lynyrd-skynyrd-foreigner-2027-tour) - Ultimateclassicrock
+- [Lynyrd Skynyrd and Foreigner Announce 2027 US Tour](https://consequence.net/2026/12/lynyrd-skynyrd-foreigner-2027-us-tour) - Consequence
+- [Lynyrd Skynyrd & Foreigner Announce 2027 Co-Headlining Summer Tour](https://www.jambase.com/article/lynyrd-skynyrd-foreigner-tour-dates-2027) - Jambase
+- [From Slushy Noobz to fairytales: Holly Humberstone’s current obsessions](https://www.dazeddigital.com/music/article/71394/1/holly-humberstone-on-her-current-obsessions) - Dazed
+- [11 Stellar Questions With Holly Humberstone \| Stellar](https://stellar.ie/trending/celeb-goss/11-stellar-questions-with-holly-humberstone/153317) - Stellar
+- [Phish’s Page McConnell Gets ‘Dirty’ With Iggy Pop](https://www.spinmagazine.com/2026/12/page-mcconnell-iggy-pop/) - Spinmagazine.com
+- [Iggy Pop and Page McConnell share “Dirty Keys” - Northern Transmissions](https://northerntransmissions.com/iggy-pop-page-mcconnell-dirty-keys) - Northerntransmissions
+- [Page McConnell Unveils New Solo Album ‘Dirty Keys’ & Iggy Pop Collaboration](https://www.jambase.com/article/page-mcconnell-dirty-keys-album-iggy-pop) - Jambase
+- [Phish’s Page McConnell Gets ‘Dirty’ With Iggy Pop](https://www.yahoo.com/entertainment/music/new-albums/articles/phish-page-mcconnell-gets-dirty-161600843.html) - Yahoo
+- [New Page Album - Dirty Keys](https://forum.phish.net/forum/show/1380360338) - Phish
+- [Page McConnell announces Dirty Keys album with Iggy Pop](https://www.facebook.com/phish/posts/announcing-dirty-keys-new-solo-album-from-page-mcconnell-which-began-with-songs-/1739516550869922) - Facebook
