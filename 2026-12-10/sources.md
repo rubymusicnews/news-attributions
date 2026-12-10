@@ -1,0 +1,80 @@
+# Sources for 2026-12-10 News Episode 
+- [Journey Drummer Deen Castronovo Leaves Band: ‘Music Will Always Be a Part of My Life’](https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824/) - Rolling Stone
+- [Deen Castronovo Abruptly Leaves Journey, Posts Statement](https://ultimateclassicrock.com/deen-castronovo-leaves-journey/) - Ultimate Classic Rock
+- [Drummer Deen Castronovo Officially Parts Ways with Journey](https://consequence.net/2026/12/drummer-deen-castronovo-parts-ways-journey) - Consequence
+- [Deen Castronovo leaves Journey, shares statement](https://www.facebook.com/LoudWire/posts/deen-castronovo-has-left-journeyafter-careful-consideration-ive-decided-to-step-/1513774050623917) - Facebook
+- [Departure: Deen Castronovo Abruptly Leaves Journey](https://ultimateclassicrock.com/deen-castronovo-leaves-journey) - Ultimateclassicrock
+- [Journey Drummer Deen Castronovo Steps Away From Tour](https://www.billboard.com/music/rock/journey-deen-castronovo-steps-away-steve-murphy-drummer-1236382208) - Billboard
+- [Journey Drummer Deen Castronovo Leaves Band](https://www.rollingstone.com/music/music-news/journey-drummer-deen-castronovo-leaves-band-1235672824) - Rollingstone
+- ["Deen Castronovo has stepped down as Journey's drummer. He shared ...](https://www.instagram.com/p/DgvVgEBmrLM) - Instagram
+- [Does Doja Cat Want to Be Popular or Polarizing?](https://www.newyorker.com/magazine/2026/12/21/doja-cat-music-review) - The New Yorker
+- [Doja Cat & Latto 'Tour Ma Vie' Finale Review MSG NYC: 6 Best Moments](https://www.billboard.com/lists/doja-cat-latto-tour-ma-vie-review-best-moments-new-york-city) - Billboard
+- [Cheema Y and Gur Sidhu’s ‘Area 51’ is the Punjabi music pair’s biggest global hit yet](https://musically.com/2026/12/09/cheema-y-and-gur-sidhus-area-51-is-the-punjabi-music-duos-biggest-global-hit-yet/) - Music Ally
+- [Cheema Y and Gur Sidhu’s ‘Area 51’ is the Punjabi music pair’s biggest global hit yet - Music Ally](https://musically.com/2026/12/09/cheema-y-and-gur-sidhus-area-51-is-the-punjabi-music-duos-biggest-global-hit-yet) - Musically
+- [Cheema Y and Gur Sidhu's ‘Area 51’ Debuts at No. 5 on the Billboard Canadian Albums Chart: ‘Truly Grateful’ \| Billboard Canada](https://ca.billboard.com/music/chart-beat/cheema-y-area-51-billboard-canada-charts) - Billboard
+- [Area 51 by Cheema Y and Gur Sidhu [MEGATHREAD] : r/punjabimusic](https://www.reddit.com/r/punjabimusic/comments/1y6jtf2/area_51_by_cheema_y_and_gur_sidhu_megathread) - Reddit
+- [Area 51** di Cheema Y e Gur Sidhu debutta al #5 su Billboard](https://www.reddit.com/r/punjabimusic/comments/1yfvut2/cheema_y_gur_sidhus_area_51_debuts_at_5_on?tl=it) - Reddit
+- [Jamie Miller says he made up viral Babydoll dance 'in five minutes'](https://www.bbc.co.uk/news/articles/c9gklp4ymp58o) - BBC News
+- [Miller says 'one last try' at music led to viral hit](https://www.rte.ie/entertainment/2026/1209/1602253-miller-says-one-last-try-at-music-led-to-viral-hit/) - RTE
+- [Jamie Miller's 'Babydoll' Is No. 1 on U.K. Singles Chart for Fifth Week](https://www.billboard.com/music/pop/jamie-miller-babydoll-number-1-uk-single-fifth-week-1236386396) - Billboard
+- [jamiemiller is now sitting on one of the biggest chart records in Welsh music history. His song "Babydoll" has spent six straight weeks at Number 1 on the UK Official singles chart. Th](https://www.instagram.com/p/DgZvdz2sH_e) - Instagram
+- [Jamie Miller's "Babydoll" hits Number 1 on Official Charts](https://www.facebook.com/groups/inittogetherfestivalinfo/posts/1126480256879473) - Facebook
+- ["After spending four weeks at number one in the UK singles charts, Jamie ...](https://www.instagram.com/p/Df_uQjJHLed) - Instagram
+- [Babydoll singer Jamie Miller lands longest-running UK number one by Welsh artist in 56 years](https://www.bbc.com/news/articles/c920x6071g10o) - Bbc
+- [Jamie Miller scored his first Hot 100 hit with 'Babydoll', fueled first by a viral ...](https://www.facebook.com/billboardpride/posts/jamie-miller-scored-his-first-hot-100-hit-with-babydoll-fueled-first-by-a-viral-/1105297872134060) - Facebook
+- [The Year Pop’s ‘Middle Class’ Triumphed](https://www.thecut.com/article/2026-music-in-review-the-year-pops-middle-class-triumphed.html) - The Cut
+- [The 20 best albums of 2026—plus the songs that met the moment.](https://slate.com/culture/2026/12/best-albums-2026-songs-olivia-rodrigo-phoebe-bridgers-charli-xcx.html) - Slate
+- [The 29 Best Albums of 2026](https://www.timeout.com/music/best-albums-of-2026) - Timeout
+- [Top 20 Albums of 2026: #20 Carly Rae Jepsen](https://www.tiktok.com/@guywithawig/video/7712208976053603614) - Tiktok
+- [Westlife on Their 2027 North American Tour, Reimagining Their Hits, and Making New Music: Podcast](https://consequence.net/2026/12/westlife-2027-north-american-tour-o-town/) - Consequence.net
+- [Westlife World Tour 2027: Full Dates, Venues, and Tickets - Life & Style En.tempo.co](https://en.tempo.co/read/2123808/westlife-world-tour-2027-full-dates-venues-and-tickets) - Tempo
+- [Westlife Announce March 2027 North American Dates for Westlife 25: The Anniversary World Tour](https://news.livenationentertainment.com/news/westlife-announce-march-2027-north-american-dates-for-westlife-25-the-anniversary-world-tour) - Livenationentertainment
+- [Westlife Sets 2027 North America Tour: Exclusive](https://www.billboard.com/music/concerts/westlife-2027-north-america-tour-exclusive-1236382822) - Billboard
+- [Westlife Talk 2027 North American Tour with O-Town: Podcast](https://consequence.net/2026/12/westlife-2027-north-american-tour-o-town) - Consequence
+- [Westlife Expands 25th Anniversary World Tour With North American Dates](https://www.jambase.com/article/westlife-north-american-tour-dates-2027) - Jambase
+- [Coca-Cola's Johnny Cash 'rip-off' lands it in hot water as music legend's estate takes on drinks giant over his iconic voice](https://www.dailymail.com/yourmoney/article-16352925/Coca-Colas-Johnny-Cash-rip-lands-hot-water-music-legends-estate-takes-drinks-giant-iconic-voice.html) - Dailymail.com
+- [Johnny Cash Estate and Coca-Cola End Soundalike Case - Voice Over Talent Industry News](https://www.voiceoverherald.com/johnny-cash-estate-coca-cola-soundalike-lawsuit-dismissed-shawn-barker) - Voiceoverherald
+- [One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad](https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad) - Musicbusinessworldwide
+- [Johnny Cash Estate Settles Coca-Cola Lawsuit Over Soundalike Ad](https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299) - Rollingstone
+- [Case Closed: Johnny Cash’s Estate & Coca-Cola Agree To Dismiss Vocal Impersonation Lawsuit \| Whiskey Riff](https://www.whiskeyriff.com/2026/12/04/case-closed-johnny-cashs-estate-coca-cola-agree-to-dismiss-vocal-impersonation-lawsuit) - Whiskeyriff
+- [Loop Earplugs Partners With BTS’ Suga on Earplugs](https://wwd.com/fashion-news/fashion-scoops/suga-loop-earplugs-limited-edition-sound-control-1239486280/) - WWD
+- [BTS Charts & News on X: "[NEWS] SUGA TEAMS UP WITH LOOP FOR LIMITED-EDITION EARPLUGS: SHOP THE 3-MODE DESIGN ONLINE! 🚨 Availa…"](https://x.com/btschartsxdaily/status/2130630482635178005) - X
+- [Suga Teams With Loop Earplugs on Limited-Edition Switch Collab](https://wwd.com/fashion-news/fashion-scoops/suga-loop-earplugs-limited-edition-sound-control-1239486280) - Wwd
+- [BTS SUGA Drops Earplugs \| j-Hope Flies to Hong Kong \| RM Honors Jacky Liang](https://www.youtube.com/watch?v=pptS2bdmKOQ) - Youtube
+- [FROM STUDIO TO STAGE: SUGA x LOOP EARPLUGS GIVE MUSIC LOVERS AND ARTIS – Loop Earplugs](https://www.loopearplugs.com/blogs/press-corner/from-studio-to-stage-suga-x-loop-earplugs-give-music-lovers-and-artists-more-control-over-sound) - Loopearplugs
+- [FROM STUDIO TO STAGE: SUGA x LOOP EARPLUGS GIVE MUSIC LOVERS AND ARTISTS MORE CONTROL OVER SOUND](https://www.prnewswire.com/news-releases/from-studio-to-stage-suga-x-loop-earplugs-give-music-lovers-and-artists-more-control-over-sound-302961167.html) - Prnewswire
+- [FROM STUDIO TO STAGE: SUGA x LOOP EARPLUGS GIVE MUSIC LOVERS AND ARTISTS MORE CONTROL OVER SOUND \| Morningstar](https://www.morningstar.com/news/pr-newswire/20261209ny15388/from-studio-to-stage-suga-x-loop-earplugs-give-music-lovers-and-artists-more-control-over-sound) - Morningstar
+- [Jonny Greenwood Says He Can’t Tour UK With Dudu Tassa Due to Protests](https://consequence.net/2026/12/jonny-greenwood-cant-tour-uk-with-dudu-tassa/) - Consequence.net
+- [Jonny Greenwood Says He Can’t Tour UK With Dudu Tassa Due to Protests](https://consequence.net/2026/12/jonny-greenwood-cant-tour-uk-with-dudu-tassa) - Consequence
+- [Jonny Greenwood "very sad" he can't tour UK with Duda Tassa amid protests](https://faroutmagazine.co.uk/jonny-greenwood-very-sad-unable-tour-uk-dudu-tassa-protests) - Faroutmagazine
+- [Pro-Palestine boycotts stop Jonny Greenwood from touring UK](https://www.pastemagazine.com/music/jonny-greenwood/jonny-greenwood-says-pro-palestine-boycotts-are-stopping-him-from-touring-the-uk) - Pastemagazine
+- [12/09 Links Pt2: Bias At The BBC – Part One: The People; Doha Forum: Qatar's show of hate and fraud; What Happened When I Spoke Up at My College on Behalf of Israel ~ Elder Of Ziyon - Israel News](https://elderofziyon.blogspot.com/2026/12/1209-links-pt2-bias-at-bbc-part-one.html) - Blogspot
+- [Greenwood and Tassa's UK Shows Cancelled After Boycott](https://wisevoter.com/world/uk/2026/12/10/greenwood-tassa-uk-shows-cancelled-boycott) - Wisevoter
+- [Hurray for the Riff Raff Plots 2027 Tour](https://pitchfork.com/story/hurray-for-the-riff-raff-plots-2027-tour/) - Pitchfork
+- [Hurray for the Riff Raff Books 'Utopian Impulse' Tour](https://exclaim.ca/music/article/hurray-for-the-riff-raff-books-utopian-impulse-tour) - Exclaim!
+- [Hurray for the Riff-Raff Announces 40-Date ‘Utopian Impulse Tour’ for Spring 2027 - Glide Magazine](https://glidemagazine.com/333833/hurray-for-the-riff-raff-announces-40-date-utopian-impulse-tour-for-spring-2027) - Glidemagazine
+- [Hurray for the Riff Raff announces 2027 tour](https://www.pastemagazine.com/article/hurray-for-the-riff-raff-announces-2027-tour) - Pastemagazine
+- [Hurray for the Riff Raff Announces The Utopian Impulse Tour \| Nonesuch Records](https://www.nonesuch.com/journal/hurray-riff-raff-announces-utopian-impulse-tour-2026-12-08) - Nonesuch
+- [Hurray For The Riff Raff Maps Out 2027 Utopian Impulse Tour Dates](https://www.jambase.com/article/hurray-for-the-riff-raff-utopian-impulse-tour-dates-2027) - Jambase
+- [Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist](https://consequence.net/2026/12/barack-obama-2026-playlist-maluma-rawayana/) - Consequence.net
+- [Maluma, Omar Courtz, Rawayana Make Obama's 2026 Playlist](https://consequence.net/2026/12/barack-obama-2026-playlist-maluma-rawayana) - Consequence
+- [World Latin Star on Instagram: "Barack Obama has unveiled his favorite songs of 2026, and Latin music is well represented! 🔥🎶 The fo…"](https://www.instagram.com/p/DgtjzNbAcFr) - Instagram
+- [Barack Obama's 2026 playlist: Listen to the Latin songs and collaborations](https://www.yahoo.com/entertainment/music/new-albums/articles/barack-obamas-2026-playlist-listen-235735084.html) - Yahoo
+- [Barack Obama's 2026 playlist: Listen to the Latin songs and collaborations](https://www.hola.com/us/entertainment/20261209940002/barack-obama-2026-playlist-latino-artists) - Hola
+- [Bad Bunny Calls Trump's White House a 'Comedy Show' After Administration Uses His Song in ICE Deportation Video](https://radaronline.com/p/bad-bunny-white-house-comedy-show-administration-song-deportation-video/) - Radaronline.com
+- [Bad Bunny Accuses Trump of 'Turning U.S. into a F**king Comedy Show'](https://www.breitbart.com/entertainment/2026/12/08/bad-bunny-accuses-trump-of-turning-u-s-into-a-fking-comedy-show/) - Breitbart News
+- [Bad Bunny Rips Trump Administration With Blistering 3-Word Description](https://www.huffpost.com/entry/bad-bunny-donald-trump-video_n_6b18ef3fe4b0c02cc4eea3c2) - HuffPost
+- [Bad Bunny slams the Trump administration for using his song “La Mudanza” without permission. 🎤🔥 The Puerto Rican star to](https://www.instagram.com/reel/DgvN-aASCUI) - Instagram
+- [Bad Bunny slams White House for ICE video featuring his song](https://thehill.com/blogs/in-the-know/6269227-bad-bunny-time-interview-ice-song) - Thehill
+- [Bad Bunny Condemns Trump’s White House for Using His Song in ICE Video](https://openthemagazine.com/world/bad-bunny-slams-trumps-white-house-over-ice-video-we-are-part-of-that-circus) - Openthemagazine
+- [Bad Bunny Slams Donald Trump's White House as a 'Comedy Show'](https://variety.com/2026/music/news/bad-bunny-donald-trump-white-house-comedy-show-1236969166) - Variety
+- [Bad Bunny Calls Donald Trump's White House A "F***ing Comedy Show" After Using His Music To Promote ICE: "The World Laughs At Them"](https://deadline.com/2026/12/bad-bunny-donald-trump-white-house-comedy-show-ice-1237245165) - Deadline
+- [Bad Bunny Calls Trump’s Government a ‘Comedy Show’ After White House Uses His Music for ICE Video](https://www.yahoo.com/entertainment/celebrity/interviews/articles/bad-bunny-calls-trump-government-141507986.html) - Yahoo
+- [Watch a very sweaty Madonna get up close and personal with fans during private lingerie-clad performance... as she forgets lyrics and struggles to get up off her knees](https://www.dailymail.com/tvshowbiz/article-16353935/Madonna-lingerie-performance-Art-Basel-Miami.html) - Dailymail.com
+- [Madonna, 68, Performs In Lingerie With S&M Cane At Art Basel Miami, Forgets Song Lyrics & Struggles To Get Off Her Knees](https://uinterview.com/news/madonna-68-performs-in-lingerie-with-sm-cane-at-art-basel-miami-forgets-song-lyrics-struggles-to-get-off-her-knees) - Uinterview
+- [Madonna Just Surprised Fans With a Performance in Miami — and Pulled Out a Pink Floyd Classic - Parade](https://parade.com/news/madonna-pink-floyd-art-basel-miami-performance) - Parade
+- [Knocked Loose Premiere New Live Performance Video For "Hive Mind" Featuring Denzel Curry](https://www.metalunderground.com/news/details.cfm?newsid=162640) - Metalunderground.com
+- [Knocked Loose Share New Live Performance Video For “Hive Mind” Featuring Denzel Curry - mxdwn Music](https://music.mxdwn.com/2026/12/09/news/knocked-loose-share-new-live-performance-video-for-hive-mind-featuring-denzel-curry) - Mxdwn
+- [Knocked Loose & Denzel Curry Release New "Hive Mind" Live Video](https://www.theprp.com/2026/12/09/news/knocked-loose-denzel-curry-release-new-hive-mind-live-video) - Theprp
+- [Hive Mind has been nominated for a Grammy. Thank you.](https://www.instagram.com/p/Dfzpw6VxRCI?hl=en) - Instagram
+- [Knocked Loose and Denzel Curry have released a live video for “Hive Mind”. Directed by ...](https://www.instagram.com/p/Dgwh9yQkbtA) - Instagram
