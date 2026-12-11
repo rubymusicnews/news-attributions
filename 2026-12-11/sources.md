@@ -1,0 +1,61 @@
+# Sources for 2026-12-11 News Episode 
+- [Bad Bunny tops Google’s 2026 search rankings for music artists](https://musically.com/2026/12/10/bad-bunny-tops-googles-2026-search-rankings-for-music-artists/) - Music Ally
+- [Bad Bunny Is Still Surprised by His Success](https://time.com/article/2026/12/09/bad-bunny-a-year-in-time-icon/) - Time
+- [Bad Bunny tops Google’s 2026 search rankings for music artists - Music Ally](https://musically.com/2026/12/10/bad-bunny-tops-googles-2026-search-rankings-for-music-artists) - Musically
+- [Google's Year in Search 2026 reveals the music that defined the year](https://routenote.com/blog/google-year-in-search-2026-music) - Routenote
+- [Google Year in Search 2026: FIFA World Cup Is No. 1, Dolly Parton ...](https://stupiddope.com/2026/12/google-year-in-search-2026-fifa-world-cup-is-no-1-dolly-parton-is-no-2-in-the-full-us-lists) - Stupiddope
+- [How Olivia Rodrigo Got Louder Than Ever in 2026](https://www.rollingstone.com/music/music-features/olivia-rodrigo-album-unraveled-tour-daisy-chain-interview-1235671526/) - Rolling Stone
+- [Olivia Rodrigo on Her Hit Album, the Unraveled Tour and Her Huge 2026](https://www.rollingstone.com/music/music-features/olivia-rodrigo-album-unraveled-tour-daisy-chain-interview-1235671526) - Rollingstone
+- [Olivia Rodrigo on Music Break, 'Glee' Reboot and Next Album](https://variety.com/2026/music/news/olivia-rodrigo-music-break-glee-reboot-next-album-1236958274) - Variety
+- [Taylor Swift Delivers a Showstopping Performance on the TODAY Show Plaza](https://www.today.com/popculture/music/taylor-swift-performs-today-show-plaza-2010-rcna612615) - TODAY
+- [Taylor Swift Delivers a Showstopping Performance on the TODAY Plaza in ...](https://www.yahoo.com/entertainment/music/concerts/articles/taylor-swift-delivers-showstopping-performance-120041471.html) - Yahoo
+- [2010: Taylor Swift Shares Music Goals and Performs on TODAY](https://www.youtube.com/watch?v=AztZwMv_Vck) - Youtube
+- [Pollstar Names the Most Popular Rock + Metal Artists in the World](https://loudwire.com/pollstar-most-popular-artists-world-2026/) - Loudwire
+- [Pollstar Names the Most Popular Rock + Metal Artists in the World](https://loudwire.com/pollstar-most-popular-artists-world-2026) - Loudwire
+- [Linkin Park Named 2026's Biggest Rock Act + "End Of You" Finally Live ...](https://www.youtube.com/watch?v=apc38Lou8Q8) - Youtube
+- [Artist Power Index](https://www.pollstar.com/charts/5351/artist-power-index/chart) - Pollstar
+- [Ozzy Osbourne & Black Sabbath – Back to the Beginning (2026)](https://exystence.net/blog/2026/12/10/ozzy-osbourne-black-sabbath-back-to-the-beginning-2026/) - Exystence.net
+- [OZZY OSBOURNE & BLACK SABBATH: BACK TO THE BEGINNING: SOUNDTRACK AND F – Black Sabbath](https://blacksabbath.com/blogs/news/ozzy-osbourne-black-sabbath-back-to-the-beginning-soundtrack-and-film-for-the-landmark-concert-that-celebrates-the-greatest-day-in-hard-rock-and-heavy-metal-history-set-for-release-december-11-2026-on-4k-ultra-hd-blu-ray-cd-2lp-vinyl-and-digital) - Blacksabbath
+- [Ozzy Introduces Black Sabbath Live at Back to the Beginning](https://www.youtube.com/watch?v=-t_UMj3MWq0) - Youtube
+- [Ozzy Osbourne & Black Sabbath Back To The Beginning review \| Louder](https://www.loudersound.com/music/albums/ozzy-osbourne-and-black-sabbath-back-to-the-beginning) - Loudersound
+- [The best albums of 2026](https://www.businessinsider.com/best-albums-2026) - Business Insider
+- [The Best Albums of 2026: Olivia Rodrigo, Madonna, Phoebe Bridgers, More](https://variety.com/lists/best-albums-2026) - Variety
+- [Tinashe makes history atop Billboard’s 2026 staff albums list](https://www.revolt.tv/article/tinashe-billboard-2026-albums-ranking-first-black-woman-decade) - Revolt
+- [THE BEST ALBUMS OF 2026 From #Tinashe's “Popstar” and # ...](https://www.instagram.com/p/DgsxxiIIzKy) - Instagram
+- [Don McLean, American Pie singer, dies at 81](https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/) - RTE
+- [Don McLean Cause of Death: ‘American Pie’ Singer-Songwriter Was 81](https://www.thehollywoodgossip.com/don-mclean-cause-of-death-american-pie-singer-songwriter-was-81/) - The Hollywood Gossip
+- [Singer-songwriter Don McLean, van klassieker ‘American Pie’, overleden](https://www.nrc.nl/nieuws/2026/12/10/singer-songwriter-don-mclean-van-klassieker-american-pie-overleden-a4943571) - Www.nrc.nl
+- [Don McLean, singer of American Pie, dies at 81](https://www.bbc.com/news/articles/cmregl3w379wo) - Bbc
+- [Don McLean Dies at 81 After Cardiac Arrest in Palm Springs, California: 18 outlets compared \| NewsCord](https://newscord.org/article/don-mclean-dies-at-81-after-cardiac-arrest-in-palm-springs-california--Story_20261211_DonMcLeanwhowrotethe429cfe00) - Newscord
+- [Don McLean, 'American Pie' Singer-Songwriter, Dead at 81](https://www.rollingstone.com/music/music-news/don-mclean-american-pie-singer-songwriter-dead-obituary-1235673836) - Rollingstone
+- [American Pie Legend Don McLean Dead At 81 ::antiMusic.com](https://www.antimusic.com/p/26/r1210american_pie_legend_don_mclean_dead_at_81.shtml) - Antimusic
+- [中国・成都からグローバルへ。自分らしく音楽を続けるための選択──エレクトロ・ロックバンドSTOLENの16年と現在地](https://qetic.jp/music/stolen-interview/480961/) - Qetic.jp
+- [Elderbrook kicks of TikTok’s new ‘For You Sessions’ series](https://musically.com/2026/12/10/elderbrook-kicks-of-tiktoks-new-for-you-sessions-series/) - Music Ally
+- [Elderbrook kicks of TikTok's new 'For You Sessions' series - Music Ally](https://musically.com/2026/12/10/elderbrook-kicks-of-tiktoks-new-for-you-sessions-series) - Musically
+- [Elderbrook 'Light Up' New Single Out 10 December: Fourth Album 'Heart on a Wire' Due 22 January 2027](https://www.allmusicmagazine.co.uk/post/elderbrook-light-up-new-single-out-10-december-fourth-album-heart-on-a-wire-due-22-january-2027) - Allmusicmagazine
+- [TikTok Music Session](https://www.tiktok.com/discover/tiktok-music-session) - Tiktok
+- [Elderbrook Wants To “Light Up” & Launches TikTok's New “For You ...](https://thegarnettereport.com/art/music/elderbrook-wants-to-light-up-launches-tiktoks-new-for-you-sessions) - Thegarnettereport
+- [Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit](http://www.techdirt.com/2026/12/09/mariah-carey-wins-attorneys-fees-after-winning-silly-all-i-want-for-christmas-copyright-suit/) - Techdirt
+- [Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit \| Techdirt](https://www.techdirt.com/2026/12/09/mariah-carey-wins-attorneys-fees-after-winning-silly-all-i-want-for-christmas-copyright-suit) - Techdirt
+- [Mariah Carey Awarded Nearly $600k in Legal Fees for Lawsuit Dismissal](https://www.rollingstone.com/music/music-news/mariah-carey-600k-legal-fees-win-1235671013) - Rollingstone
+- [All I want for Christmas is $600,000. Mariah Carey awarded attorney fees in dismissed lawsuit \| Entertainment News \| recorderonline.com](https://www.recorderonline.com/features/entertainment_news/all-i-want-for-christmas-is-600-000-mariah-carey-awarded-attorney-fees-in-dismissed/article_10a26831-d05e-5a97-a060-86c650f89103.html) - Recorderonline
+- [Slash Auctioning Off His Prized Guitars for Charity](https://consequence.net/2026/12/slash-guitar-auction-charity/) - Consequence.net
+- [Guns N' Roses' Slash auctions personal guitars for mental health and suicide charities](https://www.nme.com/news/music/guns-n-roses-slash-guitar-auction-mental-health-charities-3978438) - Nme
+- [Guns N' Roses legend Slash is auctioning signed guitars to raise funds and awareness for mental health support, suicide prevention, and musicians in need \| Louder](https://www.loudersound.com/bands-artists/guns-n-roses-slash-is-auctioning-signed-guitars-to-raise-funds-and-awareness-for-mental-health-support-suicide-prevention-and-musicians-in-need) - Loudersound
+- [SLASH Opens the Vault With First-Ever Charity Guitar Auction 'Strings of Impact'](https://rockandbluesmuse.com/2026/12/09/slash-opens-the-vault-with-first-ever-charity-guitar-auction-strings-of-impact) - Rockandbluesmuse
+- [Slash to Auction Personal Guitars to Benefit Mental Health Charities](https://www.rollingstone.com/music/music-news/slash-auction-guitars-mental-health-charities-1235673993) - Rollingstone
+- [Slash is auctioning his guitars for the first time \| Guitar World](https://www.guitarworld.com/gear/electric-guitars/slash-first-guitar-auction) - Guitarworld
+- [Slash Auctions 15 Guitars from His Personal Collection for Charity - Premier Guitar](https://www.premierguitar.com/news/slash-auctions-15-guitars-from-his-personal-collection-for-charity) - Premierguitar
+- [David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: “She’s Going With What She Believes”](https://consequence.net/2026/12/david-byrne-praises-olivia-rodrigo-activism-daisy-chain-fields/) - Consequence.net
+- [Olivia Rodrigo on Her Hit Album, the Unraveled Tour and Her Huge 2026](https://www.rollingstone.com/music/music-news/olivia-rodrigo-voices-of-the-year-cover-shell-1235673193) - Rollingstone
+- [David Byrne Praises Olivia Rodrigo for Standing by Her Convictions: "She's Going With What She Believes"](https://consequence.net/2026/12/david-byrne-praises-olivia-rodrigo-activism-daisy-chain-fields) - Consequence
+- [Billy Joel – Turnstiles (50th Anniversary Edition) (2026)](https://exystence.net/blog/2026/12/10/billy-joel-turnstiles-50th-anniversary-edition-2026/) - Exystence.net
+- [ビリー・ジョエル『Turnstiles』50周年記念エディション　全曲公開](https://amass.jp/193503/) - Amass.jp
+- [Long Island Wave on Instagram: "Turnstiles turns 50, and the box set lands Friday, December 11. Columbia Records and Legacy Recordin…"](https://www.instagram.com/p/DgmzTUeiCeJ) - Instagram
+- [Albums Of The Week: Billy Joel \| Turnstiles 50th Anniversary Edition - Tinnitist](https://tinnitist.com/2026/12/11/albums-of-the-week-billy-joel-turnstiles-50th-anniversary-edition) - Tinnitist
+- [New Reissue Release : Billy Joel : Turnstiles : 50th Anniversary Edition](https://www.youtube.com/watch?v=8Gs358znZ3Q) - Youtube
+- [Billy Joel 1976 Connecticut College Concert Film One-Night Screening ...](https://www.facebook.com/billyjoel/posts/the-turnstiles-50th-anniversary-box-set-arrives-december-11-but-the-celebration-/1693181528830218) - Facebook
+- [Alice Cooper – The Studio Albums 1975 – 1978 (2026)](https://exystence.net/blog/2026/12/10/alice-cooper-the-studio-albums-1975-1978-2026/) - Exystence.net
+- [ALICE COOPER THE STUDIO ALBUMS 1975-1978](https://www.youtube.com/watch?v=p5aZcYI2YpI) - Youtube
+- [Eric Clapton - The Second Disc](https://theseconddisc.com/tag/eric-clapton) - Theseconddisc
+- [25+ Music CDs Alice Cooper for sale \| Updated Dec 2026](https://www.ebay.co.uk/b/bn_93621453) - Ebay
