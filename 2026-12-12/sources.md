@@ -1,0 +1,80 @@
+# Sources for 2026-12-12 News Episode 
+- [Queen's A Day At The Races: Still as good as it's ever been at 50 years old](https://www.loudersound.com/music/albums/queen-a-day-at-the-races) - Louder
+- [Queen - A Day At The Races (D2C Exclusive) LP
+ – Sony Music Vinyl](https://vinyl.sonymusic.com/products/queen-a-day-at-the-races-d2c-exclusive-lp) - Sonymusic
+- [Queen A Day at the Races 50 years: self-produced 1976 album \| Eirewave](https://eirewave.com/music/news/queen-a-day-at-the-races-50-years-self-produced-1976-album-e67602) - Eirewave
+- [QueenOnline.com - News](https://www.queenonline.com/news/out-today-queen-a-day-at-the-races-50th-anniversary-release) - Queenonline
+- [Gotye Sues Doechii Over ‘Somebody That I Used to Know’ Sample in Her Grammy-Winning Hit ‘Anxiety’](https://www.thewrap.com/creative-content/music/gotye-sues-doechii-somebody-that-i-used-to-know-sample-in-anxiety/) - TheWrap
+- [Gotye Sues Doechii For Millions Over ‘Anxiety’ Sample](https://www.spinmagazine.com/2026/12/gotye-sues-doechii/) - Spinmagazine.com
+- [Belgische artiest Gotye eist 10 miljoen dollar van rapper Doechii na gebruik van zijn hit](https://www.vrt.be/vrtnws/nl/2026/12/11/belgische-artiest-gotye-daagt-amerikaanse-doechii-voor-rechter-o/) - Www.vrt.be
+- [Gotye Is Suing Doechii Over ‘Anxiety’](https://www.thecut.com/article/gotye-is-suing-doechii-for-sampling-anxiety.html) - The Cut
+- [Gotye sues Doechii for $10M over claims she stole ‘Somebody That I Used to Know’ sample for Grammy-winning ‘Anxiety’](https://pagesix.com/2026/12/11/entertainment/gotye-sues-doechii-for-10m-over-claims-she-stole-somebody-that-i-used-to-know-sample/) - Page Six
+- [Doechii Sued by Gotye over "Somebody That I Used to Know" Sample in "Anxiety"](https://exclaim.ca/music/article/doechii-sued-by-gotye-over-unauthorized-somebody-that-i-used-to-know-sample-in-anxiety) - Exclaim!
+- [Gotye Sues Doechii for $10 Million Over “Anxiety” Sample](https://pitchfork.com/story/gotye-seeks-dollar10-million-from-doechii-over-anxiety-sample/) - Pitchfork
+- [Timberlake Revisits Britney, Janet Controversies In Apple Doc](https://www.spinmagazine.com/2026/12/justin-timberlake-documentary/) - Spinmagazine.com
+- [Justin Timberlake Wonders What He Allowed to Happen to Britney Spears](https://www.vulture.com/article/justin-timberlake-britney-spears-memoir-response-documentary.html) - Vulture
+- [Justin Timberlake ‘Felt Like Fighting Back’ With Britney Spears Breakup Song](https://www.usmagazine.com/celebrity-news/news/justin-timberlake-details-britney-spears-breakup-song/) - Us Weekly
+- [Apple's Revealing Justin Timberlake Docuseries Isn't Afraid to Go There](https://time.com/article/2026/12/11/timberlake-review-apple/) - Time
+- [Janet Jackson says Justin Timberlake was ‘treated very unfairly’ after 2004 Super Bowl](https://www.cbc.ca/news/entertainment/janet-jackson-defends-justin-timberlake-apple-tv-documentary-9.7457655) - CBC News
+- ['TIMBERLAKE' Four-Part Documentary Now Streaming on Apple TV](https://www.macrumors.com/2026/12/11/timberlake-documentary-streaming-apple-tv/) - MacRumors
+- [The Justin Timberlake Redemption Project](https://www.laineygossip.com/fisher-stevens-puts-justin-timberlakes-perception-problem-right-up-front-of-new-apple-tv-docuseries/) - LaineyGossip
+- [Justin Timberlake Reveals How He Learned About Britney Spears’ Affair](https://www.eonline.com/news/1438753/justin-timberlake-details-britney-spears-affair-dating-in-documentary) - Eonline.com
+- [Justin Timberlake breaks silence on Britney Spears's explosive memoir after shock abortion reveal… as he talks being 'betrayed' by pop star](https://www.dailymail.com/tvshowbiz/article-16361753/Justin-Timberlake-breaks-silence-Britney-Spears-memoir-abortion.html) - Dailymail.com
+- [Jessica Biel admits Justin Timberlake’s career has taken toll on their marriage and kids: ‘Still pissed’](https://pagesix.com/2026/12/10/celebrity-news/jessica-biel-admits-justin-timberlakes-career-has-taken-toll-on-their-marriage-and-kids-still-pissed/) - Page Six
+- [Justin Timberlake’s *NSYNC bandmate called out for refusing to do Apple TV doc — despite being ‘hounded’ by director](https://pagesix.com/2026/12/11/celebrity-news/justin-timberlakes-nsync-bandmate-called-out-for-refusing-to-do-apple-tv-doc-despite-being-hounded-by-director/) - Page Six
+- [Janet Jackson Defends Justin Timberlake Over Super Bowl Controversy in His New Documentary](https://thoughtcatalog.com/sabrina-bendory/2026/12/janet-jackson-defends-justin-timberlake-over-super-bowl-controversy-in-his-new-documentary/) - Thoughtcatalog.com
+- [Justin Timberlake finally addresses why he made crass sex remarks about Britney Spears shattering her 'eternal virgin' image](https://www.dailymail.com/tvshowbiz/article-16362821/justin-timberlake-britney-spears-sex-virgin.html) - Dailymail.com
+- [EXCLUSIVE: Justin Timberlake's Pain Over Britney Spears' Alleged Cheating Revealed Years After Their Split](https://radaronline.com/p/justin-timberlake-pain-britney-spears-cheating-revealed-apple-documentary/) - Radaronline.com
+- [EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time](https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990/) - Rolling Stone
+- [EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral ...](https://www.yahoo.com/entertainment/music/articles/ej-jones-reinterpreting-soul-music-143047589.html) - Yahoo
+- [EJ Jones is Reinterpreting Soul Music for Gen Z, One Viral Hit at a Time](https://www.rollingstone.com/music/music-features/ej-jones-soul-singer-interview-new-music-1235670990) - Rollingstone
+- [Chatting with EJ Jones, the young musician making soul music cool ...](https://www.facebook.com/RollingStone/posts/chatting-with-ej-jones-the-young-musician-making-soul-music-cool-for-a-new-gener/1529124042408990) - Facebook
+- [What Musicians Would Like To See In 2027](https://www.npr.org/2026/12/11/nx-s1-6063639/live-music-industry-survey-2026) - NPR
+- ['Put your phone away, diva!': What the live music industry wants in 2027 - NewsBreak](https://www.newsbreak.com/news/5062383462193-how-people-inside-the-live-music-industry-want-to-see-it-change-in-2027) - Newsbreak
+- ['Tonight the Music Seems So Loud': Remembering George Michael's ...](https://www.nhpr.org/2026-12-11/tonight-the-music-seems-so-loud-remembering-george-michaels-talent-and-mark-on-music) - Nhpr
+- [Prince, edizione celebrativa del disco '3121' per il ventesimo anniversario](https://www.ansa.it/sito/notizie/cultura/musica/2026/12/11/prince-edizione-celebrativa-del-disco-3121-per-il-ventesimo-anniversario_3d35ff65-b1c0-4e28-9f63-bb8b0cff10b8.html) - ANSA.it
+- [Prince 3121 Expanded Edition 2CD + Blu-ray](https://store.prince.com/products/3121-expanded-edition-2cd-bluray) - Prince
+- [Review: ‘3121 Expanded' is a creatively invigorated Prince having fun](https://www.thecurrent.org/feature/2026/12/10/review-prince-3121-expanded) - Thecurrent
+- [Prince Estate Drops '3121' Las Vegas Live Album Ahead of Concert Film](https://www.complex.com/music/a/will-lavin/prince-3121-las-vegas-live-album-vinyl-listen) - Complex
+- [J. Cole's 4 Your Eyez Only 10th Anniversary Edition Backstory](https://www.xxlmag.com/j-cole-4-your-eyez-only-10th-anniversary-edition-new-songs/) - XXLMAG.COM
+- [J. Cole Releases '4 Your Eyez Only' 10th Anniversary Edition With Previously Unreleased Songs](https://stereogum.com/2536105/j-cole-shares-three-previously-unreleased-songs-on-4-your-eyez-only-10th-anniversary-edition/music) - Stereogum
+- [J. Cole - 4 Your Eyez Only (10 Year Anniversary Edition) Lyrics and Tracklist \| Genius](https://genius.com/albums/J-cole/4-your-eyez-only-10-year-anniversary-edition) - Genius
+- [J. Cole - 4 Your Eyez Only (10th Anniversary Edition) Lyrics and Tracklist \| Genius](https://genius.com/albums/J-cole/4-your-eyez-only-10th-anniversary-edition) - Genius
+- [J. Cole gives the backstory in a new post on his The Algorithm blog written ...](https://www.facebook.com/xxlmag/posts/j-cole-gives-the-backstory-in-a-new-post-on-his-the-algorithm-blog-written-thurs/1706842481036061) - Facebook
+- [In a new post on his The Algorithm blog written Thursday (Dec. 10), J. Cole ...](https://www.threads.com/@xxl/post/Dg0An3_m6bn/in-a-new-post-on-his-the-algorithm-blog-written-thursday-dec-j-cole-gives-the) - Threads
+- ["J. Cole gives the backstory on the five songs that appear on the 4 Your Eyez ...](https://x.com/XXL/status/2131397939209687150) - X
+- [Nine Songs: Kyary Pamyu Pamyu](https://www.thelineofbestfit.com/features/interviews/nine-songs-kyary-pamyu-pamyu) - Thelineofbestfit.com
+- [#SONGOFTHEDAY: KYARY PAMYU PAMYU: “CHAIR” – LoveIsPop](https://loveispop.com/reviews/songoftheday-kyary-pamyu-pamyu-chair) - Loveispop
+- [Kyary Pamyu Pamyu Announces 'Harajuku's Mother,' Her First Album in Five Years](https://www.complex.com/music/a/oruny-choi/kyary-pamyu-pamyu-album-announcemen-interview) - Complex
+- [Hear Kyary Pamyu Pamyu's New Song 'Chair' ::antiMusic.com](https://www.antimusic.com/p/26/p1209hear_kyary_pamyu_pamyus_new_song_chair.shtml) - Antimusic
+- [Kyary Pamyu Pamyu Announces 'Harajuku's Mother': Hear "Chair"](https://stereogum.com/2531322/kyary-pamyu-pamyu-announces-new-album-harajukus-mother-hear-chair/music) - Stereogum
+- [Electric Bloom Webzine on Instagram: "Kyary Pamyu Pamyu has announced her sixth studio album, 'Harajuku’s Mother', set for release on Janu…"](https://www.instagram.com/p/DgtJ23gB66I) - Instagram
+- [Kyary Pamyu Pamyu Rilis Album Baru Januari 2027! \| AniEvo ID](https://anievo.id/c/c-i/kyary-pamyu-pamyu-album-harajuku-no-mother) - Anievo
+- [Chaos erupts at Guns N' Roses concert in Melbourne as fans start 'booing' the rock band when the sound fails twice in iconic opening song](https://www.dailymail.com/tvshowbiz/article-16363751/guns-n-roses-melbourne-concert-chaos-sound-fail.html) - Dailymail.com
+- [Guns N’ Roses Melbourne concert: Fans boo as audio issues force multiple restarts of Welcome to the Jungle at Marvel Stadium](https://www.theage.com.au/national/victoria/appetite-for-disruption-tech-issues-plague-start-of-guns-n-roses-one-melbourne-show-20261211-p61lvu.html) - Theage
+- [Guns N' Roses suffer 'dreadful' technical glitch during Melbourne ...](https://www.news.com.au/entertainment/music/tours/guns-n-roses-suffer-dreadful-technical-glitch-during-melbourne-show/news-story/48ae798c3581253f424afddb413dfbab) - News
+- [Guns N' Roses Melbourne gig gets off to rocky start after sound cuts out twice ...](https://www.nine.com.au/entertainment/celebrity/guns-n-roses-melbourne-gig-gets-off-to-rocky-start-after-sound-cuts-out-twice-during-opener-20261212-p61lwv.html) - Nine
+- [Sound glitch halts Guns N' Roses twice during opening song at Marvel ...](https://www.heraldsun.com.au/entertainment/confidential/sound-glitch-halts-guns-n-roses-twice-during-opening-song-at-marvel-stadium/news-story/5b248f8efb088f50e9cdbd753aa2d4aa) - Heraldsun
+- [Metallica Inducted Into California Hall of Fame](https://loudwire.com/metallica-california-hall-of-fame/) - Loudwire
+- [Metallica inducted into California Hall of Fame class of 2026](https://www.facebook.com/consequence/posts/metallica-were-inducted-into-the-california-hall-of-fame-as-part-of-its-class-of/1655385049962593) - Facebook
+- [Metallica Inducted Into California Hall of Fame: Recognition of a Global Heavy Metal Legacy](https://karlobag.eu/en/music/metallica-inducted-into-california-hall-of-fame-recognition-of-a-global-heavy-me-9oin0) - Karlobag
+- [Dream Theater Set February Release For New Live Album "Living The Dream: Live In Santiago"](https://www.metalunderground.com/news/details.cfm?newsid=162651) - Metalunderground.com
+- [DREAM THEATER Announces New Live Album 'Living The Dream: Live In Santiago' - BLABBERMOUTH.NET](https://blabbermouth.net/news/dream-theater-announces-new-live-album-living-the-dream-live-in-santiago) - Blabbermouth
+- [Dream Theater - A Rite of Passage (Living The Dream: Live in Santiago)](https://www.youtube.com/watch?v=DjITBSCjBXQ) - Youtube
+- [Dream Theater - Living The Dream: Live in Santiago Trailer](https://www.youtube.com/watch?v=elSQAx37_DA) - Youtube
+- [Dream Theater Announce New Live Album, Unleash "A Rite of Passage"](https://consequence.net/2026/12/dream-theater-live-album-living-the-dream-album) - Consequence
+- [Here’s How To Watch J. Cole’s Final ‘The Fall-Off’ Tour Concert](https://hiphopwired.com/3070689/j-cole-south-africa-concert-live-stream/) - Hip-Hop Wired
+- [J. Cole Live from Johannesburg \| Amazon Music Livestream](https://www.thefalloff.com) - Thefalloff
+- [Amazon Music presents: J. Cole Live from Johannesburg \| Official Trailer \| Amazon Music](https://www.youtube.com/watch?v=UMhia2qn4rw) - Youtube
+- [Amazon Music to Livestream J. Cole's Final Fall-Off Show](https://www.hitsdailydouble.com/news/live/amazon-music-j-cole-stadium-show-livestream-2026) - Hitsdailydouble
+- [Amazon Music Presents J. Cole Live from Johannesburg](https://www.digitalmusicnews.com/2026/12/09/amazon-music-j-cole-live-johannesburg) - Digitalmusicnews
+- [J. Cole Is Gearing Up for His First-Ever Stadium Show — Stream It Live on Amazon Music](https://www.complex.com/music/a/jaelaniturnerwilliams/j-cole-amazon-music-livestream-johannesburg) - Complex
+- [Why Hans Zimmer wasn't there to accept his Oscar for Dune](https://www.abc.net.au/news/2026-12-12/hans-zimmer-interview-dune-part-three/107470884) - ABC News (AU)
+- [Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘Music Is Such a Human Endeavor’](https://billboard.substack.com/p/hans-zimmer-talks-dune-part-three) - Substack
+- [Hans Zimmer Talks 'Dune 3,' 'Harry Potter' and AI: Interview](https://www.billboard.com/pro/hans-zimmer-dune-3-harry-potter-ai-interview) - Billboard
+- [5 Albums I Can’t Live Without: Joan Jett](https://www.spinmagazine.com/2026/12/5-albums-i-cant-live-without-joan-jett/) - Spinmagazine.com
+- [A New Expanded Reissue of Joan Jett's 'I Love Rock 'N Roll' for You (Yeah, You) - The Second Disc](https://theseconddisc.com/2026/12/01/joan-jett-blackhearts-i-love-rock-n-roll-shadow-album) - Theseconddisc
+- [Joan Jett & the Blackhearts I Love Rock 'N Roll + The Shadow Album (45th Anniversary Edition) 2LP](https://elusivedisc.com/joan-jett-the-blackhearts-i-love-rock-n-roll-the-shadow-album-45th-anniversary-edition-2lp) - Elusivedisc
+- ['I Love Rock 'n Roll': Joan Jett Reveals History of No. 1 Smash Hit](https://www.billboard.com/music/rock/i-love-rock-n-roll-joan-jett-song-history-1236384876) - Billboard
+- [JOAN JETT & THE BLACKHEARTS I Love Rock 'N Roll](https://www.instagram.com/p/DgLHtqTGZsW) - Instagram
+- [joan jett & the blackhearts i love rock 'n roll: the shadow album (rsd black ...](https://lunchboxrecords.com/products/823375153900) - Lunchboxrecords
