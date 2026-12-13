@@ -1,0 +1,57 @@
+# Sources for 2026-12-13 News Episode 
+- [33 Rare Photographs of a Very Young Frank Sinatra in the 1930s](https://www.vintag.es/2026/12/frank-sinatra-1930s.html) - Vintag.es
+- [When you talk about the greatest entertainers of all time, ...](https://www.instagram.com/p/Dg0RVOVPvvX) - Instagram
+- [Rare 1930s Photos Reveal Early Career of Frank Sinatra Before ...](https://killbait.com/en/rare-1930s-photos-reveal-early-career-of-frank-sinatra-before-stardom) - Killbait
+- [Jeff Mills, LEFTFIELD & Egyptian Lover Lead Bloc’s Return](https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return/) - Attackmagazine.com
+- [Bloc reunites Jeff Mills and Leftfield at The Cause in 2027](https://technobeatscloud.com/en/magazine/bloc-20-aniversario-jeff-mills-leftfield-the-cause-2027) - Technobeatscloud
+- [Jeff Mills, LEFTFIELD & Egyptian Lover Lead Bloc's Return](https://www.attackmagazine.com/news/jeff-mills-leftfield-egyptian-lover-lead-blocs-return) - Attackmagazine
+- [Bloc 20 year reunion lineup at The Cause March 2027](https://www.facebook.com/thecauselondon/posts/bloc-is-here-and-then-somea-reunion-for-the-agesjoining-jeff-mills-british-murde/1489569323383911) - Facebook
+- [Music events to be on your radar in London this weekend: 27](https://www.flolondon.co.uk/all-posts/music-events-to-be-on-your-radar-in-london-this-weekend-27-29-november-2026) - Flolondon
+- [Bloc 20 year reunion lineup at The Cause London (Mar 2027)](https://www.facebook.com/blocwknd/posts/bloc-returns-wave-twoa-guy-called-gerald-live-jane-fitz-sunrise-set-radioactive-/1459553219708357) - Facebook
+- [ATEEZ's Hongjoong Shares the Songs That Heal Him for The Playlist](https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313/) - Hollywood Reporter
+- [ATEEZ's Hongjoong Shares the Songs That Heal Him for The Playlist](https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313) - Hollywoodreporter
+- [Hongjoong shared a few songs from his current playlist during ...](https://www.threads.com/@serenity_otep/post/Dg3KlLcE8FG/hongjoong-shared-a-few-songs-from-his-current-playlist-during-his-interview) - Threads
+- [Billboard - December 12, 2026](https://post.rlsbb.cc/billboard-december-12-2026/) - Rlsbb.cc
+- [Karol G Makes Blind Dancer’s Dream Come True & More Uplifting Moments](https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/) - Billboard
+- [Karol G Makes a Blind Dancer’s Dream Come True in Bogotá and More Latin Music Moments](https://periskopi.com/en/2026/12/karol-makes-blind-dancers-dream-come-true-in-bogota-and-more-latin-a5604c) - Periskopi
+- [Ariana Grande details gruesome ‘rib popping out’ toll from ‘Eternal Sunshine’ tour preparation](https://pagesix.com/2026/12/12/entertainment/ariana-grande-details-gruesome-rib-popping-out-toll-from-eternal-sunshine-tour-preparation/) - Page Six
+- [Ariana Grande recalls 'rib popping out' in new documentary about grueling Eternal Sunshine tour: 'I'm broken' \| Daily Mail Online](https://www.dailymail.com/tvshowbiz/article-16363995/ariana-grande-recalls-rib-popping-new-documentary-grueling-Eternal-Sunshine-tour-Im-broken.html) - Dailymail
+- [Ariana Grande Opens Up About Rib Pain During Tour Preparation: 'I'm Broken'](https://www.complex.com/music/a/jaelaniturnerwilliams/ariana-grande-eternal-sunshine-diaries-rib-broken) - Complex
+- [A little more sunshine! ☀️ Ariana Grande's Tour Documentary](https://www.instagram.com/p/Dg0yyefy_mQ) - Instagram
+- [China blocks Azealia Banks on music platforms over derogatory comments on Jacky Liang; 31 NYC lawmakers urge cancellation of rapper's concert in Manhattan. She doubles down, says she will wait for 'Chinese psyop' to fizzle out](https://timesofindia.indiatimes.com/world/us/china-blocks-azealia-banks-on-music-platforms-over-derogatory-comments-on-jacky-liang-31-nyc-lawmakers-urge-cancellation-of-rappers-concert-in-manhattan-she-doubles-down-says-she-will-wait-for-chinese-psyop-to-fizzle-out/articleshow/136683068.cms) - The Times of India
+- [Azealia Banks NYC Concert “Postponed” Amidst Controversy Over Rapper’s Racist Comments About Slain Chinese Chef Jacky Liang](https://deadline.com/2026/12/azealia-banks-jacky-liang-1237248907/) - Deadline
+- [Azealia Banks claims Sony Hall gig is ‘postponed’ after ‘racist’ posts about slain chef Jacky Liang](https://www.thepinknews.com/2026/12/12/azealia-banks-sony-hall-2026/) - Thepinknews.com
+- [NYC Council members urge Manhattan venue to cancel Azealia Banks concert after her racist rant about Jacky Liang](https://nypost.com/2026/12/11/us-news/nyc-council-members-urge-manhattan-venue-to-cancel-azealia-banks-concert-after-her-racist-rant-about-jacky-liang/) - New York Post
+- [Azealia Banks sees NYC concert 'postponed' amid mounting outrage over her rant against murdered Chinese chef she called a 'meth addicted wok slave'](https://www.dailymail.com/tvshowbiz/article-16364707/Azealia-Banks-concert-postponed-rant-murdered-Chinese-chef.html) - Dailymail.com
+- [Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”](https://consequence.net/2026/12/carly-simon-parkinsons-health-update/) - Consequence.net
+- [Carly Simon shares Parkinson's struggles in Diane Sawyer interview](https://www.usatoday.com/story/entertainment/music/2026/12/10/carly-simon-diane-sawyer-interview-illness-parkinsons-disease/93178922007) - Usatoday
+- [Music legend Carly Simon, 83, details surprising Parkinson's symptoms doctors 'don't talk about'](https://pagesix.com/2026/12/10/celebrity-news/music-legend-carly-simon-83-details-surprising-parkinsons-symptoms-doctors-dont-talk-about) - Pagesix
+- [Carly Simon Reveals Initial Parkinson's Symptoms \| HuffPost Entertainment](https://www.huffpost.com/entry/carly-simon-parkinsons-symptoms_n_6b1ad66ce4b0d3b4e9389855) - Huffpost
+- [Carly Simon opens up about life after Parkinson's diagnosis](https://www.youtube.com/watch?v=DuY57-UY3m8) - Youtube
+- [Music legend Carly Simon reflects on her sudden physical decline \| Fox News](https://www.foxnews.com/health/carly-simon-shares-early-parkinsons-symptom-she-first-noticed) - Foxnews
+- [Sanremo 2027, cast e case discografiche: perché ha già vinto Warner Music](https://www.ilsole24ore.com/art/sanremo-2027-cast-e-case-discografiche-perche-ha-gia-vinto-warner-music-AJ1ZT1jC) - Il Sole 24 Ore
+- [Cantanti Sanremo 2027: l'ultima lista, 23 nomi per 23 posti](https://www.allmusicitalia.it/sanremo/cantanti-sanremo-2027-ultima-lista-big.html) - Allmusicitalia
+- [Discografiche di Sanremo 2027: Warner porta 10 dei 25 Big](https://www.allmusicitalia.it/sanremo/cantanti-sanremo-2027-canzoni-discografiche.html) - Allmusicitalia
+- [Sanremo 2027, chi c'è dietro i 25 Big in gara?](https://musicura.it/sanremo-2027-chi-ce-dietro-i-25-big-in-gara) - Musicura
+- [Sanremo 2027, line-up and record labels: why Warner Music has already won - Il Sole 24 ORE](https://en.ilsole24ore.com/art/sanremo-2027-line-up-and-record-labels-why-warner-music-has-already-won-AJ1ZT1jC) - Ilsole24ore
+- [reprise-music added to PyPI](https://pypi.org/project/reprise-music/) - Pypi.org
+- [Boston Calling Music Festival Postponed Again, Promises 2028 Return](https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/) - Rolling Stone
+- [Boston Calling postpones festival return to 2028](https://www.bostonglobe.com/2026/12/11/metro/boston-calling-postpones-return-2028) - Bostonglobe
+- [Boston Calling Music Festival Postponed Again, Promises 2028 Return](https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032) - Rollingstone
+- [Boston Calling Music Festival won't be held in 2027](https://www.youtube.com/watch?v=ZJpvO7G9_d0) - Youtube
+- [Boston Calling will not return in 2027 after all](https://www.boston.com/culture/music/2026/12/11/boston-calling-will-not-return-in-2027-after-all) - Boston
+- [Boston Calling is asking for another year off \| WBUR News](https://www.wbur.org/news/2026/12/11/boston-calling-music-festival-delayed-again) - Wbur
+- [Hollow Front Premiere New Single & Music Video "Reflection, Obsession" From Brand New Album "No Love Without Despair"](https://www.metalunderground.com/news/details.cfm?newsid=162656) - Metalunderground.com
+- [Hollow Front - Reflection, Obsession (Official Music Video)](https://www.youtube.com/watch?v=I-QriPtDP-I) - Youtube
+- [Hollow Front Release New Album ‘No Love Without Despair’ Alongside “Reflection, Obsession” Music Video](https://themosh.net/hollow-front-no-love-without-despair-reflection-obsession) - Themosh
+- [HOLLOW FRONT premiere "Reflection, Obsession" music video](https://www.lambgoat.com/news/56321/hollow-front-premiere-reflection-obsession-music-video) - Lambgoat
+- [Bat for Lashes – Two Suns (2009, Remastered 2026)](https://exystence.net/blog/2026/12/12/bat-for-lashes-two-suns-2009-remastered-2026/) - Exystence.net
+- [Bat for Lashes - Two Suns (Deluxe) Lyrics and Tracklist \| Genius](https://genius.com/albums/Bat-for-lashes/Two-suns-deluxe) - Genius
+- [Bat For Lashes Unearths 2008 Demo Mashing Up "Daniel" & "Pearl's Dream"](https://stereogum.com/2536036/bat-for-lashes-unearths-2008-demo-mashing-daniel-pearls-dream/music) - Stereogum
+- [Bat For Lashes Unearths 2008 'Daniel / Pearl's Dream' Demo on ...](https://7phase.com/bat-for-lashes-unearths-2008-daniel-pearls-dream-demo-on-two-suns-deluxe-reissue) - 7phase
+- [Keyshia Cole Launches Mental Health Fund in Honor of Late Mother Frankie](https://www.complex.com/music/a/jaelaniturnerwilliams/keyshia-cole-frankie-fund-backline-mental-health) - Complex
+- [Keyshia Cole on Instagram: "LOVE LIKE THIS 🤍 I’m bringing it to y’all this February with some of the funniest people I know. Thi…"](https://www.instagram.com/p/DgvEBB4K7JI) - Instagram
+- [The Shade Room on Facebook: "Keyshia Cole has announced she is launching the “Frankie Fund” in honor of her late mother, Frankie …"](https://www.facebook.com/theshaderoom/posts/keyshia-cole-has-announced-she-is-launching-the-frankie-fund-in-honor-of-her-lat/1662637095892013) - Facebook
+- [Keyshia Cole: The Love Like This Tour Tickets Fri, Feb 19, 2027 Washington ...](https://www.ticketmaster.com/keyshia-cole-the-love-like-this-washington-district-of-columbia-02-19-2027/event/15006583E0B4A52D) - Ticketmaster
+- [The Shade Room on Instagram: "#TSRPositiveImages: #KeyshiaCole has announced she is launching the “Frankie Fund” in honor of her l…"](https://www.instagram.com/p/DgvScLrS6jG) - Instagram
+- [Keyshia Cole is transforming a deeply personal loss into an opportunity to ...](https://www.instagram.com/p/Dg09743xqZW) - Instagram
