@@ -1,0 +1,53 @@
+# Sources for 2026-12-14 News Episode 
+- [Rosé’s “APT.” Becomes Fastest MV By Female Artist Ever To Hit 2.8 Billion Views](https://www.soompi.com/article/1896629wpp/roses-apt-becomes-fastest-mv-by-female-artist-ever-to-hit-2-8-billion-views) - soompi
+- [ROSÉ and Bruno Mars' "APT" music video surpasses 2.8 billion views on ...](https://www.facebook.com/AedenManobal/posts/ros%C3%A9-and-bruno-mars-apt-has-officially-crossed-28-billion-views-on-youtube-on-de/122205573710885301) - Facebook
+- [Rose and Bruno Mars' APT. hits 2.8 billion YouTube views](https://piratesandprincesses.net/rose-and-bruno-mars-apt-hits-2-8-billion-youtube-views) - Piratesandprincesses
+- [KISS Magazine Korea on Instagram: "blackpink's rosé and bruno mars's "apt." just passed 2.8 billion youtube views, faster than any othe…"](https://www.instagram.com/p/Dg35LTzjM53) - Instagram
+- [ROSÉ's 'APT.' has surpassed 2.8 billion views on YouTube. It is now the ...](https://www.instagram.com/p/Dg4nPykHwS6) - Instagram
+- [Taylor Swift Birthday: 2026 Highlights, From Chart Hits to Wedding](https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/) - Billboard
+- [Billboard 2026 Year-End: Drake, Ella Langley and Taylor Swift Dominate Charts](https://www.complex.com/music/a/alex-ocho/billboard-year-end-charts-2026-ella-langley) - Complex
+- [Taylor Swift \| Biography, Music & News \| Billboard](https://www.billboard.com/artist/taylor-swift) - Billboard
+- [Taylor Swift (born December 13, 1989) is an American singer-songwriter. She is the highest- ...](https://www.instagram.com/p/Dg4q1PTCKSU) - Instagram
+- [Timeline of Taylor Swift's busy Oscars-Grammy campaign (so far)](https://www.goldderby.com/film/2026/taylor-swift-oscars-grammy-campaign-timeline-analysis) - Goldderby
+- [‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’](https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/) - Rolling Stone
+- [Slayyyter Performs 'Brand New Chanel$' & 'Crank' on 'SNL': Watch](https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837) - Billboard
+- ['SNL': Watch Slayyyter Perform 'Brand New Chanel$,' 'Crank'](https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126) - Rollingstone
+- [About Slayyyter, SNL’s December 12 Musical Guest This Week](https://www.nbc.com/nbc-insider/who-is-snl-musical-guest-this-week-december-12-slayyyter) - Nbc
+- [Slayyyter made her 'Saturday Night Live' debut, performing "Brand New ...](https://www.facebook.com/Billboard/posts/slayyyter-made-her-saturday-night-live-debut-performing-brand-new-chanel-from-wo/1535601955107044) - Facebook
+- [Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82](https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/) - Rolling Stone
+- [Gerry Roslie, who we have learned has just died at age 82, is one of the ...](https://www.instagram.com/p/Dg3lOpANpmc) - Instagram
+- [Gerry Roslie, the singer of garage rock exemplars and punk forebears ...](https://x.com/consequence/status/2132230286024847754) - X
+- [60s Rock Pioneer Who Influenced Kurt Cobain and Dave Grohl Dead at 82](https://www.vice.com/en/article/60s-rock-pioneer-who-influenced-kurt-cobain-and-dave-grohl-dead-at-82-remembering-gerry-roslie) - Vice
+- [Gerry Roslie, Frontman for Garage Band the Sonics, Dead at 82](https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281) - Rollingstone
+- [Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The ...](https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies) - Consequence
+- [Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10](https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/) - Variety
+- [Don Toliver's 'Nitrous' Bows at No. 1 on Album Chart, Amid Xmas Influx](https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587) - Variety
+- [Don Toliver’s "NITROUS" Debuts at No. 1 on the Billboard 200 With 207,000 Units](https://ratingsgamemusic.com/2026/12/13/don-tolivers-nitrous-debuts-at-no-1-with-207k-units) - Ratingsgamemusic
+- [Don Toliver captures his second No. 1 on the Billboard200 albums chart ...](https://www.instagram.com/p/Dg5sJJqDN0c) - Instagram
+- [Don Toliver's 'NITROUS' Debuts at No. 1 on Billboard 200 Chart](https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160) - Billboard
+- [Top 5 Albums on the Billboard 200 This Week (12/13): Don Toliver, GTA & ...](https://ratingsgamemusic.com/2026/12/13/top-5-albums-billboard-200-december-13-2026-don-toliver-gta-olivia-rodrigo) - Ratingsgamemusic
+- [Soompi’s K-Pop Music Chart 2026, December Week 3](https://www.soompi.com/article/1896698wpp/soompis-k-pop-music-chart-2026-december-week-3) - soompi
+- [Lionel Richie cancels three tour dates after heart procedure but says he’ll be “back on stage soon”](https://www.thepinknews.com/2026/12/13/lionel-richie-afib-2026/) - Thepinknews.com
+- [Lionel Richie Cancels Tour Dates After Afib](https://www.tiktok.com/discover/lionel-richie-cancels-tour-dates-after-afib) - Tiktok
+- [Lionel Richie Postpones Remaining Earth, Wind & Fire Tour Dates](https://www.ticketnews.com/2026/09/lionel-richie-postpones-remaining-earth-wind-fire-tour-dates) - Ticketnews
+- [Lionel Richie cancels three tour dates after heart procedure but says he’ll be “back on stage soon”](https://www.thepinknews.com/2026/12/13/lionel-richie-afib-2026) - Thepinknews
+- [Earth, Wind & Fire Launch TODAY Show Concerts on the Plaza in 1995](https://www.today.com/popculture/earth-wind-fire-first-today-plaza-concert-1995-rcna612825) - TODAY
+- [Earth, Wind & Fire Performs TODAY’s First Plaza Concert in 1995](https://www.youtube.com/watch?v=ngeKBhZ_a7A) - Youtube
+- [Earth, Wind & Fire Performs TODAY's First Plaza Concert in 1995](https://www.yahoo.com/news/videos/earth-wind-fire-performs-today-100000761.html) - Yahoo
+- [Video: EARTH, WIND & FIRE Plays TODAY's First Plaza Concert](https://www.broadwayworld.com/bwwtv/article/Video-EARTH-WIND-FIRE-Plays-TODAYs-First-Plaza-Concert-20261213) - Broadwayworld
+- [Earth, Wind & Fire Launch TODAY Show Concerts on the Plaza in 1995](https://www.yahoo.com/entertainment/music/concerts/articles/earth-wind-fire-launch-today-120040601.html) - Yahoo
+- [Bill Bragg & Wilco – Mermaid Avenue: The Complete Sessions (2026)](https://exystence.net/blog/2026/12/13/bill-bragg-wilco-mermaid-avenue-the-complete-sessions-2026/) - Exystence.net
+- [Billy Bragg And Wilco Mermaid Avenue The Complete Sessions Review](https://www.mojo4music.com/articles/new-music/billy-bragg-and-wilco-mermaid-avenue-the-complete-sessions-review) - Mojo4music
+- [In Conversation: Billy Bragg on The Making and Legacy of “Mermaid Avenue”](https://stevenhyden.substack.com/p/in-conversation-billy-bragg-on-the) - Substack
+- [Billy Bragg & Wilco's Mermaid Avenue: The Complete Sessions reviewed: expanded edition of the beloved Woody Guthrie tribute project](https://www.uncut.co.uk/reviews/billy-bragg-wilcos-mermaid-avenue-the-complete-sessions-reviewed-expanded-edition-of-the-beloved-woody-guthrie-tribute-project-157506) - Uncut
+- [Billy Bragg & Wilco - Mermaid Avenue: The Complete Sessions [7LP/ 180G](https://morrowrecords.com/products/billy-bragg-wilco-mermaid-avenue-the-complete-sessions-7lp-180g-bonus-7-booklet-deluxe-hardcover-slipcase-box-set) - Morrowrecords
+- [Tom Tom Clubs „Genius of love“: The Big Energy Reincarnation](https://fm4.orf.at/story/bahamas-soul-100/tom-tom-clubs-genius-of-love-the-big-energy-reincarnation) - Fm4.orf.at
+- [Harry Styles Sydney concert: One Direction throwback, surprise song and 5SOS rumours](https://www.nine.com.au/entertainment/harry-styles-sydney-concert-review-accor-stadium-one-direction-surprise-song-20261213-p61m0u.html) - Nine
+- [Harry Styles setlist at Accor Stadium, Sydney, Dec 13, 2026](https://guestpectacular.com/artists/harry-styles/events/2026-12-13/australia/sydney/accor-stadium) - Guestpectacular
+- [George Michael at his peak: Inside the lost 'Faith Tour' film](https://torontosun.com/entertainment/music/george-michael-at-his-peak-inside-the-lost-faith-tour-film) - Toronto Sun
+- [GEORGE MICHAEL: THE FAITH TOUR Movie Review](https://www.youtube.com/watch?v=CdeKkp8_Nzw) - Youtube
+- [George Michael: The Faith Tour \| Concerts at Cinemark​](https://www.cinemark.com/movies/george-michael-the-faith-tour) - Cinemark
+- [Coco Rocha on Facebook: "What a treat to attend the New York screening of George Michael: The Faith Tour and experience on th…"](https://www.facebook.com/CocoRocha/posts/what-a-treat-to-attend-the-new-york-screening-of-george-michael-the-faith-tour-a/1699300411566269) - Facebook
+- [Why it took ​'George Michael: The Faith Tour'​ 38 years to get to the big screen](https://www.yahoo.com/entertainment/music/articles/why-took-george-michael-faith-174553849.html) - Yahoo
+- [Oded Tzur – Make a Sound (2026)](https://exystence.net/blog/2026/12/13/oded-tzur-make-a-sound-2026/) - Exystence.net
+- [Sonu Nigam praises, Shreya Ghoshal applauds: Meet 12-year-old classical music prodigy Nishant Gupta winning hearts with his extraordinary singing talent](https://timesofindia.indiatimes.com/life-style/people/sonu-nigam-praises-shreya-ghoshal-applauds-meet-12-year-old-classical-music-prodigy-nishant-gupta-winning-hearts-with-his-extraordinary-singing-talent/articleshow/136693810.cms) - The Times of India
