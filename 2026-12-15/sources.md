@@ -1,0 +1,68 @@
+# Sources for 2026-12-15 News Episode 
+- [BTS Jimin's 'Set Me Free Pt. 2' Smashes 500 Million Spotify Streams, His Third Solo Song To Hit The Milestone](https://www.ibtimes.com.au/jimin-set-me-free-pt-2-500-million-spotify-streams-1880456) - Ibtimes.com.au
+- [[Official] BTS' Jimin's "Set Me Free Pt.2" Tops 500 Million Streams](https://www.starnewskorea.com/en/music/2026/12/14/2026121410320317046) - Starnewskorea
+- [BTS's Jimin scores third 500 million Spotify hit with 'Set Me Free Pt.2'](https://www.allkpop.com/article/2026/12/btss-jimin-scores-third-500-million-spotify-hit-with-set-me-free-pt2) - Allkpop
+- [Rosalía Announces Lux Concert Film](https://pitchfork.com/story/rosalia-announces-lux-concert-film/) - Pitchfork
+- [Rosalía estrenará una película sobre su gira en Amazon el día de Navidad](https://www.abc.es/cultura/musica/rosalia-estrenara-pelicula-sobre-gira-amazon-dia-20261214135443-nt.html) - Www.abc.es
+- [Rosalía’s LUX Tour concert film to premiere on Prime Video this Christmas Eve](https://www.thelineofbestfit.com/news/rosalias-lux-tour-concert-film-to-premiere-on-prime-video-this-christmas-eve) - Thelineofbestfit.com
+- [Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video](https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563) - Billboard
+- [Rosalía Announces LUX Tour Concert Film for Christmas Eve on Prime Video](https://consequence.net/2026/12/rosalia-lux-tour-concert-film-premiere) - Consequence
+- [How to watch the ROSALÍA LUX Tour concert film on Amazon Music and Prime Video](https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video) - Aboutamazon
+- [Kenshi Yonezu Debuts Music Video for New Theme Song to The Apothecary Diaries Film](https://www.animenewsnetwork.com/press-release/2026-12-14/kenshi-yonezu-debuts-music-video-for-new-theme-song-to-the-apothecary-diaries-film/.244782) - Anime News Network
+- [Kenshi Yonezu unveils ‘Harugatomori’ music video for 'The Apothecary Diaries' first theatrical film – watch \| Bandwagon](https://www.bandwagon.asia/articles/kenshi-yonezu-unveils-harugatomori-music-video-for-the-apothecary-diaries-first-film-watch) - Bandwagon
+- [Kenshi Yonezu Releases The Apothecary Diaries: The Late Lady's Treasure Animated Music Video](https://www.crunchyroll.com/news/latest/2026/12/14/kenshi-yonezu-the-apothecary-diaries-the-late-ladys-treasure-music-video) - Crunchyroll
+- [The Apothecary Diaries Movie Gets Anime Music Video for Kenshi Yonezu’s Theme Song](https://animecorner.me/the-apothecary-diaries-movie-gets-anime-music-video-for-kenshi-yonezus-theme-song) - Animecorner
+- [ANIME NEWS on Instagram: "THE APOTHECARY DIARIES: THE LATE LADY'S TREASURE WORLDWIDE THEATRICAL RELEASE DATES CONFIRMED! Kensh…"](https://www.instagram.com/p/DgwyrPpE3Su) - Instagram
+- [Anime Press on Facebook: "The Apothecary Diaries is bringing Maomao and Jinshi to the big screen in just 2 days! 🪷 Titled The …"](https://www.facebook.com/animenewstimes/posts/the-apothecary-diaries-is-bringing-maomao-and-jinshi-to-the-big-screen-in-just-2/122284333760267645) - Facebook
+- [I migliori album stranieri del 2026](https://www.internazionale.it/notizie/giovanni-ansaldo/2026/12/14/migliori-album-stranieri-2026) - Internazionale.it
+- [Post-Trash's Year In Review: The Best of 2026 — POST-TRASH](http://post-trash.com/news/2026/11/3/post-trashs-year-in-review-the-best-of-2026) - Post-trash
+- [Erykah Badu and The Alchemist before the world blows album 2026](https://www.facebook.com/Albumism/posts/erykah-badu-the-alchemists-before-the-world-blows-is-featured-in-our-list-of-the/1247010170982372) - Facebook
+- [Drake’s “Janice STFU” Lawsuit Takes Unexpected Turn As Plaintiff Withdraw Case](https://hiphopwired.com/3070750/drakes-janice-stfu-lawsuit-dropped/) - Hip-Hop Wired
+- [Drake's “Janice STFU” Lawsuit Takes Unexpected Turn As Plaintiff ...](https://103weup.com/2026/12/14/drakes-janice-stfu-lawsuit-takes-unexpected-turn-as-plaintiff-withdraw-case) - 103weup
+- ["Janice STFU" Lawsuit: Drake Accuser Dismisses Case With ...](https://balleralert.com/janice-stfu-lawsuit-dismissed-with-prejudice) - Balleralert
+- [Earth, Wind & Fire Announce Summer 2027 US Tour](https://consequence.net/2026/12/earth-wind-fire-2027-summer-tour/) - Consequence.net
+- [Earth, Wind & Fire 2027 tour: Dates, presales and tickets](https://seatgeek.com/blog/earth-wind-fire-2027-summer-tour-dates-presales-tickets) - Seatgeek
+- [Earth, Wind & Fire Announce Summer 2027 US Tour](https://consequence.net/2026/12/earth-wind-fire-2027-summer-tour) - Consequence
+- [Earth, Wind & Fire 2027 US summer tour: dates and tickets](https://karlobag.eu/en/music/earth-wind-fire-announce-2027-summer-tour-with-32-shows-across-more-than-30-us-c-co9kg) - Karlobag
+- [Earth, Wind & Fire Summer 2027 US Tour Tickets: Artist Presale Decembe](https://infotickets.com/blogs/infoticketsnews/earth-wind-fire-summer-2027-us-tour-tickets-artist-presale-december-15-general-sale-december-18-including-red-rocks-and-the-beacon-theatre) - Infotickets
+- [Gen Z’s budget festival Breakaway drew 400,000 fans and is valued in the hundreds of millions. Now it’s building a label, studio, and brand business](https://fortune.com/2026/12/14/gen-z-budget-festival-breakaway-drew-400000-fans-valued-in-hundreds-of-millions-building-label-studio-brand-business/) - Fortune
+- [Gen Z's budget festival Breakaway drew 400,000 fans and is valued in the hundreds of millions \| Fortune](https://fortune.com/2026/12/14/gen-z-budget-festival-breakaway-drew-400000-fans-valued-in-hundreds-of-millions-building-label-studio-brand-business) - Fortune
+- [Breakaway](https://tavily.com/knowledge/company/1xSxTBNj4BK9) - Tavily
+- [Gen Z’s budget festival Breakaway drew 400,000 fans and is valued in the hundreds of millions. Now it’s building a label, studio, and brand business](https://finance.yahoo.com/media-advertising/articles/gen-z-budget-festival-breakaway-143000999.html) - Yahoo
+- [Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer](https://www.billboard.com/pro/dance-festival-breakaway-piper-heitzler-chief-revenue) - Billboard
+- [Post by @index.5news.com.hk.ap.brid.gy](https://bsky.app/profile/index.5news.com.hk.ap.brid.gy/post/3n4nc62cwd7g2) - Bsky
+- [Breakaway 任用前CAA 員工Piper Heitzler 擔任首席收入官 - 5News](https://www.5news.com.hk/breakaway-hires-piper-heitzler-cro) - 5news
+- [Yes Rocker Steve Howe Settles ‘Dare to Know’ Copyright Infringement Lawsuit](https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046/) - Rolling Stone
+- [Yes Rocker Steve Howe Settles 'Dare to Know' Copyright Lawsuit](https://www.rollingstone.com/music/music-news/yes-steve-howe-sony-settle-dare-to-know-copyright-lawsuit-1235676046) - Rollingstone
+- [Steve Howe and Sony Settle Yes Copyright Dispute Case](https://karlobag.eu/en/music/yes-guitarist-steve-howe-and-sony-music-settle-riz-story-copyright-dispute-over-lox40) - Karlobag
+- [Rolling Stone](https://x.com/RollingStone/status/2132620548543074540) - X
+- [Yes Rocker Steve Howe Settles 'Dare to Know' Copyright Infringement ...](https://studiovault.net/claims/73171) - Studiovault
+- [Kahan, Eilish, Roan, Back Massachusetts Ticket Resale Reform](https://www.spinmagazine.com/2026/12/massachusetts-ticket-resale-reform/) - Spinmagazine.com
+- [Noah Kahan, Olivia Rodrigo, Chappell Roan Give Support to Massachusetts Ticket Resale Cap Bill](https://www.rollingstone.com/music/music-news/noah-kahan-olivia-rodrigo-chappell-roan-great-divide-bill-1235675960/) - Rolling Stone
+- [Kahan, Eilish, Roam, 250 Artists Back MA Ticket Reform](https://www.hypebot.com/kahan-eilish-roam-250-artists-back-ma-ticket-reform) - Hypebot
+- [Massachusetts' THE GREAT DIVIDE Act Draws Support From More Than ...](https://www.broadwayworld.com/article/Massachusetts-THE-GREAT-DIVIDE-Act-Draws-Support-From-More-Than-250-Artists-Including-Noah-Kahan-and-Billie-Eilish-20261214) - Broadwayworld
+- [Kahan, Eilish, Roan, Back Massachusetts Ticket Resale Reform](https://www.yahoo.com/entertainment/music/concerts/articles/kahan-eilish-roan-back-massachusetts-170400699.html) - Yahoo
+- [Olivia Rodrigo, Billie Eilish and Chappell Roan Join Noah Kahan to Back Ticket Resale Cap Bill in Massachusetts](https://www.hollywoodreporter.com/music/music-industry-news/olivia-rodrigo-billie-eilish-endorse-ticket-bill-1236775927) - Hollywoodreporter
+- [Frankie Valli Hospitalized, Expected to Be Discharged Soon](https://www.rollingstone.com/music/music-features/frankie-valli-hospitalized-december-2026-1235675544/) - Rolling Stone
+- [Fears for Frankie Valli, 92, as music legend remains hospitalized and receives treatment in the ICU](https://www.dailymail.com/tvshowbiz/article-16369453/frankie-valli-hospitalized-los-angeles-icu.html) - Dailymail.com
+- [Frankie Valli, 92, Hospitalized After Canceling Tour for Health Reasons](https://www.imdb.com/news/ni66153743?ref_=nwc_art_perm) - Imdb
+- [Frankie Valli Hospitalized, Expected to Be Discharged Soon](https://www.rollingstone.com/music/music-features/frankie-valli-hospitalized-december-2026-1235675544) - Rollingstone
+- [Frankie Valli Moved to ICU After Being Hospitalized for Four Days](https://variety.com/2026/music/news/frankie-valli-moved-to-icu-after-hospitalized-four-days-1236974449) - Variety
+- [Frankie Valli, 92, rushed to the hospital months after abruptly canceling tour over health concerns](https://pagesix.com/2026/12/12/celebrity-news/frankie-valli-92-rushed-to-the-hospital-months-after-abruptly-canceling-tour-over-health-concerns) - Pagesix
+- [Four Seasons legend Frankie Valli, 92, taken to hospital amid ongoing health concerns](https://www.yahoo.com/entertainment/celebrity/articles/four-seasons-legend-frankie-valli-000159508.html) - Yahoo
+- [The 15 Best Live Shows of 2026](https://consequence.net/2026/12/best-concerts-live-shows-2026/) - Consequence.net
+- [The Best Concerts of 2026](https://consequence.net/2026/12/best-concerts-live-shows-2026) - Consequence
+- [Parquet Courts Plan First Show In Four-Plus Years](https://www.spinmagazine.com/2026/12/parquet-courts-reunion-show/) - Spinmagazine.com
+- [Parquet Courts Plan First Show In Four-Plus Years - SPIN](https://www.spinmagazine.com/2026/12/parquet-courts-reunion-show) - Spinmagazine
+- [Parquet Courts announce first show since 2022](https://www.pastemagazine.com/article/parquet-courts-announce-first-show-since-2022) - Pastemagazine
+- [BABYMETAL、フォートナイト内マップで無料のコンサート「METAL NITE」12月19日（土）より開催](https://prtimes.jp/main/html/rd/p/000000039.000045116.html) - Prtimes.jp
+- [BABYMETAL \| NEWS](https://babymetal.com/mob/news/diarKijiShw.php?site=TO&id=311679&lang=en) - Babymetal
+- [BABYMETAL's in-game concert "METAL NITE" is set to take place in Fortnite! A new remix version of "Gimme Chocolate!!" has been produced. \| Saiga NAK](https://saiganak.com/event/fortnite-babymetal-metalnite-announcement) - Saiganak
+- [BABYMETAL Free In-Game Concert Hits Fortnite On December 19](https://www.digitalmusicnews.com/2026/12/14/babymetal-fortnite-concert) - Digitalmusicnews
+- [BABYMETAL Brings METAL NITE Concert to Fortnite on December 19](https://x.com/i/trending/2132498146638913702) - X
+- [Jhené Aiko Reveals Kendrick Lamar Gifted Her Their “So Good” Collaboration [Video]](https://hiphopwired.com/3070761/jhene-aiko-kendrick-lamar-so-good/) - Hip-Hop Wired
+- [Jhené Aiko Reveals How Kendrick Lamar Gave Her Their "So Good" Collab](https://www.hotnewhiphop.com/1018225-jhene-aiko-kendrick-lamar-gave-so-good-collab) - Hotnewhiphop
+- [Jhené Aiko Tells Big Boy How Kendrick Lamar Brought Her “So ...](https://www.lftgradio.com/the-gutter-report/jhene-aiko-kendrick-lamar-so-good-big-boy-interview) - Lftgradio
+- [Jhené Aiko and Kendrick Lamar have reunited for “So Good,” marking their ...](https://www.instagram.com/p/Dg29W9Ux1Xz) - Instagram
+- [Jhené Aiko Reveals Kendrick Lamar Gifted Her “So Good”](https://hiphopwired.com/3070761/jhene-aiko-kendrick-lamar-so-good) - Hiphopwired
+- [Jhené Aiko says Kendrick Lamar gave her So Good song](https://www.facebook.com/nfrpodcast/posts/jhen%C3%A9-aiko-reveals-her-kendrick-lamar-collab-so-good-was-originally-his-song-but/1815792433881960) - Facebook
