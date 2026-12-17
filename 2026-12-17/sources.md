@@ -1,0 +1,66 @@
+# Sources for 2026-12-17 News Episode 
+- [What I’ve Learned: Michael Bublé](https://www.esquire.com/entertainment/music/a74696508/michael-buble-interview-2026/) - esquire.com
+- [MichaelBublé is, simply put, a holiday guy. He's only got one Christmas ...](https://www.instagram.com/p/DhAx7O2Db2L) - Instagram
+- [Michael Bublé on Christmas Music, “SNL” & Performing for Pope Leo \| What I’ve Learned \| Esquire](https://www.youtube.com/watch?v=5t5Eeni6jck) - Youtube
+- [A Very Funny, Surprisingly Candid Conversation with Michael Bublé](https://www.yahoo.com/entertainment/celebrity/interviews/articles/very-funny-surprisingly-candid-conversation-115318265.html) - Yahoo
+- [Eminem Hits 400 Million RIAA-Certified Units and New Diamond LP](https://www.xxlmag.com/eminem-riaa-400-million-certified-units-recovery-album-diamond/) - XXLMAG.COM
+- [50 Cent Teases 'Crazy' New Eminem Album on the Way](https://www.xxlmag.com/50-cent-teases-new-eminem-album/) - XXLMAG.COM
+- [Eminem Adds Another Milestone to His Legacy With 400 Million RIAA-Certified Units and Another Diamond Album](https://www.xxlmag.com/eminem-riaa-400-million-certified-units-recovery-album-diamond) - Xxlmag
+- [Eminem Hits 400 Million RIAA Certified Units (Including 7 Diamonds)](https://www.billboard.com/music/rb-hip-hop/eminem-400-million-riaa-certified-units-7-diamonds-1236407858) - Billboard
+- [".@Eminem has officially surpassed 400 Million RIAA-certified units 🎉 He ...](https://x.com/UMG/status/2133286181161103473) - X
+- [Eminem is first rapper with platinum albums over 4 consecutive decades](https://www.detroitnews.com/story/entertainment/music/2026/12/16/eminem-surpasses-400-million-units-sets-record-for-hip-hop-artist/93261100007) - Detroitnews
+- [BTS Leaves Middle East Off Final Arirang Tour Dates As Record Seven-Night Tokyo Finale Disappoints Fans](https://www.ibtimes.com.au/bts-arirang-tour-final-dates-middle-east-india-1880661) - Ibtimes.com.au
+- [BTS adds nine Japan concerts to end 95-show Arirang world tour](https://www.koreajoongangdaily.com/entertainment/bts-adds-nine-japan-concerts-to-wrap-up-arirang-world-tour/13020765) - Koreajoongangdaily
+- [Korean Topik on Facebook: "🔥🇯🇵 BTS TO CLOSE THE ARIRANG WORLD TOUR WITH A HISTORIC TOKYO FINALE! 💜 Seven nights at Japan's Nati…"](https://www.facebook.com/korean4topik/posts/-bts-to-close-the-arirang-world-tour-with-a-historic-tokyo-finale-seven-nights-a/1884090443717586) - Facebook
+- [BTS announces additional Japan tour dates for 2027](https://www.timeout.com/tokyo/news/bts-announces-additional-japan-tour-dates-for-2027-121426) - Timeout
+- [Koreanophiles on Instagram: "BTS, PLEASE DON’T FORGET THEM 🥹💜 The latest announcement for BTS’ ARIRANG World Tour has left many f…"](https://www.instagram.com/p/Dg-ysQQlD4G) - Instagram
+- [BTS fans question plans to omit Middle East from world tour \| The Straits Times](https://www.straitstimes.com/life/entertainment/what-happened-to-bts-middle-east-tour-plans) - Straitstimes
+- [Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report](https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show/) - Page Six
+- [Beyoncé set to perform with husband Jay-Z during Super Bowl 2027 halftime show: report](https://pagesix.com/2026/12/16/entertainment/beyonce-set-to-perform-with-husband-jay-z-during-super-bowl-2027-halftime-show) - Pagesix
+- [Beyoncé will reportedly join husband, Jay-Z, on stage at the 2027 Super Bowl halftime show - Yahoo Sports](https://sports.yahoo.com/nfl/breaking-news/article/beyonce-will-reportedly-join-husband-jay-z-on-stage-at-the-2027-super-bowl-halftime-show-225842916.html) - Yahoo
+- [Beyoncé reported to join Jay-Z for Super Bowl 2027 halftime - ESPN](https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi) - Espn
+- [Beyonce and Jay-Z to perform at Super Bowl LXI halftime show](https://www.facebook.com/footballforeverhq/posts/breaking-beyonc%C3%A9-is-set-to-come-out-and-perform-with-jay-z-during-the-2027-super/1787115600084909) - Facebook
+- [Bruno Mars junks the songs that have timeless appeal](https://timesofindia.indiatimes.com/entertainment/english/music/news/bruno-mars-junks-the-songs-that-have-timeless-appeal/articleshow/136774683.cms) - The Times of India
+- [HITS on Instagram: "Bruno Mars has only given a handful of interviews this year, but he’s in a particularly chatty mood …"](https://www.instagram.com/p/Dg8mFAeNjcr) - Instagram
+- [New interview Bruno Mars x Zane Lowe with AppleMusic! 🤩🌹](https://www.instagram.com/reel/Dg8lfffv9xS) - Instagram
+- [Bruno Mars admits he throws away songs that don't feel timeless](https://www.femalefirst.co.uk/music/musicnews/bruno-mars-admits-throws-away-songs-feel-timeless-1455218.html) - Femalefirst
+- [Bruno Mars admits he throws away songs that don't feel timeless](https://uk.news.yahoo.com/bruno-mars-admits-throws-away-100000831.html) - Yahoo
+- [Bruno Mars says he scraps songs that don't feel timeless](https://www.newkerala.com/news/a/bruno-mars-junks-songs-that-timeless-appeal-101.htm) - Newkerala
+- [Studio Ghibli composer Jo Hisaishi is launching his own music label to give classical music a future](https://soranews24.com/2026/12/16/studio-ghibli-composer-jo-hisaishi-is-launching-his-own-music-label-to-give-classical-music-a-future/) - SoraNews24
+- [Joe Hisaishi on Instagram: "Joe Hisaishi and Universal Music LLC announced the launch of a new Japan-based label, “MUSIC FUTURE.…"](https://www.instagram.com/p/Dg88jujkxLy) - Instagram
+- [Joe Hisaishi on Facebook: "Joe Hisaishi and Universal Music LLC announced the launch of a new Japan-based label, “MUSIC FUTURE.…"](https://www.facebook.com/JoeHisaishi.official/posts/joe-hisaishi-and-universal-music-llc-announced-the-launch-of-a-new-japan-based-l/1709786637169303) - Facebook
+- [Joe Hisaishi launches record label with Universal](https://limelight-arts.com.au/news/joe-hisaishi-launches-record-label-with-universal) - Limelight-arts
+- [Composer Joe Hisaishi Launches Record Label](https://theviolinchannel.com/composer-joe-hisaishi-launches-record-label) - Theviolinchannel
+- [Sex Pistols cancel second show after guitarist Steve Jones was rushed to hospital with heart issues 45 mins before band were due onstage](https://www.dailymail.com/tvshowbiz/article-16373763/Sex-Pistols-cancel-guitarist-Steve-Jones-hospital.html) - Dailymail.com
+- [Sex Pistols cancel gigs after unforeseen health issue'](https://www.rte.ie/entertainment/2026/1216/1603172-sex-pistols-cancel-gigs-after-unforeseen-health-issue/) - RTE
+- [Sex Pistols cancel concert as Steve Jones rushed to hospital](https://www.nzherald.co.nz/entertainment/sex-pistols-cancel-concert-as-steve-jones-rushed-to-hospital/FOXXCMCYOJHM3M5UPLKGY4PGYE/) - New Zealand Herald
+- [Sex Pistols cancel two shows after Steve Jones is hospitalized: “I’m gutted for all of us”](https://www.guitarplayer.com/guitarists/sex-pistols-steve-jones-ill-hospital) - Guitarplayer
+- [Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show](https://deadline.com/2026/12/sex-pistols-steve-jones-hospitalized-heart-issues-1237252695) - Deadline
+- [The Sex Pistols cancel shows as Steve Jones is rushed to hospital. "I'm gutted for you, I'm gutted for…](https://www.loudersound.com/bands-artists/sex-pistols-steve-jones-rushed-to-hospital) - Loudersound
+- [Celine Dion Returns to Prime Video in a New Documentary, "Celine Dion: I Will Go On" from Oscar-Nominated Filmmaker Irene Taylor](http://www.thefutoncritic.com/news/2026/12/16/celine-dion-returns-to-prime-video-in-a-new-documentary-celine-dion-i-will-go-on-from-oscar-nominated-filmmaker-irene-taylor-311515/20261216amazon02/) - Thefutoncritic.com
+- [New Celine Dion Reunites Documentary Set at Prime Video](https://www.thewrap.com/media-platforms/streaming/celine-dion-i-will-go-on-prime-video-documentary) - Thewrap
+- [She is unstoppable. Celine Dion returns to Prime in a new ...](https://www.instagram.com/p/DhAw7r2pSvg) - Instagram
+- [Celine Dion Comeback Gets Prime Video Doc Sequel](https://www.spinmagazine.com/2026/12/celine-dion-documentary) - Spinmagazine
+- [Celine Dion Doc, 'Celine Dion: I Will Go On,' Set at Prime Video](https://variety.com/2026/music/news/celine-dion-documentary-prime-video-1236976346) - Variety
+- [New Celine Dion documentary film headed to Prime Video](https://digital.abcaudio.com/news/new-celine-dion-documentary-film-headed-prime-video) - Abcaudio
+- [‘You Don’t See a Lot of Bass Players on Magazine Covers, Do You?’](https://www.vulture.com/article/no-doubts-tony-kanal-bassist-interview.html) - Vulture
+- [Legendary Singer Reacts To Outrage After He Performed For Trump At G20 Summit](https://www.huffpost.com/entry/andrea-bocelli-performs-trump-g20-summit_n_6b2271c7e4b0405440ffeb4c) - HuffPost
+- [Andrea Bocelli Sparks Backlash for Trump Mar-a-Lago Performance](https://variety.com/2026/music/global/andrea-bocelli-backlash-trump-mar-a-lago-performance-1236975011) - Variety
+- [Andrea Bocelli Defends Performing at Gala For Trump and G20 Leaders](https://www.billboard.com/music/music-news/andrea-bocelli-defends-performance-gala-trump-g20-leaders-1236406824) - Billboard
+- [Andrea Bocelli faces backlash after singing at Trump’s Mar-a-Lago G20 dinner \| PinkNews](https://www.thepinknews.com/2026/12/15/bocelli-mar-a-lago-2026) - Thepinknews
+- [Twisted Teens Plot 2027 European Tour](https://pitchfork.com/story/twisted-teens-plot-2027-european-tour/) - Pitchfork
+- [Twisted Teens Announce UK/EU Headlining & Festival Touring For 2027 In Support Of Their 2026 Hat Trick Blame the Clown, Florida Water Blues, and  The Holy Cross Tigers](https://www.subpop.com/news/2026/12/16/twisted_teens_announce_uk_eu_headlining_and_festival_touring_for_2027_in_support_of_their_2026_hat_trick_blame_the_clown_florida_water_blues_and_the_holy_cross_tigers) - Subpop
+- [Twisted Teens Announce 2027 European Tour Dates](https://karlobag.eu/en/music/twisted-teens-announce-2027-european-tour-with-primavera-sound-london-shows-and-yb6mm) - Karlobag
+- [Twisted Teens world domination continues in 2027 with tour dates ...](https://www.facebook.com/subpoprecords/posts/twisted-teens-world-domination-continues-in-2027-with-tour-dates-in-the-uk-and-e/1612698610892879) - Facebook
+- [Twisted Teens Bring Their Three-Album Run to the UK and Europe in ...](https://wespeakmedia2.com/twisted-teens-bring-their-three-album-run-to-the-uk-and-europe-in-2027) - Wespeakmedia2
+- [Nicole Atkins on the Beauty of Drama, Finding Her Way Back to Music, and Working with Wilco’s Pat Sansone: Podcast](https://consequence.net/2026/12/nicole-atkins-drama-interview-podcast/) - Consequence.net
+- [Nicole Atkins](https://open.spotify.com/intl-pl/artist/4ab2tQaaTr2TnairelOwvO) - Spotify
+- [Kyle Meredith with... Nicole Atkins](https://www.youtube.com/watch?v=uHCf0gMuLqM) - Youtube
+- [Marvel Studios Used MF DOOM'S Music In A Doomsday Teaser. Why That's A Big Deal](https://www.cinemablend.com/superheroes/marvel-cinematic-universe/marvel-studios-used-mf-doom-music-in-doomsday-teaser-why-big-deal) - CinemaBlend
+- [MF DOOM's "All Caps" Soundtracks Avengers Teaser \| Hypebeast](https://hypebeast.com/2026/12/mf-dooms-all-caps-in-new-avengers-doomsday-teaser) - Hypebeast
+- [New ‘Avengers: Doomsday’ Teaser Features Madvillain’s ‘All Caps’](https://www.billboard.com/culture/tv-film/avengers-doomsday-teaser-madvillain-all-caps-1236403816) - Billboard
+- [MF DOOM's 'All Caps' Featured in Avengers: Doomsday Teaser as Directors Hint at More Tributes](https://www.xxlmag.com/mf-doom-all-caps-avengers-doomsday-trailer) - Xxlmag
+- [MF DOOM's legacy lives on in the Marvel universe. 🦹‍♂️ The Russo ...](https://www.instagram.com/p/Dg9C8CqFpBJ) - Instagram
+- [Marvel Studios Used MF DOOM'S Music In A Doomsday Teaser. Why ...](https://www.yahoo.com/entertainment/music/articles/marvel-studios-used-mf-dooms-110500897.html) - Yahoo
+- [Mdou Moctar Sets Solo U.S. Tour Dates](https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/) - Pitchfork
+- [Instagram](https://www.instagram.com/p/DhBS1HiGNfI) - Instagram
