@@ -1,0 +1,61 @@
+# Sources for 2026-12-18 News Episode 
+- [Beabadoobee: ‘I Didn’t Have to Play Some Silly Game’](https://www.rollingstone.com/music/music-features/beabadoobee-pylon-tour-cats-next-album-1235674333/) - Rolling Stone
+- [Beabadoobee on 'Pylon,' Touring, Her Cats and Her Next Album](https://www.rollingstone.com/music/music-features/beabadoobee-pylon-tour-cats-next-album-1235674333) - Rollingstone
+- [10 Rising K-Pop Stars To Watch In 2027: From CORTIS And Hearts2Hearts To JYP's oftheblue And SM's New Boy Band](https://www.ibtimes.com.au/10-k-pop-acts-watch-2027-1880759) - Ibtimes.com.au
+- [Baru Debut Tahun Ini, Grup Rookie Ini Sudah Tembus Billboard dan…](https://kpopchart.net/blog-detail/91616979021/baru-debut-tahun-ini-grup-rookie-ini-sudah-tembus-billboard-dan-siap-debut-di-negara-ini-januari-nanti-d2d58c93496) - Kpopchart
+- [K-pop's top 4 labels bet on new boy groups in 2027 - The Korea Times](https://www.koreatimes.co.kr/entertainment/k-pop/20261204/k-pops-top-4-labels-bet-on-new-boy-groups-in-2027) - Koreatimes
+- [K-pop groups set to debut in 2027: oftheblue and more](https://www.lifestyleasia.com/bk/culture/music/k-pop-groups-set-to-debut-in-2027) - Lifestyleasia
+- [K-Pop’s big four labels set for crowded 2027 boy group showdown - Yahoo News Malaysia](https://malaysia.news.yahoo.com/k-pop-big-four-labels-041700173.html) - Yahoo
+- [Watch Elton John Bring Out Lola Young for Surprise ‘Don’t Go Breaking My Heart’ Duet in London](https://www.rollingstone.com/music/music-news/elton-john-lola-young-perform-dont-go-breaking-my-heart-1235678715/) - Rolling Stone
+- [The One and Only Elton John Will Headline Spotify’s Sixth Billions Club Live in London — Spotify](https://newsroom.spotify.com/2026-12-07/elton-john-billions-club-live) - Spotify
+- [Elton John brought out Lola Young to perform “Don't Go Breaking My Heart ...](https://www.threads.com/@itsalexmars/post/DhED0pSAetl/video-elton-john-brought-out-lola-young-to-perform-dont-go-breaking-my-heart-together) - Threads
+- [‘Who’s In The Band?’: Louis Tomlinson, Mel B, Ray Daniels & Savan Kotecha Set As Judges For ABC Music Competition Series](https://deadline.com/2026/12/whos-in-the-band-louis-tomlinson-mel-b-ray-daniels-1237253307/) - Deadline
+- [‘Who’s In The Band?’: Louis Tomlinson, Mel B, Ray Daniels & Savan Kotecha Set As Judges For ABC Music Competition Series](https://deadline.com/2026/12/whos-in-the-band-louis-tomlinson-mel-b-ray-daniels-1237253307) - Deadline
+- [WHO’S IN THE BAND? Adds Mel B, Ray Daniels, Savan Kotecha, and Louis Tomlinson](https://www.givememyremote.com/remote/2026/12/17/whos-in-the-band-mel-b-ray-daniels-savan-kotecha-louis-tomlinson) - Givememyremote
+- [‘Who’s In The Band?’ Sets Judges Mel B., Ray Daniels, Savan Kotecha & Louis Tomlinson](https://www.tvinsider.com/1303881/whos-in-the-band-premiere-date-judges-simon-cowell-updates) - Tvinsider
+- ['Who's In The Band?' Is Coming to ABC - Summer 2027 \| ABC Updates](https://abc.com/news/1978a26c-fb36-4ae5-9151-257e1f381dd5/category/1138628) - Abc
+- [Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week](https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/) - Rolling Stone
+- [Producers & Engineers Wing To Honor Jimmy Jam & Terry Lewis](https://www.grammy.com/news/jimmy-jam-terry-lewis-recording-academy-producers-engineers-wing-2027-grammys-week) - Grammy
+- [Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week](https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131) - Rollingstone
+- [“Masters of their craft”: Jimmy Jam and Terry Lewis to be honoured by Recording Academy during Grammys week](https://www.musicradar.com/artists/producers-engineers/masters-of-their-craft-jimmy-jam-and-terry-lewis-to-be-honoured-by-recording-academy-during-grammys-week) - Musicradar
+- [Recording Academy® Producers & Engineers Wing® to Honor ...](https://www.itemonline.com/recording-academy-producers-engineers-wing-to-honor-legendary-duo-jimmy-jam-terry-lewis-at-2027/article_e91d5374-8f78-5a2f-8db4-ca518b3748e3.html) - Itemonline
+- [Engineers Wing® to Honor Legendary Duo Jimmy Jam &amp; Terry Lewis ...](https://www.streetinsider.com/Business+Wire/Recording+Academy%C2%AE+Producers+%26amp%3B+Engineers+Wing%C2%AE+to+Honor+Legendary+Duo+Jimmy+Jam+%26amp%3B+Terry+Lewis+at+2027+Grammy%C2%AE+Week+Celebration/27488338.html) - Streetinsider
+- [Aphex Twin’s Authorized Biography Coming Next Year](https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/) - Pitchfork
+- [An official Aphex Twin biography arrives in 2027](https://theneedledrop.com/news/an-official-aphex-twin-biography-arrives-in-2027) - Theneedledrop
+- [The first authorised Aphex Twin biography is on its way](https://crackmagazine.net/2026/12/the-first-authorised-aphex-twin-biography-2027) - Crackmagazine
+- [John Doran to Write First Authorised Aphex Twin Biography for Astra House — ROMBO Magazine](https://t.co/jHx4QQ1ieS) - T
+- [astrahousebooks announced today that they're set to publish the first ...](https://www.instagram.com/p/DhDSVgSEets) - Instagram
+- [How Independent Artists Can Build a Release Strategy](https://www.rollingstone.com/product-recommendations/lifestyle/how-to-release-music-distrokid-1235677581/) - Rolling Stone
+- [SOS For Artists launch Release Plan](https://www.soundonsound.com/news/sos-artists-launch-release-plan) - Soundonsound.com
+- [Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?](https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/) - Pitchfork
+- [Scorpions Biopic ‘Wind Of Change’ Set For March Release](https://www.spinmagazine.com/2026/12/scorpions-biopic/) - Spinmagazine.com
+- [Scorpions Biopic 'Wind Of Change' Set For March Release - SPIN](https://www.spinmagazine.com/2026/12/scorpions-biopic) - Spinmagazine
+- [Rock Cellar Magazine - Preview ‘Wind of Change,’ the New Scorpions Biopic in Theaters March 2027](https://rockcellarmagazine.com/scorpions-biopic-release-date-trailer-watch-wind-of-change) - Rockcellarmagazine
+- [SCORPIONS Biopic 'Wind Of Change' Gets March 5, 2027 U.S. Theatrical Release Date; Official Teaser Trailer Available](https://blabbermouth.net/news/scorpions-biopic-wind-of-change-gets-march-5-2027-u-s-theatrical-release-date-official-teaser-trailer-available) - Blabbermouth
+- [Scorpions Biopic 'Wind Of Change' Set For March Release](https://www.yahoo.com/entertainment/movies/articles/scorpions-biopic-wind-change-set-151900461.html) - Yahoo
+- [Blog : New trailer for Wind of Change](https://www.hsx.com/blog/7676) - Hsx
+- [Anthrax: Inside the 10-Year Road to ‘Cursum Perficio’](https://www.spinmagazine.com/2026/12/anthraxs-interview-cursum-perficio/) - Spinmagazine.com
+- [Anthrax: Inside the 10-Year Road to 'Cursum Perficio'](https://www.yahoo.com/entertainment/music/new-albums/articles/anthrax-inside-10-road-cursum-144901401.html) - Yahoo
+- [Indian acts Gini, King and Ranj x Clifr join Hybe’s superfan platform WeVerse](https://musically.com/2026/12/17/indian-acts-gini-king-and-ranj-x-clifr-join-hybes-superfan-platform-weverse/) - Music Ally
+- [Three Indian artists join Weverse in platform’s India debut](https://www.thehindubusinessline.com/news/variety/three-indian-artists-join-weverse-in-platforms-india-debut/article71825809.ece) - BusinessLine
+- [Gini, King and Ranj X Clifr to become first Indian artists to join global superfan platform Weverse](https://www.aninews.in/news/entertainment/music/gini-king-and-ranj-x-clifr-to-become-first-indian-artists-to-join-global-superfan-platform-weverse20261216211023) - Aninews
+- [Weverse signs first 3 Indian artists in market expansion - The Korea Times](https://www.koreatimes.co.kr/entertainment/k-pop/20261217/weverse-signs-first-3-indian-artists-in-market-expansion) - Koreatimes
+- [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists) - Bloatberg.com
+- [Anna's Archive Admins Admit Enforcement Action Against Website](https://www.digitalmusicnews.com/2026/12/16/annas-archive-enforcement-action) - Digitalmusicnews
+- [Anna's Archive, world's largest shadow library, faces shutdown](https://www.newsbytesapp.com/news/science/anna-s-archive-world-s-largest-shadow-library-faces-shutdown/story) - Newsbytesapp
+- [Olivia Rodrigo Soundtracks Stories Of Resilience In New Video](https://www.spinmagazine.com/2026/12/olivia-rodrigo-war-child-video/) - Spinmagazine.com
+- [Olivia Rodrigo Shares a Video for “The Book of Love,” Her Contribution to “HELP(2)”](https://floodmagazine.com/238244/watch-olivia-rodrigo-the-book-of-love-video-help2-compilation) - Floodmagazine
+- [War Child Records Shares Moving New Video For Olivia Rodrigo’s Cover Of “The Book Of Love”](https://music.mxdwn.com/2026/12/17/news/war-child-records-shares-moving-new-video-for-olivia-rodrigos-cover-of-the-book-of-love) - Mxdwn
+- [Olivia Rodrigo covers The Magnetic Fields for charity \| The FADER](https://www.thefader.com/2026/12/17/olivia-rodrigo-book-love-magnetic-fields-cover-war-child-uk) - Thefader
+- [War Child Records has shared a music video for Olivia Rodrigo's cover ...](https://www.instagram.com/p/DhEQf5kGJaa) - Instagram
+- [Olivia Rodrigo Shares Video For “The Book of Love” From War Child's ...](https://musicexistence.com/2026/12/17/olivia-rodrigo-shares-video-for-the-book-of-love-from-war-childs-help2) - Musicexistence
+- [Hilary Duff cancels her performance for the annual Nashville Jingle Ball event due to health issues: ‘I’m heartbroken to miss it'](https://timesofindia.indiatimes.com/entertainment/english/music/news/hilary-duff-cancels-her-performance-for-the-annual-nashville-jingle-ball-event-due-to-health-issues-im-heartbroken-to-miss-it/articleshow/136810606.cms) - The Times of India
+- [Hilary Duff abruptly drops out of Jingle Ball on doctor’s orders](https://pagesix.com/2026/12/17/entertainment/hilary-duff-abruptly-drops-out-of-jingle-ball-on-doctors-orders/) - Page Six
+- [Hilary Duff is 'heartbroken' after she's forced to drop out of Jingle Ball performance on doctor's order](https://www.dailymail.com/tvshowbiz/article-16376125/Hilary-Duff-heartbroken-cancel-Jingle-Ball-performance-doctor.html) - Dailymail.com
+- [Hilary Duff Drops Out of Nashville Jingle Ball Over Health Concerns](https://www.thehollywoodgossip.com/hilary-duff-drops-out-of-nashville-jingle-ball-over-health-concerns/) - The Hollywood Gossip
+- [Hilary Duff cancela Jingle Ball tras regresar a la música](https://ahoramismo.com/entretenimiento/celebrity/hilary-duff-cancela-jingle-ball-tras-regresar-a-la-musica) - Ahoramismo
+- [Hilary Duff, Teddy Swims drop out of Nashville's Jingle Ball due to illness](https://www.usatoday.com/story/entertainment/music/2026/12/17/hilary-duff-cancels-nashville-jingle-ball-illness/93285926007) - Usatoday
+- [Hilary Duff 'heartbroken' to cancel Nashville Jingle Ball set due to illness](https://nz.news.yahoo.com/hilary-duff-heartbroken-cancel-nashville-224135468.html) - Yahoo
+- [Hilary Duff calls off Jingle Ball performance due to health woes](https://www.thenews.com.pk/latest/1427960-hilary-duff-calls-off-jingle-ball-performance-due-to-health-woes) - Thenews
+- [Hilary Duff Drops Out of Nashville’s Jingle Ball Concert Due to Health Concerns - IMDb](https://www.imdb.com/news/ni66157570?ref_=nwc_art_perm) - Imdb
+- [MEAWW Entertainment](https://x.com/meawwofficial/status/2133461103665647839) - X
