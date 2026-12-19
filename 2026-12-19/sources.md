@@ -1,0 +1,70 @@
+# Sources for 2026-12-19 News Episode 
+- [Harvey Goldsmith Dead: Live Aid Promoter Was 80](https://www.hollywoodreporter.com/music/music-news/harvey-goldsmith-live-aid-promoter-1236780096/) - Hollywood Reporter
+- [Live Aid promoter Harvey Goldsmith dies aged 80](https://www.bbc.com/news/articles/cme3ddj71l04o) - Bbc
+- [Harvey Goldsmith, British music promoter behind Live Aid concert, has died at 80 - ABC News](https://abcnews.com/Entertainment/wireStory/harvey-goldsmith-british-music-promoter-live-aid-concert-139007840) - Abcnews
+- [Very sad to hear of the sudden loss of Harvey Goldsmith. ...](https://www.instagram.com/p/DhFxKxMBmI1) - Instagram
+- [Harvey Goldsmith Dead: Live Aid Promoter Was 80](https://www.hollywoodreporter.com/music/music-news/harvey-goldsmith-live-aid-promoter-1236780096) - Hollywoodreporter
+- [Harvey Goldsmith, leading promoter of events including ...](https://www.instagram.com/p/DhDZTZcl45W) - Instagram
+- [Madonna Releases ‘School’ Remix With a Little Help From Kaytranada](https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996/) - Rolling Stone
+- [Madonna enlists dance music visionary Kaytradana for new 'School' remix: listen](https://www.out.com/gay-music/madonna-kaytranada-school-remix) - Out.com
+- [Madonna Releases 'School' Remix With Kaytranada - LISTEN](https://www.rollingstone.com/music/music-news/madonna-school-remix-kaytranada-1235678996) - Rollingstone
+- [Madonna 'School (Kaytranada Remix)' Out Now: New Dance Remix From Grammy-Nominated 'Confessions II'](https://www.allmusicmagazine.co.uk/post/madonna-school-kaytranada-remix-out-now-new-dance-remix-from-grammy-nominated-confessions-ii) - Allmusicmagazine
+- [New Music Friday: Madonna, Edgar Barrera, Feid, Álvaro Díaz, Anitta, and more](https://www.hola.com/us/entertainment/20261218941709/new-music-friday-december-18) - Hola
+- [Kaytranada remixes Madonna’s School from Confessions II, “a taste of what’s to come” \| Flicker](https://www.flickermagazine.art/post/kaytranada-madonna-school-remix-confessions-ii) - Flickermagazine
+- [Madonna links with Kaytranada for "School" remix \| The Line of Best Fit](https://www.thelineofbestfit.com/news/madonna-links-with-kaytranada-for-school-remix) - Thelineofbestfit
+- [Universal Music Korea to Develop New K-Pop Group With Jellyfish Ent.](https://www.billboard.com/pro/universal-music-korea-develop-new-k-pop-group-jellyfish-ent/) - Billboard
+- [Universal Music Korea to Develop New K-Pop Group With Jellyfish Ent.](https://www.billboard.com/pro/universal-music-korea-develop-new-k-pop-group-jellyfish-ent) - Billboard
+- [Universal Music Korea to debut new K-Pop group in 2027 with Jellyfish Entertainment agency \| Labels \| Music Week](https://www.musicweek.com/labels/read/universal-music-korea-to-debut-new-k-pop-group-in-2027-with-jellyfish-entertainment-agency/095794) - Musicweek
+- [Universal Music Korea to debut new K-Pop group in 2027 ...](https://x.com/MusicWeek/status/2133946805276528665) - X
+- [Randy Newman: Taylor Swift Is on Paul McCartney, Carole King's Level](https://www.billboard.com/music/music-news/randy-newman-taylor-swift-paul-mccartney-carole-king-level-1236410070/) - Billboard
+- [Randy Newman is giving Taylor Swift some major praise ...](https://www.instagram.com/p/DhGexlOiQ8K) - Instagram
+- [Randy Newman: Taylor Swift Is on Paul McCartney, Carole King's Level](https://www.billboard.com/music/music-news/randy-newman-taylor-swift-paul-mccartney-carole-king-level-1236410070) - Billboard
+- [Billboard on Facebook: "Randy Newman said that Taylor Swift is on the level of Paul McCartney, Carole King and Bruce Springs…"](https://www.facebook.com/Billboard/posts/randy-newman-said-that-taylor-swift-is-on-the-level-of-paul-mccartney-carole-kin/1540715614595678) - Facebook
+- [Randy Newman Shares New Taylor Swift-Inspired Single](https://www.hollywoodreporter.com/music/music-news/randy-newman-releases-taylor-swift-inspired-single-1236780189) - Hollywoodreporter
+- [Randy Newman on Instagram: "Randy’s new song, “Take Me Back (My Night of Glory),” which recounts his June 2026 duet with @Taylor…"](https://www.instagram.com/p/DhGBjrExrkU) - Instagram
+- [Daddy Yankee on the Personal Toll of Taking Reggaeton Global: “I Had a Whole Genre on My Shoulders”](https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global/) - Consequence.net
+- [Daddy Yankee Reflects on the Personal Toll of Taking Reggaeton Global](https://consequence.net/2026/12/daddy-yankee-toll-taking-reggaeton-global) - Consequence
+- [Stray Kids Lead Best New Music: Friday Music Guide](https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/) - Billboard
+- [Stray Kids Lead Best New Music: Friday Music Guide](https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307) - Billboard
+- [Stray Kids, Jeezy 7 Metro Boomin & More: Best New Music Poll](https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579) - Billboard
+- [Jeezy & Metro Boomin's Abominable: New Music Friday Dec 18 \| UpcomingSounds \| UpcomingSounds Blog](https://upcomingsounds.com/blog/en-us/jeezy-metro-boomin-abominable-new-music-friday-december-18-2026) - Upcomingsounds
+- [Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide](https://www.yahoo.com/entertainment/music/new-albums/articles/stray-kids-jeezy-metro-boomin-054803918.html) - Yahoo
+- [Lou Reed to Be Inducted Posthumously Into Songwriters Hall of Fame](https://www.billboard.com/music/awards/lou-reed-songwriters-hall-of-fame-posthumous-induction-1236410086/) - Billboard
+- [Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame](https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame) - Consequence
+- [Songwriters Hall of Fame Names Lou Reed Posthumous Inductee](https://www.rollingstone.com/music/music-news/lou-reed-songwriters-hall-of-fame-posthumous-inductee-1235679322) - Rollingstone
+- [Lou Reed joins Songwriters Hall of Fame](https://www.radiorock.com.br/en/news/lou-reed-songwriters-hall-of-fame-posthumous-induction) - Radiorock
+- [The Songwriters Hall of Fame will honor Lou Reed as a ...](https://www.facebook.com/RollingStone/posts/the-songwriters-hall-of-fame-will-honor-lou-reed-as-a-posthumous-inductee-during/1536914324963295) - Facebook
+- [SPC Signals Involvement In Berlinale-Bound Randy Newman Bio-Doc ‘I Think It’s Going To Rain Today’](https://deadline.com/2026/12/spc-berlinale-randy-newman-biodoc-rain-today-1237254200/) - Deadline
+- [Randy Newman gets the documentary treatment at Berlin ...](https://www.instagram.com/p/DhGOanJI0ox) - Instagram
+- [SPC Signals Involvement In Berlinale-Bound Randy Newman Bio-Doc ‘I Think It’s Going To Rain Today’](https://deadline.com/2026/12/spc-berlinale-randy-newman-biodoc-rain-today-1237254200) - Deadline
+- [Randy Newman documentary 'I Think It's Going To Rain ...](https://www.screendaily.com/news/randy-newman-doc-joins-berlinale-lineup/5223563.article) - Screendaily
+- [Sony Pictures Classics to Release Randy Newman Documentary I THINK IT'S GOING TO RAIN TODAY](https://www.broadwayworld.com/bwwmusic/article/Sony-Pictures-Classics-to-Release-Randy-Newman-Documentary-I-THINK-ITS-GOING-TO-RAIN-TODAY-20261218) - Broadwayworld
+- [Randy Newman Shares New Song Recounting His 'Toy Story' Duet with Taylor Swift - Best Classic Bands](https://bestclassicbands.com/randy-newman-new-song-take-me-back-documentary-i-think-its-going-to-rain-today-12-18-26) - Bestclassicbands
+- [Axl Rose’s rep addresses a Guns N’ Roses fan altercation: Says singer reacted after ‘physical boundary was crossed’](https://timesofindia.indiatimes.com/entertainment/english/music/news/axl-roses-rep-addresses-a-guns-n-roses-fan-altercation-says-singer-reacted-after-physical-boundary-was-crossed/articleshow/136837741.cms) - The Times of India
+- [Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney](https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655) - Billboard
+- [AXL ROSE’s representative explains Sydney fan altercation](https://arrowlordsofmetal.nl/axl-rose-sydney-fan-altercation) - Arrowlordsofmetal
+- [Lizzo Sued by Big Freedia for Allegedly Using Her Music and Voice Without Permission](https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854/) - Rolling Stone
+- [Big Freedia Sues Lizzo, Saying One Song Used Her 2003 Hook and Another Used Her Voice Without Permission](https://thoughtcatalog.com/jeremy-london/2026/12/big-freedia-sues-lizzo-saying-one-song-used-her-2003-hook-and-another-used-her-voice-without-permission/) - Thoughtcatalog.com
+- [Big Freedia sues Lizzo over use of her song and voice](https://www.fox8live.com/2026/12/18/big-freedia-sues-lizzo-over-use-her-song-voice) - Fox8live
+- [Lizzo Sued by Big Freedia for Allegedly Using Music Without Permission](https://www.rollingstone.com/music/music-news/lizzo-sued-big-freedia-gin-in-my-system-1235678854) - Rollingstone
+- [Lizzo Sued Over Alleged Unauthorized Use of Big Freedia's Music](https://www.tmz.com/2026/12/18/big-freedia-sues-lizzo-over-music-permission) - Tmz
+- [Big Freedia Sues Lizzo Over "Gin in My System" Hook and Reality TV Voice Clip](https://www.complex.com/music/a/treyalston/big-freedia-lizzo-lawsuit-gin-my-system) - Complex
+- [Instagram](https://www.instagram.com/p/DhHXbBVjeES) - Instagram
+- [Lizzo Faces Lawsuit From Big Freedia Over Interpolation on Rap Mixtape](https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape) - Billboard
+- [Kanye West settles lawsuit over house music sample on Donda 2](https://www.bbc.co.uk/news/articles/ck62ppp9w4evo) - BBC News
+- [Kanye West schikt rechtszaak over ongeoorloofd gebruik van househit ‘Move Your Body](https://newsmonkey.be/kanye-west-schikt-rechtszaak-over-ongeoorloofd-gebruik-van-househit-move-your-body/) - Newsmonkey.be
+- [Kanye West settles lawsuit over house music sample on Donda 2](https://www.bbc.com/news/articles/ck62ppp9w4evo) - Bbc
+- [Kanye West Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’](https://www.billboard.com/pro/kanye-west-settles-lawsuit-marshall-jefferson-sample-donda) - Billboard
+- [BBC News on Instagram: "Kanye West, now known as Ye, has settled a lawsuit over the alleged unauthorised use of a house musi…"](https://www.instagram.com/p/DhG2Q7KtoUa) - Instagram
+- [Christmas number one 2026: Elton John and CMAT top the chart with Step Into Christmas](https://www.thepinknews.com/2026/12/18/elton-john-christmas-number-one/) - Thepinknews.com
+- [Elton John & CMAT’s Step Into Christmas hits Number 1 after 53 years \| Official Charts](https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1) - Officialcharts
+- [Elton John's 'Step Into Christmas' Is No. 1 on U.K. Singles Chart](https://www.billboard.com/music/chart-beat/elton-john-step-into-christmas-number-one-uk-singles-chart-1236410048) - Billboard
+- [Elton John & CMAT stepping towards Number 1 with Amazon Music Original Step Into Christmas \| Official Charts](https://www.officialcharts.com/chart-news/elton-john-cmat-step-into-christmas-number-1-midweek) - Officialcharts
+- [WHAM!'s Last Christmas takes on Elton John & CMAT's Step Into Christmas for Number 1 glory \| Official Charts](https://www.officialcharts.com/chart-news/wham-last-christmas-elton-john-cmat-step-into-christmas-number-1-single-update) - Officialcharts
+- [J. Cole lança inéditas em edição de 10 anos de '4 Your Eyez Only' e diz ter mais material guardado](https://rollingstone.com.br/musica/j-cole-lanca-ineditas-em-edicao-de-10-anos-de-4-your-eyez-only-e-diz-ter-mais-material-guardado/) - Rollingstone.com.br
+- [J. Cole Releases '4 Your Eyez Only' 10th Anniversary Edition With Previously Unreleased Songs](https://stereogum.com/2536105/j-cole-shares-three-previously-unreleased-songs-on-4-your-eyez-only-10th-anniversary-edition/music) - Stereogum
+- [New Music Monday: Special editions from Prince, Wale, J. Cole and more \| Radio Milwaukee](https://radiomilwaukee.org/new-music/2026-12-14/new-music-prince-wale-j-cole) - Radiomilwaukee
+- [J. Cole Drops ‘4 Your Eyez Only’ 10th Anniversary Edition With New Songs \| JAM'N 107.5](https://jamn1075.iheart.com/content/2026-12-11-j-cole-drops-4-your-eyez-only-10th-anniversary-edition-with-new-songs) - Iheart
+- [J. Cole's 4 Your Eyez Only 10th Anniversary Edition Backstory](https://www.xxlmag.com/j-cole-4-your-eyez-only-10th-anniversary-edition-new-songs) - Xxlmag
+- [Gracie Abrams Takes VF Behind the Scenes at Her Look At My Life Tour](https://www.vanityfair.com/story/gracie-abrams-tour-diary-exclusive-images) - Vanity Fair
+- [What to expect at Gracie Abrams' The Look at My Life Tour: Setlist, start time, merch and more \| SeatGeek](https://seatgeek.com/blog/what-to-expect-at-gracie-abrams-the-look-at-my-life-tour-setlist-start-time-merch-front-row) - Seatgeek
